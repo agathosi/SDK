@@ -1,0 +1,4 @@
+var structdata__cacheset___s_e_n_s_o_r___m_a_g___p_r_i_m_a_r_y___s_e_n_s_o_r___f_r_a_m_e___data_request_data__t =
+[
+    [ "sInput_data", "structdata__cacheset___s_e_n_s_o_r___m_a_g___p_r_i_m_a_r_y___s_e_n_s_o_r___f_r_a_m_e___data_request_data__t.html#ab9587f40348df81c38b0ad55efac0046", null ]
+];

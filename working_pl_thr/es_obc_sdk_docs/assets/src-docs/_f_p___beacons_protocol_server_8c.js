@@ -1,0 +1,27 @@
+var _f_p___beacons_protocol_server_8c =
+[
+    [ "BeaconsgetBeaconGeneralConfigProtocolRequestData_t", "struct_beaconsget_beacon_general_config_protocol_request_data__t.html", "struct_beaconsget_beacon_general_config_protocol_request_data__t" ],
+    [ "BeaconsgetBeaconGeneralConfigProtocolResponseData_t", "struct_beaconsget_beacon_general_config_protocol_response_data__t.html", "struct_beaconsget_beacon_general_config_protocol_response_data__t" ],
+    [ "BeaconssetBeaconGeneralConfigProtocolRequestData_t", "struct_beaconsset_beacon_general_config_protocol_request_data__t.html", "struct_beaconsset_beacon_general_config_protocol_request_data__t" ],
+    [ "BeaconssetBeaconGeneralConfigProtocolResponseData_t", "struct_beaconsset_beacon_general_config_protocol_response_data__t.html", "struct_beaconsset_beacon_general_config_protocol_response_data__t" ],
+    [ "BeaconsgetBeaconPresetConfigProtocolRequestData_t", "struct_beaconsget_beacon_preset_config_protocol_request_data__t.html", "struct_beaconsget_beacon_preset_config_protocol_request_data__t" ],
+    [ "BeaconsgetBeaconPresetConfigProtocolResponseData_t", "struct_beaconsget_beacon_preset_config_protocol_response_data__t.html", "struct_beaconsget_beacon_preset_config_protocol_response_data__t" ],
+    [ "BeaconssetBeaconPresetConfigProtocolRequestData_t", "struct_beaconsset_beacon_preset_config_protocol_request_data__t.html", "struct_beaconsset_beacon_preset_config_protocol_request_data__t" ],
+    [ "BeaconssetBeaconPresetConfigProtocolResponseData_t", "struct_beaconsset_beacon_preset_config_protocol_response_data__t.html", "struct_beaconsset_beacon_preset_config_protocol_response_data__t" ],
+    [ "BeaconssetActivePresetProtocolRequestData_t", "struct_beaconsset_active_preset_protocol_request_data__t.html", "struct_beaconsset_active_preset_protocol_request_data__t" ],
+    [ "BeaconssetActivePresetProtocolResponseData_t", "struct_beaconsset_active_preset_protocol_response_data__t.html", "struct_beaconsset_active_preset_protocol_response_data__t" ],
+    [ "BeaconsgetActivePresetProtocolRequestData_t", "struct_beaconsget_active_preset_protocol_request_data__t.html", "struct_beaconsget_active_preset_protocol_request_data__t" ],
+    [ "BeaconsgetActivePresetProtocolResponseData_t", "struct_beaconsget_active_preset_protocol_response_data__t.html", "struct_beaconsget_active_preset_protocol_response_data__t" ],
+    [ "BeaconsrestoreActivePresetProtocolRequestData_t", "struct_beaconsrestore_active_preset_protocol_request_data__t.html", "struct_beaconsrestore_active_preset_protocol_request_data__t" ],
+    [ "BeaconsrestoreActivePresetProtocolResponseData_t", "struct_beaconsrestore_active_preset_protocol_response_data__t.html", "struct_beaconsrestore_active_preset_protocol_response_data__t" ],
+    [ "Beacons_registerServerApi", "_f_p___beacons_protocol_server_8c.html#ab06ce83fe082cf1d81cd4ce0896cb1cc", null ],
+    [ "Beacons_getServerProtocolDescriptor", "_f_p___beacons_protocol_server_8c.html#a95e017e3da677462409be4e223306a11", null ],
+    [ "Beacons_getBeaconGeneralConfigResp", "_f_p___beacons_protocol_server_8c.html#acea28814364f32393cbb75774c56402b", null ],
+    [ "Beacons_setBeaconGeneralConfigResp", "_f_p___beacons_protocol_server_8c.html#a7d8c37366fe424b1b699535f30e2fac5", null ],
+    [ "Beacons_getBeaconPresetConfigResp", "_f_p___beacons_protocol_server_8c.html#a0463c63090f4ac232ec1fe106a497d28", null ],
+    [ "Beacons_setBeaconPresetConfigResp", "_f_p___beacons_protocol_server_8c.html#a7a1bd4d83fb2666fcc81ad7f722bf458", null ],
+    [ "Beacons_setActivePresetResp", "_f_p___beacons_protocol_server_8c.html#a17f8c0223f3fa562d2efa9fa9def9b19", null ],
+    [ "Beacons_getActivePresetResp", "_f_p___beacons_protocol_server_8c.html#ae024402e19768811e665e159cf3f7bc5", null ],
+    [ "Beacons_restoreActivePresetResp", "_f_p___beacons_protocol_server_8c.html#aed9965c2c9fe6701e2ed84110ab1cb08", null ],
+    [ "FP_BeaconsProtocolServerInfo", "_f_p___beacons_protocol_server_8c.html#a4360782c0db8d1fdec046976408feb44", null ]
+];

@@ -1,0 +1,3 @@
+/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/csp/src/interfaces/csp_if_can.c:179:5:csp_can_tx	56	static
+/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/csp/src/interfaces/csp_if_can.c:45:5:csp_can_rx	32	static
+/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/csp/src/interfaces/csp_if_can.c:255:5:csp_can_add_interface	8	static

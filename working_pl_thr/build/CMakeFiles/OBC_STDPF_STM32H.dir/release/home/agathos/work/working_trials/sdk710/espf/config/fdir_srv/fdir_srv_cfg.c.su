@@ -1,0 +1,6 @@
+/home/agathos/work/working_trials/sdk710/espf/config/fdir_srv/fdir_srv_cfg.c:347:29:fdir_action_func_dummy_beta	0	static
+/home/agathos/work/working_trials/sdk710/espf/config/fdir_srv/fdir_srv_cfg.c:355:29:fdir_action_func_dummy_gamma	0	static
+/home/agathos/work/working_trials/sdk710/espf/config/fdir_srv/fdir_srv_cfg.c:339:29:fdir_action_func_dummy_alpha	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/fdir_srv/fdir_srv_cfg.c:204:13:get_fault_id_name	0	static
+/home/agathos/work/working_trials/sdk710/espf/config/fdir_srv/fdir_srv_cfg.c:213:13:get_agent_id_name	0	static
+/home/agathos/work/working_trials/sdk710/espf/config/fdir_srv/fdir_srv_cfg.c:328:6:fdir_srv_cfg_sys_level_update_notif	8	static

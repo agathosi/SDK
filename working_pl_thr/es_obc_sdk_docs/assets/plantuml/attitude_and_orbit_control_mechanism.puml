@@ -1,0 +1,44 @@
+@startuml
+title Attitude and Orbit Control Overview
+
+package "Ground Segment" {
+:Operator: as op
+}
+
+package "Satellite" {
+
+[onboard_sched] as SCHED
+[conops]
+[payload_ctrl] as PC
+
+[aocs_cntrl] as AC
+[cubeadcs] as gen_1
+[cubeadcs_gen2] as gen_2
+[libcubeobc] as gen_2_drv
+() "<b>if_aocs_cntrl.h" as if_aocs
+}
+
+op ..up..> SCHED : update\non-board\nschedule
+
+SCHED ..> AC : trigger and monitor AOCS pointing
+SCHED ..> PC : start/stop payload
+AC -right-> if_aocs : request ADCS state change
+conops .up.> AC: apply default control
+gen_1 -up- if_aocs : <i>0..1
+gen_2 -up- if_aocs : <i>0..1
+gen_2 -down- gen_2_drv
+op .> AC : <i>optional direct control via FIDL
+
+note top of SCHED
+    <i>Scripting service and commmand gateway
+    <i>are omitted for clarity purposes.
+    <i>Scheduled scripts typically contain
+    <i>required AOCS state and pointing parameters.
+end note
+
+note top of PC
+    <i>User payloads are omitted from
+    <i>this diagram for clarity purposes.
+end note
+
+@enduml

@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_cube_mag_health_request_data__t =
+[
+    [ "eCmdTargetNode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_cube_mag_health_request_data__t.html#a3b69b085eb5cf0f2b3af18b9409e153a", null ]
+];

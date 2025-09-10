@@ -1,0 +1,26 @@
+var _f_p__eps__iii__expander_protocol_client_8c =
+[
+    [ "eps_iii_expanderget_telemetryProtocolRequestData_t", "structeps__iii__expanderget__telemetry_protocol_request_data__t.html", "structeps__iii__expanderget__telemetry_protocol_request_data__t" ],
+    [ "eps_iii_expanderget_telemetryProtocolResponseData_t", "structeps__iii__expanderget__telemetry_protocol_response_data__t.html", "structeps__iii__expanderget__telemetry_protocol_response_data__t" ],
+    [ "eps_iii_expanderh1_channels_controlProtocolRequestData_t", "structeps__iii__expanderh1__channels__control_protocol_request_data__t.html", "structeps__iii__expanderh1__channels__control_protocol_request_data__t" ],
+    [ "eps_iii_expanderh1_channels_controlProtocolResponseData_t", "structeps__iii__expanderh1__channels__control_protocol_response_data__t.html", "structeps__iii__expanderh1__channels__control_protocol_response_data__t" ],
+    [ "eps_iii_expandergpio_controlProtocolRequestData_t", "structeps__iii__expandergpio__control_protocol_request_data__t.html", "structeps__iii__expandergpio__control_protocol_request_data__t" ],
+    [ "eps_iii_expandergpio_controlProtocolResponseData_t", "structeps__iii__expandergpio__control_protocol_response_data__t.html", "structeps__iii__expandergpio__control_protocol_response_data__t" ],
+    [ "eps_iii_expanderinterconnect_controlProtocolRequestData_t", "structeps__iii__expanderinterconnect__control_protocol_request_data__t.html", "structeps__iii__expanderinterconnect__control_protocol_request_data__t" ],
+    [ "eps_iii_expanderinterconnect_controlProtocolResponseData_t", "structeps__iii__expanderinterconnect__control_protocol_response_data__t.html", "structeps__iii__expanderinterconnect__control_protocol_response_data__t" ],
+    [ "eps_iii_expanderrelease_5vProtocolRequestData_t", "structeps__iii__expanderrelease__5v_protocol_request_data__t.html", "structeps__iii__expanderrelease__5v_protocol_request_data__t" ],
+    [ "eps_iii_expanderrelease_5vProtocolResponseData_t", "structeps__iii__expanderrelease__5v_protocol_response_data__t.html", "structeps__iii__expanderrelease__5v_protocol_response_data__t" ],
+    [ "eps_iii_expanderrelease_controlProtocolRequestData_t", "structeps__iii__expanderrelease__control_protocol_request_data__t.html", "structeps__iii__expanderrelease__control_protocol_request_data__t" ],
+    [ "eps_iii_expanderrelease_controlProtocolResponseData_t", "structeps__iii__expanderrelease__control_protocol_response_data__t.html", "structeps__iii__expanderrelease__control_protocol_response_data__t" ],
+    [ "eps_iii_expander_PROTOCOL_VERSION_MAJOR", "_f_p__eps__iii__expander_protocol_client_8c.html#afeca5edf7bd102bac396e7c833f20873", null ],
+    [ "eps_iii_expander_PROTOCOL_VERSION_MINOR", "_f_p__eps__iii__expander_protocol_client_8c.html#a869b8dc8ef6095e4ada398934d2c9e23", null ],
+    [ "eps_iii_expander_registerClientApi", "_f_p__eps__iii__expander_protocol_client_8c.html#a0014bd2043c70fa1bf515ea5b284a8fd", null ],
+    [ "eps_iii_expander_getClientProtocolDescriptor", "_f_p__eps__iii__expander_protocol_client_8c.html#ade3cf4b8cff883316890845c083d3c44", null ],
+    [ "eps_iii_expander_get_telemetryReq", "_f_p__eps__iii__expander_protocol_client_8c.html#ad2f7574185218324fa6af058a66144ea", null ],
+    [ "eps_iii_expander_h1_channels_controlReq", "_f_p__eps__iii__expander_protocol_client_8c.html#a2cb5beeff7496deecd83438564c8e5ca", null ],
+    [ "eps_iii_expander_gpio_controlReq", "_f_p__eps__iii__expander_protocol_client_8c.html#ac6e2a67a5392776f0c0807afea7367d9", null ],
+    [ "eps_iii_expander_interconnect_controlReq", "_f_p__eps__iii__expander_protocol_client_8c.html#a0c9edaa59bfd54ac2060fde5447180d7", null ],
+    [ "eps_iii_expander_release_5vReq", "_f_p__eps__iii__expander_protocol_client_8c.html#a0a72ed5e97845e81fa91ce77ef2fb0b0", null ],
+    [ "eps_iii_expander_release_controlReq", "_f_p__eps__iii__expander_protocol_client_8c.html#a40621085d0d10bdf7cef35707535cb89", null ],
+    [ "FP_eps_iii_expanderProtocolClientInfo", "_f_p__eps__iii__expander_protocol_client_8c.html#a0e0b1031c3e4c63441fa2336fbdef5a0", null ]
+];

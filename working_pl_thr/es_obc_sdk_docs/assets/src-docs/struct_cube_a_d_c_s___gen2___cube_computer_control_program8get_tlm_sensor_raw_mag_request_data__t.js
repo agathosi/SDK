@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_sensor_raw_mag_request_data__t =
+[
+    [ "eCmdTargetNode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_sensor_raw_mag_request_data__t.html#a6024d1c29c475e23590cee30e2c831c3", null ]
+];

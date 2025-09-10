@@ -1,0 +1,25 @@
+var struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t =
+[
+    [ "u32TimeSeconds", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a6af1832df73d63fbe48d1b17dcd98201", null ],
+    [ "u32TimeNs", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a669bc3ac355da84106a0d544d89f2e4c", null ],
+    [ "dFss0Alpha", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a29a20c7c3f2919485abf54ac2160ba95", null ],
+    [ "dFss0Beta", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a4845a7bd02b41782339528d7fa628b0f", null ],
+    [ "u8Fss0CaptureResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a7acfc9b4385f3c49b214c4e017f5073d", null ],
+    [ "u8Fss0DetectionResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a157b8be237c30fb8ec15e479494b62dc", null ],
+    [ "dFss1Alpha", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a0695235b1fb0b02503139335056a517c", null ],
+    [ "dFss1Beta", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#abb8b4d7fd85c35b9bbe788079ab81446", null ],
+    [ "u8Fss1CaptureResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#aae43d43bab29864c5c6f4ee4bc2c0ef7", null ],
+    [ "u8Fss1DetectionResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a092894f5e18546743d9ebbd4b654b2a5", null ],
+    [ "dFss2Alpha", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#ae54e195779feeb6b019e62bb02588200", null ],
+    [ "dFss2Beta", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#af0e67245babb68cc74be4a40f0bf51e3", null ],
+    [ "u8Fss2CaptureResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a828b01953deed6988e63b556e128a30d", null ],
+    [ "u8Fss2DetectionResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#aedc3f3137b4e47ec2d60544220aeed39", null ],
+    [ "dFss3Alpha", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#ac3ad62ee3035300fd79381d0cda19edd", null ],
+    [ "dFss3Beta", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a4bf36f445f12b6e8daa77cfd00b78713", null ],
+    [ "u8Fss3CaptureResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#af80964ed77b5488cd3c3c56a444781e0", null ],
+    [ "u8Fss3DetectionResult", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a4bf28978b6b113f120ae6e14fb41cffa", null ],
+    [ "bFss0IsValid", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a808502a31df10b95ebed7667d6d4efe2", null ],
+    [ "bFss1IsValid", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a792e3adb80f830ef8d22bded315aae8b", null ],
+    [ "bFss2IsValid", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a5e1b93179d27c61d39f0bc020a56e5bb", null ],
+    [ "bFss3IsValid", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__170__t.html#a7abc6a0c6e843485ef0cefb60904d259", null ]
+];

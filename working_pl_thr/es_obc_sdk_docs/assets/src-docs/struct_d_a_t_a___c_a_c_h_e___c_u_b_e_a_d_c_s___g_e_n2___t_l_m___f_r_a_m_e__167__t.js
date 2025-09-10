@@ -1,0 +1,25 @@
+var struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t =
+[
+    [ "dMag0McuTemp", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#ad928bdb6c257355d3868a9c7737e50c3", null ],
+    [ "dMag0McuCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#ad5833698d44a739618010cbec4be7cf2", null ],
+    [ "u16Mag0McuVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#aa2729ec3385fa872a782331a7b5178e6", null ],
+    [ "dMag0PrimaryTemp", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#aedda2b303d4e94f7d2711b139b8fbacd", null ],
+    [ "dMag0RedTemp", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a678dc9e33394e91c372cf59f4ab924ca", null ],
+    [ "u32Mag0BurnCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#ad505447ab24f0d7a4aad18f41a3455a3", null ],
+    [ "bMag0DeployPinState", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a507e0eba3a52168bd5807680d791068b", null ],
+    [ "bMag0BurnPinState", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a0cb1f4e180612764f94176decafe196f", null ],
+    [ "bMag0BurnUnderCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a6bfde11be458cf705e05a07c6dbc3ea5", null ],
+    [ "bMag0BurnOverCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a93450136d80a89dff81f8a4451a19e36", null ],
+    [ "bMag0DeployTimeout", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a53f2b61c7c4f9b04ab784bfd168fc240", null ],
+    [ "dMag1McuTemp", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a5792646813656f71e3fdad3d2e8e844d", null ],
+    [ "dMag1McuCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a11429034590315fb36fff7c4595b735f", null ],
+    [ "u16Mag1McuVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a76b6b347f154e137bc24720df4a9bd36", null ],
+    [ "dMag1PrimaryTemp", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a0ce70ab979ee3949ac7d356336468bf3", null ],
+    [ "dMag1RedTemp", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a831b8a258ea9b629b5b743a23284dd90", null ],
+    [ "u32Mag1BurnCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a0903f89d4ae3860c4fdd3c8053f384ca", null ],
+    [ "bMag1DeployPinState", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a765c26321b4df86662bbb183542f653e", null ],
+    [ "bMag1BurnPinState", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#aecbd09c28c8f9533e8145ca173c74041", null ],
+    [ "bMag1BurnUnderCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a0ddf90918376e874008445bca031ecfa", null ],
+    [ "bMag1BurnOverCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#ad6b3899ce448b3c001cc558e19490153", null ],
+    [ "bMag1DeployTimeout", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__167__t.html#a5aac6631deaf98a5e62ebadfeee4a9fc", null ]
+];

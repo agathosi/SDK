@@ -1,0 +1,6 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___reference_target__t =
+[
+    [ "fCmdTargetLatitude", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___reference_target__t.html#aa54b3a4e37bcbad19e423985f3c6275c", null ],
+    [ "fCmdTargetLongitude", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___reference_target__t.html#a9b7e68a3faeaf61ddc89b4270dac63cd", null ],
+    [ "fCmdTargetAltitude", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___reference_target__t.html#a39422386868cb40be17bcef8189fee65", null ]
+];

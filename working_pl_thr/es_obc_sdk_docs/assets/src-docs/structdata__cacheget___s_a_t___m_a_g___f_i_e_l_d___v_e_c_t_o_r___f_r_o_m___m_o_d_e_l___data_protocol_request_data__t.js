@@ -1,0 +1,4 @@
+var structdata__cacheget___s_a_t___m_a_g___f_i_e_l_d___v_e_c_t_o_r___f_r_o_m___m_o_d_e_l___data_protocol_request_data__t =
+[
+    [ "hdr", "structdata__cacheget___s_a_t___m_a_g___f_i_e_l_d___v_e_c_t_o_r___f_r_o_m___m_o_d_e_l___data_protocol_request_data__t.html#a59bee424103cab1d45237fb2efc039e0", null ]
+];

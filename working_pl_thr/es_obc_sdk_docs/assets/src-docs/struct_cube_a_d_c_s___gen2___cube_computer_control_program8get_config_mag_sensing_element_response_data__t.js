@@ -1,0 +1,5 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_mag_sensing_element_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_mag_sensing_element_response_data__t.html#a166dd13d343e5a8b97378c6537757f04", null ],
+    [ "sReturnVal", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_mag_sensing_element_response_data__t.html#acf44071ecdc66af68810764950bf4c82", null ]
+];

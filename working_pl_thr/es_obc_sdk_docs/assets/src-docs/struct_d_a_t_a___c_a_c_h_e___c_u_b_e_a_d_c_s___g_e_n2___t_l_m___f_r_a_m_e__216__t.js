@@ -1,0 +1,25 @@
+var struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t =
+[
+    [ "dMcuTemp", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a1888d1e458d06bf5304579a857dc556d", null ],
+    [ "dMcuCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#ac7bbe1e6aa43317ff4dd9ad50aea9634", null ],
+    [ "u16McuVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a3dff081a932fc07055b64ebf07b73346", null ],
+    [ "u16SupplyVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a0d12c290ed52234833c84613f0bbfe31", null ],
+    [ "u16V5Sense", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#af2eb9f2504a727cb5083864b85f4f6b7", null ],
+    [ "u16BatteryVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a19dc75db6d7fbbd9dddf94f37ece0485", null ],
+    [ "u16VersionVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a2d0ef69a8991479f7beb02ec553f0784", null ],
+    [ "dSram1Current", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#afcbf687975bc302b693b1cb7a4682c22", null ],
+    [ "dSram2Current", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#ab3a39ef16fac1ffea3ebbba25f76d64f", null ],
+    [ "dFpgaCurrent1v5", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a6131c1c2d7dd0c6627a69a4517f08363", null ],
+    [ "dFramCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a3e3c13de4a486b449a1c8403a5ce0fa4", null ],
+    [ "dAdcCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a1e9cc05bb7ddc61bcb3897539094ce26", null ],
+    [ "dFlashCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#ad8d4bc8d285206e68a8f9f6752e907c4", null ],
+    [ "dRs485Current", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a238dfbd9654beff7e717da5c2269e1c1", null ],
+    [ "dCanCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a2a4f67e4b6fd2b7ca5bf5da7b131ddc0", null ],
+    [ "dGyroCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#aa5c0b7d46eba54e19019a8e0b60875bf", null ],
+    [ "dRedGyroCurrent", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a24b8615ad8c8ab0e7b61beb2ce8f8167", null ],
+    [ "bGyroOverVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a7e0a0440bd94c42cea34814ab8e76cd2", null ],
+    [ "bGyroUnderVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#ace0ac38384f5b5e4cce07ef90eb0f668", null ],
+    [ "bRedGyroOverVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#aafda5027d27ca5db74c98bca38a65cdd", null ],
+    [ "bRedGyroUnderVoltage", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#a95e42c07e817ae42888bcf27c93eb162", null ],
+    [ "au8WatchdogCount", "struct_d_a_t_a___c_a_c_h_e___c_u_b_e_a_d_c_s___g_e_n2___t_l_m___f_r_a_m_e__216__t.html#abbf2c3696cabfb05bac81ad567d72e57", null ]
+];

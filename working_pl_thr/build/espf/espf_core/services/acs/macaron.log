@@ -1,0 +1,42 @@
+2025-09-09 12:03:39,878 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:39,878 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/actuator_control_service/fp/config/acs.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/actuator_control_service/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:39,878 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:39,879 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:39,974 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:39,974 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:39,974 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:39,974 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:39,974 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:40,052 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:42,130 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:42,457 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:43,925 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:43,925 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:43,925 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:43,925 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:43,925 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:43,925 | DEBUG    | run_cmd:348 | 	                      acs     1.2   0x00000046 server          no                       
+2025-09-09 12:03:43,925 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - Beep. Boop. All code generated. Beeboop.
+2025-09-09 12:03:44,127 | DEBUG    | run_cmd:348 | 	204  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/actuator_control_service/fp/./acs/v1.2/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:44,128 | DEBUG    | run_cmd:348 | 	206  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/actuator_control_service/fp/./acs/v1.2/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:44,128 | DEBUG    | run_cmd:348 | 	206  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/actuator_control_service/fp/./acs/v1.2/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:44,129 | DEBUG    | run_cmd:348 | 	207  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/actuator_control_service/fp/./acs/v1.2/FP_common/FP_Helpers.h
+2025-09-09 12:03:44,130 | DEBUG    | run_cmd:348 | 	208  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/actuator_control_service/fp/./acs/v1.2/FP_common/FP_Helpers.c
+2025-09-09 12:03:44,209 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:44,210 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:44,210 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:44,210 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:44,210 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:44,210 | DEBUG    | run_cmd:348 | 	| FP_acsProtocolTypes.h                |      Yes |      None |
+2025-09-09 12:03:44,211 | DEBUG    | run_cmd:348 | 	| FP_acsProtocolServer.h               |      Yes |      None |
+2025-09-09 12:03:44,211 | DEBUG    | run_cmd:348 | 	| FP_acsProtocolServer.c               |      Yes |      None |
+2025-09-09 12:03:44,211 | DEBUG    | run_cmd:348 | 	| FP_acsServerApp.h                    |      Yes |      None |
+2025-09-09 12:03:44,211 | DEBUG    | run_cmd:348 | 	| FP_acsProtocolTypes.h                |      Yes |      None |
+2025-09-09 12:03:44,212 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:44,212 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:44,212 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:44,212 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:44,212 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:44,213 | DEBUG    | run_cmd:348 | 	| FP_acsServerApp.c                    |      Yes |        16 |
+2025-09-09 12:03:44,315 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:44,319 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/acs"...

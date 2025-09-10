@@ -1,0 +1,26 @@
+var struct__es__board__mgr__rpc =
+[
+    [ "which_rpc", "struct__es__board__mgr__rpc.html#a5178d31343d6cbcb2a0f3b9050634396", null ],
+    [ "eth_cfg_set", "struct__es__board__mgr__rpc.html#a71168b488f00410a395bc45ffc85afdf", null ],
+    [ "eth_cfg_get", "struct__es__board__mgr__rpc.html#a5b1877f93aa60f5e449b79452ff5a022", null ],
+    [ "csp_cfg_set", "struct__es__board__mgr__rpc.html#af07915ec592bbf8b3283d462f64e0d97", null ],
+    [ "csp_cfg_get", "struct__es__board__mgr__rpc.html#a6e78d7f1bf99fc144400495d79266d8e", null ],
+    [ "esps_cfg_set", "struct__es__board__mgr__rpc.html#a4d109d701e403824ea4725f07cdf55f2", null ],
+    [ "esps_cfg_get", "struct__es__board__mgr__rpc.html#ad93540b204bf35cc0c400629e1ac411b", null ],
+    [ "bundle_info", "struct__es__board__mgr__rpc.html#a57b6c484b3c140804fa782d8c29eb7f3", null ],
+    [ "bundle_install", "struct__es__board__mgr__rpc.html#aa0ae9b2c2803843608556fb93f7b90f4", null ],
+    [ "update_progress", "struct__es__board__mgr__rpc.html#ab90246b7aad1271f3965aa9fd2e0b5be", null ],
+    [ "slot_status", "struct__es__board__mgr__rpc.html#aad6af4d3dee32207b3a380d1c99eb2a8", null ],
+    [ "mark_slot", "struct__es__board__mgr__rpc.html#a0524b9e276bce8eb95294b6cc8deddde", null ],
+    [ "get_primary_slot", "struct__es__board__mgr__rpc.html#acd8360f6dd769699fa59995757fe0081", null ],
+    [ "sys_time_set", "struct__es__board__mgr__rpc.html#a7a80c8c125ca405208f4a2bb3462273a", null ],
+    [ "sys_time_get", "struct__es__board__mgr__rpc.html#ad2d1d9d101c5e31338f7cab59eb48246", null ],
+    [ "sys_time_pps_lock_stat_get", "struct__es__board__mgr__rpc.html#ad243f1506751d6fcefdea11f5f1758a5", null ],
+    [ "sys_time_pps_offset_get", "struct__es__board__mgr__rpc.html#aa546659190da7c05aa2ee99bf85588ec", null ],
+    [ "rtc_time_get", "struct__es__board__mgr__rpc.html#a8bc6a86f310187195f5d42429717ce70", null ],
+    [ "rtc_time_force_sync", "struct__es__board__mgr__rpc.html#aaf384a62c4728dba9747952bddf8e001", null ],
+    [ "rf_board_stat_set", "struct__es__board__mgr__rpc.html#a284cb7e7af6127d31b1479c8bb7feb99", null ],
+    [ "rf_board_stat_get", "struct__es__board__mgr__rpc.html#a8df4450d44a850203d085b96727a1c9c", null ],
+    [ "system_halt", "struct__es__board__mgr__rpc.html#aef2dc78a44cb77dcc51118daaf532215", null ],
+    [ "rpc", "struct__es__board__mgr__rpc.html#a7dc758e9bb7e62278138f92999ec7d87", null ]
+];

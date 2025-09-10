@@ -1,0 +1,4 @@
+/home/agathos/work/working_trials/sdk710/espf/config/beacons/beacons_cfg_user.c:82:9:beacons_get_op_mode	16	static
+/home/agathos/work/working_trials/sdk710/espf/config/beacons/beacons_cfg_user.c:91:9:beacons_cfg_get_active_preset	16	static
+/home/agathos/work/working_trials/sdk710/espf/config/beacons/beacons_cfg_user.c:143:6:beacons_cfg_restore_active_preset	0	static
+/home/agathos/work/working_trials/sdk710/espf/config/beacons/beacons_cfg_user.c:149:6:beacons_cfg_set_active_preset	0	static

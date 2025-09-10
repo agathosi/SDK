@@ -1,0 +1,5 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_estimator_main_high_res_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_estimator_main_high_res_response_data__t.html#acca3f80a199bb3e82f89d32341ddc45c", null ],
+    [ "sReturnVal", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_estimator_main_high_res_response_data__t.html#af657b4917e940ff29cbc730433e9b021", null ]
+];

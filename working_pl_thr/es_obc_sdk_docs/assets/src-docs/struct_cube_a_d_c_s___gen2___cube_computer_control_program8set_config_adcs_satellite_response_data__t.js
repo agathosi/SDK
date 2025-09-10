@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_config_adcs_satellite_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_config_adcs_satellite_response_data__t.html#abbc33f1008290648a118eaec3a622b93", null ]
+];

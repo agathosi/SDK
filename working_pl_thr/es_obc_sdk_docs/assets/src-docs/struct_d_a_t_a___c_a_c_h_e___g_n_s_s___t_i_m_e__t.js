@@ -1,0 +1,28 @@
+var struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t =
+[
+    [ "u8Sync", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a7a5a091aa8b40c0c20fe2281e8aae18a", null ],
+    [ "au8Message", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a4eefc68c6c1245913c84565fdb0e7ef4", null ],
+    [ "au8Port", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a241f21be9a12b2d20d9cea70d2542e9c", null ],
+    [ "i32Sequence", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a99dfef472f75fde35c5859f921ea4bcf", null ],
+    [ "fIdle_time", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#aff4b1615ba921c3471ed2e1857de490e", null ],
+    [ "u32Time_status", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#acb7f8ce5a0c4fd132438225f2eb150fc", null ],
+    [ "u32Week", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a376a4ec88d712033e4713c276b251efa", null ],
+    [ "fSeconds", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a59ba6ddf6dcd947fbd94aebfdf63dc0a", null ],
+    [ "u32Receiver_status", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a4b604f602dec6a900090df7f74c87cc4", null ],
+    [ "u32Reserved", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#ab8adc0667e153b0646c233604e452563", null ],
+    [ "u32Receiver_sw_version", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a142a5565fe2bdd8749cb2d9b82285fd3", null ],
+    [ "u8End1", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a8ae86b4a597fa300fac74e793e941302", null ],
+    [ "u32Clock_status", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#adaa285f5ea9392371dab3489898b48fa", null ],
+    [ "dOffset", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#adde04de84f443ba4939133ddeb943a90", null ],
+    [ "dOffset_std", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#abdddd3ef3882e1b9781446da0dac0509", null ],
+    [ "dUtc_offset", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a8b7383f6a50c7e7d0bf7a86372d3d468", null ],
+    [ "u32Utc_year", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a4b802dd3c6ede1b0b1932168e05a97ba", null ],
+    [ "u8Utc_month", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#acd6d8cef268aedb7d7b4031371e45725", null ],
+    [ "u8Utc_day", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a4e94e7b96142534debe82df2756987cb", null ],
+    [ "u8Utc_hour", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a1c263b51c0d1c4fce0f81580c4deaa66", null ],
+    [ "u8Utc_min", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a30da718a1697a3573cd78b502d8aca2f", null ],
+    [ "u32Utc_ms", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#a61d9175f71d0b7820c3890582da024e5", null ],
+    [ "u32Utc_status", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#abf42d3277464d3783eea13dd8449ab59", null ],
+    [ "u32Crc32", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#ae415c02b8a240037aea0d4c8ecb1eff7", null ],
+    [ "au8End2", "struct_d_a_t_a___c_a_c_h_e___g_n_s_s___t_i_m_e__t.html#ac655713b5abef6602fa01f4320e62e1e", null ]
+];

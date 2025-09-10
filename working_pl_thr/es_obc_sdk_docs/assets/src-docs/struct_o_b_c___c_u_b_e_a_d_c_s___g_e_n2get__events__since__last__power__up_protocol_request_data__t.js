@@ -1,0 +1,4 @@
+var struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2get__events__since__last__power__up_protocol_request_data__t =
+[
+    [ "hdr", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2get__events__since__last__power__up_protocol_request_data__t.html#af2d80d4faaf6df93262471d977ceed7d", null ]
+];

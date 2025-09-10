@@ -1,0 +1,5 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_gnss_uart_status__t =
+[
+    [ "u32BytesReceived", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_gnss_uart_status__t.html#afc313eb3e83a6ae8da4e521ceca53023", null ],
+    [ "u32ErrorFlags", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_gnss_uart_status__t.html#a35240649e119e2b1c04204cb13850f36", null ]
+];

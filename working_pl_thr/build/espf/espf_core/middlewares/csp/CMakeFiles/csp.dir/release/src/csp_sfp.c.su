@@ -1,0 +1,2 @@
+/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/csp/src/csp_sfp.c:69:5:csp_sfp_send_own_memcpy	64	static
+/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/csp/src/csp_sfp.c:123:5:csp_sfp_recv_fp	72	static

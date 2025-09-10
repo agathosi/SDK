@@ -1,0 +1,27 @@
+var struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t =
+[
+    [ "i32ActiveCPU_RunningTime", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a2a0031a64a1219fd03dfa4f1af1bf7f6", null ],
+    [ "i32ActiveCPU_Voltage", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a0ec5fede1da8a0533a7dc834a6edc2fd", null ],
+    [ "i32ActiveCPU_Temperature", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#ad9d8cf5bd70944260a8123610b527097", null ],
+    [ "i32PCB_Temperature_1", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a31028a06099c274c827053d94770b9fb", null ],
+    [ "i32PCB_Temperature_2", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#aa2347f0d91f94fe173a5fdf2c7e958d4", null ],
+    [ "i32NVM_AllocatedSize", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a4e0936431921418f15ce64420250da0c", null ],
+    [ "i32NVM_UsedSize", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a31d041a3c60aeba9d60a4a47de29814d", null ],
+    [ "i32Stack_AllocatedSize", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#aa5fad183a5ebf44af30d647de67bc8c6", null ],
+    [ "i32Stack_UsedSize", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#af0fdfcd0ec4abe440c4dd2f21891b668", null ],
+    [ "eBALANCER_CHIP_1", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#ac037dfaf27c2868572f2344211a0effb", null ],
+    [ "eBALANCER_CHIP_2", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a69623cc952b07083ce4d0f55403f5e5c", null ],
+    [ "eLT8491_IC_XP", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a8fd5ad07271f48bdd721c108a473c688", null ],
+    [ "eLT8491_IC_XR", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a79e324632a5cdff59ea746c4cc7821c9", null ],
+    [ "eLT8491_IC_YP", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a06cd829996d8bd5e1d20224ee72e7126", null ],
+    [ "eLT8491_IC_YR", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#ad63e6cc8b47c5acd79cc2d8ec6f8010f", null ],
+    [ "eLT8491_IC_ZP", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#aa2f327d1507df4896683b5612d2aceba", null ],
+    [ "eLT8491_IC_ZR", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a03d89bfe3d4d3670665a869004b7f22d", null ],
+    [ "eINA_BAT_OUT_1", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#ae3b3d1f07a5b122d6d85f25eeb1b2921", null ],
+    [ "eINA_BAT_OUT_2", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#ab4b60e59168deea66281ea04d27ce57f", null ],
+    [ "eTMP117_U810", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a6a00c405c7cd64be477244973d4ca897", null ],
+    [ "eTMP117_U811", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a9595c0fd07f8b59655d5fca06a11ec4e", null ],
+    [ "eGPIO_PCA9538_U2001", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#abd420716bd1623f58162d826a4934432", null ],
+    [ "eGPIO_PCA9538_U2002", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a4ae1b69190a425689da83dea9bd30cf9", null ],
+    [ "eDPOT_MCP4562_CURRENT_LIMMITER", "struct_e_p_s_i_i___b_p__1_get_device_health_info_response_data__t.html#a23ab5159acf5dada2e8c7b06060227b1", null ]
+];

@@ -1,0 +1,5 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_hss_cube_sense_earth_health_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_hss_cube_sense_earth_health_response_data__t.html#ac656e92d8db8840edb5916a5303975e4", null ],
+    [ "sReturnVal", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_hss_cube_sense_earth_health_response_data__t.html#a4ff6a0a8aca6f69155ab74587a635fdb", null ]
+];

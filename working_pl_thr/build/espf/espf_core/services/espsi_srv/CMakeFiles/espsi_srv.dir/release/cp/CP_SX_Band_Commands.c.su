@@ -1,0 +1,6 @@
+/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/cp/CP_SX_Band_Commands.c:55:13:OnCmdResponseReadyCbk	8	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/cp/CP_SX_Band_Commands.c:216:13:on_sxband_sched_notif	16	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/cp/CP_SX_Band_Commands.c:237:13:create_sched_file	600	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/cp/CP_SX_Band_Commands.c:62:21:CPCmdHandler_SXBand_GwSendCmd	48	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/cp/CP_SX_Band_Commands.c:260:21:CPCmdHandler_SXBand_Sched_Run	24	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/cp/CP_SX_Band_Commands.c:329:21:CPCmdHandler_SXBand_Sched_Poll	16	static

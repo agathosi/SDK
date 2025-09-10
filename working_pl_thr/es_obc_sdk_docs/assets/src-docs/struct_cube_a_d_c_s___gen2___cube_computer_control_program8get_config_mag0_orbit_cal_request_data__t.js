@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_mag0_orbit_cal_request_data__t =
+[
+    [ "eCmdTargetNode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_mag0_orbit_cal_request_data__t.html#afd99bbbdb8a461186c69e5eb79d219ec", null ]
+];

@@ -1,0 +1,37 @@
+@startuml
+title OBC payload control mechanism overview
+
+package "Ground Segment" {
+:Operator: as op
+}
+
+package "Satellite" {
+[onboard_sched] as SCHED
+[conops]
+[aocs]
+[payload_ctrl] as PC
+[user_payload] as UP
+() "<b>if_payload_control.h" as if_pc
+}
+
+op .up.> SCHED : update\non-board\nschedule
+
+conops ..> PC : emergency stop payload
+PC -down-> if_pc : trigger payload operation
+SCHED .up.> aocs : trigger and monitor AOCS pointing
+SCHED .down.> PC : start/stop payload
+SCHED .down.> UP : specific payload commands
+UP -up- if_pc : <i>1..n
+PC .up.> conops : check for MISSION mode
+
+note right of SCHED
+    <i>A full on-board schedule can be loaded as a
+    <i>binary file.
+end note
+    
+note top of aocs
+    <i>Monitoring of AOCS pointing
+    <i>can be implemented
+    <i>only in scripts.
+end note
+@enduml

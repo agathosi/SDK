@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_common3set_unsolicited_tlm_setup_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_common3set_unsolicited_tlm_setup_response_data__t.html#ad45a7b11589841814e24a8c57e63b23d", null ]
+];

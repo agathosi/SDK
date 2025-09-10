@@ -1,0 +1,13 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t =
+[
+    [ "dHss0McuTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#a097c26d5c3cf41fda47aa491eca15105", null ],
+    [ "dHss0McuCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#ac727f73069651d3bac629cccbc7c75af", null ],
+    [ "u16Hss0McuVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#a1a39ef453f81913cec6b7f2271f1b7e1", null ],
+    [ "dHss0DetectorTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#a5a45d9d621107b11e5f574210fd8cfc3", null ],
+    [ "dHss0DetectorCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#a4f23708e9fa1412fe3cb985c3b4d7f38", null ],
+    [ "dHss1McuTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#a807e39d63e007571b17ab2162a4d1ed7", null ],
+    [ "dHss1McuCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#ad6b0f30ee68d4a5ebae7d31c34fe7f8f", null ],
+    [ "u16Hss1McuVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#ac7e4e2dc11d5dc767a26e1d127f420e1", null ],
+    [ "dHss1DetectorTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#a08879cb8d4f6f8bda41fa04bdbcd761b", null ],
+    [ "dHss1DetectorCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_hss_cube_sense_earth_health__t.html#a3e3c55b3dda885157a3d02a1a39b0e2e", null ]
+];

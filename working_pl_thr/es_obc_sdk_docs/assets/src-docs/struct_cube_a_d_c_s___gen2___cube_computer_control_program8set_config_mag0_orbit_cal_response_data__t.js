@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_config_mag0_orbit_cal_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_config_mag0_orbit_cal_response_data__t.html#a674dff1417a020e85cf2fa53ae913410", null ]
+];

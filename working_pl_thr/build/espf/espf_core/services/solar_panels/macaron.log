@@ -1,0 +1,67 @@
+2025-09-09 12:03:24,632 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:24,633 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/config/deployment.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:24,633 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:24,633 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:24,722 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:24,723 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:24,723 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:24,723 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:24,723 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:24,795 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:26,764 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:27,154 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	0    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#516
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'autodeploy' used for in and out
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	1    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#525
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'autodeploy' used for in and out
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	1    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#519
+2025-09-09 12:03:28,303 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'seconds' used for in and out
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	2    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#528
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'seconds' used for in and out
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	2    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#773
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'mode' used for in and out
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	2    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#784
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'mode' used for in and out
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	2    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#802
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'term_resistor' used for in and out
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	2    [main] WARN                  Macchiato Generator  - ERROR
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	/home/agathos/work/working_trials/sdk710/espf/core/fidl/sp_and_uhf_ant_unified/fp/sp_or_uhf_ant.fidl#808
+2025-09-09 12:03:28,304 | DEBUG    | run_cmd:348 | 	:Duplicate argument name 'term_resistor' used for in and out
+2025-09-09 12:03:28,305 | DEBUG    | run_cmd:348 | 	3    [main] WARN                  Macchiato Generator  - ==> Found issues, but ignoring as much as possible and continuing.
+2025-09-09 12:03:28,452 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:28,458 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:28,458 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:28,459 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:28,459 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:28,459 | DEBUG    | run_cmd:348 | 	               sp_uhf_ant     2.1   0x00000012 client          no                       
+2025-09-09 12:03:28,460 | DEBUG    | run_cmd:348 | 	158  [main] INFO                  Macchiato Generator  - That took some time... are you running me on a Windows Vista?
+2025-09-09 12:03:28,504 | DEBUG    | run_cmd:348 | 	201  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/fp/./sp_uhf_ant/v2.1/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:28,505 | DEBUG    | run_cmd:348 | 	203  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/fp/./sp_uhf_ant/v2.1/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:28,506 | DEBUG    | run_cmd:348 | 	204  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/fp/./sp_uhf_ant/v2.1/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:28,506 | DEBUG    | run_cmd:348 | 	204  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/fp/./sp_uhf_ant/v2.1/FP_common/FP_Helpers.h
+2025-09-09 12:03:28,512 | DEBUG    | run_cmd:348 | 	209  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/fp/./sp_uhf_ant/v2.1/FP_common/FP_Helpers.c
+2025-09-09 12:03:28,540 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:28,541 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:28,541 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:28,541 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:28,541 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:28,541 | DEBUG    | run_cmd:348 | 	| FP_sp_uhf_antProtocolTypes.h         |      Yes |      None |
+2025-09-09 12:03:28,541 | DEBUG    | run_cmd:348 | 	| FP_sp_uhf_antProtocolClient.h        |      Yes |      None |
+2025-09-09 12:03:28,546 | DEBUG    | run_cmd:348 | 	| FP_sp_uhf_antProtocolClient.c        |      Yes |      None |
+2025-09-09 12:03:28,547 | DEBUG    | run_cmd:348 | 	| FP_sp_uhf_antClientApp.h             |      Yes |      None |
+2025-09-09 12:03:28,547 | DEBUG    | run_cmd:348 | 	| FP_sp_uhf_antProtocolTypes.h         |      Yes |      None |
+2025-09-09 12:03:28,547 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:28,547 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:28,548 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:28,548 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:28,548 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:28,561 | DEBUG    | run_cmd:348 | 	| FP_sp_uhf_antClientApp.c             |      Yes |         6 |
+2025-09-09 12:03:28,627 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:28,630 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/solar_panels"...

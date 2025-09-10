@@ -1,0 +1,1927 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://endurosat.com/devguide/devguide_scripting.html">
+      
+      
+        <link rel="prev" href="devguide_eth.html">
+      
+      
+        <link rel="next" href="../assets/src-docs/index.html">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.49">
+    
+    
+      
+        <title>On-board scripting - EnduroSat On-Board Computer SDK Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.6f8fc17f.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+        <script src="https://unpkg.com/iframe-worker/shim"></script>
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+   <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../assets/javascripts/glightbox.min.js"></script></head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#current-limitations-on-script-usage-in-the-obc-environment" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="EnduroSat On-Board Computer SDK Documentation" class="md-header__button md-logo" aria-label="EnduroSat On-Board Computer SDK Documentation" data-md-component="logo">
+      
+  <img src="../EnduroSat_horLogo_symbol@2x-min.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            EnduroSat On-Board Computer SDK Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              On-board scripting
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../index.html" class="md-tabs__link">
+        
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../quickstart.html" class="md-tabs__link">
+        
+  
+    
+  
+  Quick-start Guide
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="devguide_dirstructure.html" class="md-tabs__link">
+          
+  
+  Developer's Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../assets/src-docs/index.html" class="md-tabs__link">
+        
+  
+    
+  
+  Code Reference
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../reference_docs.html" class="md-tabs__link">
+        
+  
+    
+  
+  Reference documents
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../change_history.html" class="md-tabs__link">
+        
+  
+    
+  
+  Change history
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../contacts.html" class="md-tabs__link">
+        
+  
+    
+  
+  Contacts
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="EnduroSat On-Board Computer SDK Documentation" class="md-nav__button md-logo" aria-label="EnduroSat On-Board Computer SDK Documentation" data-md-component="logo">
+      
+  <img src="../EnduroSat_horLogo_symbol@2x-min.png" alt="logo">
+
+    </a>
+    EnduroSat On-Board Computer SDK Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quickstart.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Quick-start Guide
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Developer's Guide
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Developer's Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_dirstructure.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Directory structure
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_hldesign.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    High-Level Design
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_cmake.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Build structure
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    OBC configuration
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            OBC configuration
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_buildcfg.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Build-time configuration
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_sysconfig.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Run-time configuration
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Development recipes
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            Development recipes
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_newcomp.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Extending the SDK with new components
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_esps_cmd_extend.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Extending the set of OBC supported commands
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_fwupd.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Bootloader and firmware updates handling
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_debugtrace.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Debug and trace
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_assertions.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Assertions
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_datacache.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Data Cache
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_telemetry.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Telemetry
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_eps.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    EPS configuration
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5_9" id="__nav_3_5_9_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Operations
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_5_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5_9">
+            <span class="md-nav__icon md-icon"></span>
+            Operations
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_conops.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Concept of Operations
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_user_payloads.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    User Payloads
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_aocs.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Attitude and Orbit Control
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_onboard_scheduler.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Onboard Scheduler
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_cubeadcs_gen2_service.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    CubeADCS Gen2 Service
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_operations_guide.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Operations Guide
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_pm.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Performance monitor
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Connectivity
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            Connectivity
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_eth.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Ethernet
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    On-board scripting
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="devguide_scripting.html" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    On-board scripting
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#current-limitations-on-script-usage-in-the-obc-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      Current limitations on script usage in the OBC environment
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extending-your-micropython-scripts-with-more-functionalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Extending your MicroPython scripts with more functionalities
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#obc-specific-micropython-extensions" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBC-specific MicroPython extensions
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/src-docs/index.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Reference
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference_docs.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Reference documents
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../change_history.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Change history
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contacts.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contacts
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  <h1>On-board scripting</h1>
+
+<p>The utilization of scripting on-board satellites offers a plethora of significant benefits that enhance both operational efficiency and flexibility. Scripting allows for the dynamic modification of satellite behavior without the need for direct intervention or reprogramming from ground control, thereby reducing the latency in command execution and enabling more responsive adaptation to unforeseen situations or opportunities for data collection. Furthermore, it facilitates the automation of routine tasks, such as data processing and system diagnostics, which minimizes human error and frees up valuable time for scientists and engineers to focus on more critical decision-making processes. The lightweight nature of scripts also means that updates and adjustments can be conveyed with minimal bandwidth usage, an essential consideration given the constraints of space-to-ground communication. Ultimately, the ability to script operations on-board satellites significantly enhances their autonomy, agility, and potential scientific yield, opening new horizons in space exploration and utilization.</p>
+<p><abbr title="On-board Computer">OBC</abbr> supports scripting through its embedded <a href="https://micropython.org/">MicroPython</a> <abbr title="Virtual Machine">VM</abbr>. While the current level of integration between the MicroPython <abbr title="Virtual Machine">VM</abbr> and the rest of the <abbr title="On-board Computer">OBC</abbr> software services is still limited, EnduroSat is actively working on improving the scripting capabilities of the SDK to enable users to do more without the need to modify the <abbr title="On-board Computer">OBC</abbr> firmware in space.</p>
+<p>This chapter will dive in to the specifics of using MicroPython scripts in the <abbr title="On-board Computer">OBC</abbr> environment and provide more insights on:</p>
+<ul>
+<li>Limitations on script execution in the <abbr title="On-board Computer">OBC</abbr> environment.</li>
+<li>Extending the MicroPython engine with additional functionalities accessible from scripts.</li>
+<li>What users can do with the currently available MicroPython <abbr title="On-board Computer">OBC</abbr> extensions <em>(a.k.a. bindings)</em>.</li>
+</ul>
+<h2 id="current-limitations-on-script-usage-in-the-obc-environment">Current limitations on script usage in the <abbr title="On-board Computer">OBC</abbr> environment</h2>
+<p>The MicroPython release integrated into the <abbr title="On-board Computer">OBC</abbr> SDK at the time of writing this document is <code>1.20.0</code>. The most current official version of the MicroPython <abbr title="Virtual Machine">VM</abbr> available for download at this time is <code>1.22.2</code>. This means the <abbr title="On-board Computer">OBC</abbr> is almost on the tip of the MicroPython repository and as such supports the latest MicroPython features. Still, there are some limitations in the <abbr title="On-board Computer">OBC</abbr> MicroPython port introduced to ensure risk-free operation in an <abbr title="Real-Time Operating System">RTOS</abbr> context. The following considerations have to be taken into account before you decide whether MicroPython scripts could work well for your particular use-case:</p>
+<ol>
+<li>Only one script can be executed at a time (i.e. no parallel script execution).</li>
+<li>If a script implements an endless loop and never exits, the MicroPython service will terminate the script as soon as the user-specified maximum execution time elapses. This ensures that badly behaving scripts cannot block the script execution queue indefinitely.</li>
+<li>
+<p>The <abbr title="On-board Computer">OBC</abbr> build has a special heap area in RAM, reserved exclusively for MicroPython script execution. This memory region is at the disposal of the currently running script and can be fully reused again when the script finishes execution, but the region is of limited size, since the <abbr title="On-board Computer">OBC</abbr> <abbr title="MicroController Unit">MCU</abbr> has only 1MB of RAM for all of its functionalities. This heap region size is currently <code>120KB</code> which should be sufficient for many use-cases, but it may not cover all scenarios needed. The heap area is cleared automatically after a script finishes execution.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>If you need to adjust the size of the MicroPython heap region, you can do so in two ways:</p>
+<ul>
+<li>Provide a preprocessor global symbol with the name <code>UPY_HEAP_SIZE_KB</code> and set it to the size of the heap region in kilobytes.</li>
+<li>Modify <code>&lt;OBC SDK&gt;/espf/core/middlewares/external/micropython/ports/obc/CMakeLists.txt</code> directly by changing the following line:
+        <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="nb">set</span><span class="p">(</span><span class="s">UPY_HEAP_SIZE_KB</span><span class="w"> </span><span class="s2">&quot;120&quot;</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div></li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>The MicroPython garbage collector (<abbr title="Python Garbage Collector mechanism">GC</abbr>) is a runtime memory reference tracking mechanism which ensures that heap memory is freed when not needed anymore. It is automatically executed by the <abbr title="Virtual Machine">VM</abbr> but it may take some time before it does, so you can force it to free some heap by a direct call as shown in the following snippet:
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">import</span><span class="w"> </span><span class="n">gc</span>
+
+<span class="cp"># do some processing</span>
+<span class="cp"># ...</span>
+
+<span class="cp"># call garbage collector to free some memory</span>
+<span class="n">gc</span><span class="p">.</span><span class="n">collect</span><span class="p">()</span>
+</code></pre></div></td></tr></table></div></p>
+<h3 id="performance-and-expectations">Performance and Expectations:</h3>
+<ul>
+<li>
+<p><strong>Limited Resources:</strong> On microcontroller units (MCUs) or in constrained environments, memory is a precious resource. The <code>gc.collect()</code> call forces a garbage collection cycle, which can momentarily pause execution as it reclaims memory from objects no longer in use.</p>
+</li>
+<li>
+<p><strong>Manual vs. Automatic <abbr title="Python Garbage Collector mechanism">GC</abbr>:</strong> Unlike CPython, where garbage collection runs periodically without explicit invocation, MicroPython's garbage collector might require manual intervention (<code>gc.collect()</code>) to ensure efficient memory usage, especially after a large number of allocations and deallocations have occurred.</p>
+</li>
+<li>
+<p><strong>Performance Impact:</strong> Invoking <code>gc.collect()</code> can have a noticeable performance impact because it halts the execution of your program to perform the cleanup. This behavior is more pronounced in real-time applications where timing and responsiveness are critical.</p>
+</li>
+</ul>
+<h3 id="typical-use-cases">Typical Use Cases:</h3>
+<ul>
+<li>
+<p><strong>After Significant Deallocations:</strong> If your script has just freed up a substantial amount of memory (e.g., by discarding large data structures), manually invoking <code>gc.collect()</code> can immediately reclaim this space, making it available for future allocations.</p>
+</li>
+<li>
+<p><strong>Before Memory-Intensive Operations:</strong> If you're about to perform an operation that requires a significant amount of memory, manually running <code>gc.collect()</code> can help ensure that sufficient space is available, potentially avoiding memory allocation issues.</p>
+</li>
+<li>
+<p><strong>In Real-Time or Performance-Sensitive Applications:</strong> While it seems counterintuitive, manually managing garbage collection (deciding when to call <code>gc.collect()</code>) can actually benefit real-time applications. You can schedule garbage collection during periods of low activity to minimize impact on performance and responsiveness.</p>
+</li>
+<li>
+<p><strong>In Long-Running Applications:</strong> To prevent sporadic execution pauses due to automatic garbage collection, you might choose to disable automatic <abbr title="Python Garbage Collector mechanism">GC</abbr> and instead periodically invoke <code>gc.collect()</code> at controlled times in long-running applications, such as server processes or background tasks.</p>
+</li>
+</ul>
+<h3 id="specifics-to-micropython">Specifics to MicroPython:</h3>
+<ul>
+<li>
+<p><strong>Explicit Control is Often Necessary:</strong> Given the constrained environment, MicroPython gives developers the tool (<code>gc.collect()</code>) to manage memory more explicitly. This empowers developers but also places the responsibility on them to use it wisely.</p>
+</li>
+<li>
+<p><strong>Considerations for Use:</strong> Before invoking <code>gc.collect()</code>, it's crucial to consider the current state of your application and whether the potential pause in execution could adversely affect the user experience or the application's performance.</p>
+</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>If you need to execute a complicated script which requires more memory than the available amount reserved in the <abbr title="On-board Computer">OBC</abbr> build, you can split your script in several parts and keep script execution state in an external context <em>(e.g. in a file on the <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card)</em> to have continuity in your script execution. Binding the different scripts together is possible by using the <abbr title="On-board Computer">OBC</abbr>'s <abbr title="Onboard Scheduler Service">OSS</abbr> which will let you run multiple scripts in a sequence.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Importing of MicroPython modules from the <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card is supported, but you should remember that such modules get completely loaded into the same heap area available to your script, and bigger modules may not even fit into the currently allocated heap region.
+There are some workarounds though - you can integrate commonly used scripts into your <abbr title="On-board Computer">OBC</abbr> firmware as so called <em>frozen modules</em> (explained in more detail <a href="#embedding-micropython-modules-in-the-obc-firmware">here</a>), which places the module data in FLASH ROM and leaves more RAM available in the heap region. Since FLASH is more abundant than RAM in the <abbr title="On-board Computer">OBC</abbr> <abbr title="MicroController Unit">MCU</abbr>, this could serve well some particular scenarios, but it is not coming for free, since it leaves less FLASH for other <abbr title="On-board Computer">OBC</abbr> features and also requires a firmware update in case the embedded modules in FLASH must change.</p>
+</div>
+</li>
+<li>
+<p>There are many existing external modules available for MicroPython, but only some of them are enabled in the <abbr title="On-board Computer">OBC</abbr> port. This is to minimize the overall FLASH usage for the MicroPython feature. In case you need to add or remove embedded modules from the MicroPython port, this is possible by changing the build configuration (see <a href="#extending-your-micropython-scripts-with-more-functionalities">here</a> for details).</p>
+</li>
+<li>
+<p>Have in mind that <code>print</code>ing from MicroPython to the standard output gets logged to a series of files in the form of a rolling buffer. These files are stored in the root <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card folder - <code>/sd/</code>.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>File naming goes in the following way:</p>
+<ul>
+<li><code>upy_log.dXY</code> where<ul>
+<li><code>X</code> may take the following values:
+    <br>ASCII('<em>o</em>') indicating the currently used file for writing
+    <br>ASCII('<em>x</em>') indicating the file is not currently being updated</li>
+<li><code>Y</code> may take the values in the range of ASCII(<code>0</code>) to ASCII(<code>9</code>) serving as a file slot number</li>
+</ul>
+</li>
+</ul>
+<p>The file splitting schema makes it easier to download bigger logs in parts using lower bandwidth radios such as <abbr title="Ultra-High Frequency (denotes radio communcation frequencies between 0.3-3 GHz)">UHF</abbr>. You should have in mind that those files will contain the combined output of all run scripts in the <abbr title="On-board Computer">OBC</abbr>. The individual traces are timestamped so you don't need to do it in your Python <code>print</code> statements explicitly.</p>
+</div>
+</li>
+</ol>
+<h2 id="extending-your-micropython-scripts-with-more-functionalities">Extending your MicroPython scripts with more functionalities</h2>
+<h3 id="micropython-built-in-modules">MicroPython built-in modules</h3>
+<p>The Python language is a powerful generic programming language but it wouldn't be as useful only on its own if it was not for the big ecosystem of modules which you can use in your scripts. The MicroPython <abbr title="On-board Computer">OBC</abbr> port already provides some standard built-in modules which you can use. These modules are implemented in the C programming language and are built as part of the <abbr title="On-board Computer">OBC</abbr> firmware.
+You can adapt this configuration per your needs by editing <code>&lt;OBC SDK&gt;/espf/core/middlewares/external/micropython/extmod/extmod.cmake</code>. If you want to add or remove one of the modules in the <code>extmod</code> folder, just modify the <code>MICROPY_SOURCE_EXTMOD</code> list. An example section of the CMake file is shown below:
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="nb">set</span><span class="p">(</span><span class="s">MICROPY_SOURCE_EXTMOD</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modbinascii.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modcryptolib.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/moductypes.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modhashlib.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modheapq.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modjson.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modos.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modplatform.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modrandom.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modre.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modselect.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modsocket.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modssl_axtls.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modssl_mbedtls.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modtime.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modwebsocket.c</span>
+<span class="w">    </span><span class="o">${</span><span class="nv">MICROPY_EXTMOD_DIR</span><span class="o">}</span><span class="s">/modwebrepl.c</span>
+<span class="p">)</span>
+</code></pre></div></td></tr></table></div></p>
+<h3 id="implementation-of-micropython-user-modules-in-the-obc-environment">Implementation of MicroPython user modules in the <abbr title="On-board Computer">OBC</abbr> environment</h3>
+<p>When you come to a point where you would like to expose certain C functionality already available in the <abbr title="On-board Computer">OBC</abbr> project to MicroPython, you actually need to implement a MicroPython C binding. There is a nice and informative guideline on the implementation of MicroPython user modules in C <a href="https://docs.micropython.org/en/v1.20.0/develop/extendingmicropython.html#extending-micropython-in-c">here</a>. Keep in mind that this is a generic guideline which may not take into account some adaptations made to the MicroPython <abbr title="On-board Computer">OBC</abbr> port. In this case it makes most sense to read both <abbr title="On-board Computer">OBC</abbr> SDK documentation and the MicroPython documentation together as complementary references.</p>
+<p>The MicroPython <abbr title="On-board Computer">OBC</abbr> port will search for external C modules in the following folder <code>&lt;OBC SDK&gt;/espf/core/services/upython/src/core/cmodules</code>. Each user module shall have its own folder and a <code>micropython.cmake</code> file inside it to describe the content of the module. You can find more details on the mechanics of the implementation in the official MicroPython documentation at this stage (see link above).</p>
+<h2 id="obc-specific-micropython-extensions"><abbr title="On-board Computer">OBC</abbr>-specific MicroPython extensions</h2>
+<p>At the time of writing this document, the MicroPython scripting host has access to the following <abbr title="On-board Computer">OBC</abbr>-specific functionalities:</p>
+<ul>
+<li><abbr title="On-board Computer">OBC</abbr> on-board <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card<ul>
+<li>basic file operations (<code>open</code>, <code>read</code>, <code>write</code>, <code>close</code>)</li>
+<li>some additional file system operations such as <code>mkdir</code>, <code>rmdir</code>, <code>stat</code>, <code>listdir</code>, <code>rename</code>, <code>remove</code>, etc.</li>
+</ul>
+</li>
+<li><abbr title="EnduroSat Protocol Stack">ESPS</abbr> RS485 communication<ul>
+<li>direct execution of <abbr title="On-board Computer">OBC</abbr> <abbr title="EnduroSat Protocol Stack">ESPS</abbr> <abbr title="ESPS I Command Protocol">CP</abbr>/<abbr title="Function Protocol (a custom command and query protocol for ESPS I)">FP</abbr> commands implemented by the <abbr title="On-board Computer">OBC</abbr></li>
+<li>sending of <abbr title="EnduroSat Protocol Stack">ESPS</abbr> <abbr title="Function Protocol (a custom command and query protocol for ESPS I)">FP</abbr> commands to remote nodes on the RS485 bus</li>
+</ul>
+</li>
+<li><abbr title="Cubesat Space Protocol">CSP</abbr> CAN communication<ul>
+<li>direct execution of <abbr title="Cubesat Space Protocol">CSP</abbr> commands implemented by the <abbr title="On-board Computer">OBC</abbr></li>
+<li>sending of <abbr title="Cubesat Space Protocol">CSP</abbr> commands to remote nodes on the CAN bus</li>
+</ul>
+</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>All specific MicroPython extensions provided by EnduroSat are accompanied by dedicated <em>dummy</em> interface Python modules which can be imported in your favorite Python <abbr title="Integrated Development Environment">IDE</abbr> so that you have function documentation and parameter type hints when writing your MicroPython scripts for the <abbr title="On-board Computer">OBC</abbr> board.
+You can find those modules under the corresponding module implementation directory:</p>
+<ul>
+<li><code>&lt;OBC SDK&gt;/espf/core/services/upython/src/core/cmodules/&lt;extension name&gt;/upy_&lt;extension name&gt;.py</code></li>
+</ul>
+<p>For example, the path to the <code>obc_comm_gw</code> Python module description is:</p>
+<ul>
+<li><code>&lt;OBC SDK&gt;/espf/core/services/upython/src/core/cmodules/obc_comm_gw/obc_comm_gw.py</code></li>
+</ul>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Note</p>
+<p>The MicroPython extensions implemented by EnduroSat do not support named function arguments (a.k.a. <code>kwargs</code>) in order to conserve RAM. You can still implement your own extensions and
+support named arguments if you need to.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Apart from the <abbr title="On-board Computer">OBC</abbr>-specific extensions, you can also import the Python <code>struct</code> module which is embedded in the <abbr title="On-board Computer">OBC</abbr> firmware by default.</p>
+</div>
+<p>The following paragraphs will look into some examples of how you can use the different <abbr title="On-board Computer">OBC</abbr>-specific functionalities within <abbr title="On-board Computer">OBC</abbr> MicroPython scripts.</p>
+<h3 id="working-with-files-from-obc-micropython-scripts">Working with files from <abbr title="On-board Computer">OBC</abbr> MicroPython scripts</h3>
+<p>The low-level file operations such as reading and writing are implemented as regular MicroPython <abbr title="Python Virtual File System abstraction which is integrated with the OBC FATFS file system giving access to SD storage from Python scripts">VFS</abbr> abstraction extensions and as such, those are accessible directly without the importing of any external Python module.
+Here is a short example of opening a file and writing to it:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="c1"># write 100 lines to a text file</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&quot;foo.txt&quot;</span><span class="p">,</span> <span class="s2">&quot;w&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">100</span><span class="p">):</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;line </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+
+<span class="c1"># read the produced text file and print each line in the MicroPython trace</span>
+<span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">)</span>
+<span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="n">line</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">readline</span><span class="p">()</span>
+
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">line</span><span class="p">:</span>
+        <span class="k">break</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="n">line</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<p>Sometimes you need something extra when working with files such as creating or removing folders, renaming and deleting files, etc. Those and other operations are accessible through the <abbr title="On-board Computer">OBC</abbr>-specific <code>fmng</code> Python module. Details on the available operations and their parameters are available in <code>&lt;OBC SDK&gt;/espf/core/services/upython/src/core/cmodules/fmng/fmng.py</code>.<br></p>
+<p>Here are some usage examples:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">fmng</span>                                 <span class="c1"># import the OBC FileManager module</span>
+
+<span class="n">fmng</span><span class="o">.</span><span class="n">mkfs</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">)</span>                               <span class="c1"># format the SD card and create an empty FatFS partition</span>
+<span class="n">fmng</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="s2">&quot;logs&quot;</span><span class="p">)</span>                          <span class="c1"># create a folder &#39;logs&#39; under the FS root (which will eventually end up under &#39;/sd/logs/&#39;))</span>
+<span class="n">fmng</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s2">&quot;trace.log&quot;</span><span class="p">,</span> <span class="s2">&quot;old_trace.log&quot;</span><span class="p">)</span>   <span class="c1"># rename the &#39;trace.log&#39; file to &#39;old_trace.log&#39;</span>
+</code></pre></div></td></tr></table></div>
+<p>Most of the file operations exported through the <code>fmng</code> Python module raise exceptions when an error occurs during execution, so if you want to handle errors gracefully you should place all your <code>fmng</code> calls in a <code>try-except</code> block:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">try</span><span class="p">:</span>
+    <span class="n">fmng</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s2">&quot;trace.log&quot;</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+    <span class="c1"># handle removal error or print it</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">e</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<h3 id="communicating-from-micropython-scripts">Communicating from MicroPython scripts</h3>
+<p>All communication from scripts is available through the <code>obc_comm_gw</code> Python module. It allows you to call any <code>FP/CP</code> command implemented by the <abbr title="On-board Computer">OBC</abbr> directly, as if it has been received on the <abbr title="EnduroSat Protocol Stack">ESPS</abbr> bus, and additionally provides sending of <code>FP</code> commands to remote nodes on the bus. You can also execute <abbr title="On-board Computer">OBC</abbr> <abbr title="Cubesat Space Protocol">CSP</abbr> commands on the loopback interface or send remote <abbr title="Cubesat Space Protocol">CSP</abbr> commands to other nodes on the CAN bus.</p>
+<div class="admonition warning">
+<p class="admonition-title">Note</p>
+<p><code>obc_comm_gw</code> does not interpret the commands but only provides a low-level gateway from/to MicroPython to send and receive binary data from specific communication interfaces of the <abbr title="On-board Computer">OBC</abbr>.</p>
+</div>
+<p>Here are some usage examples:</p>
+<ul>
+<li>
+<p>sending a local <abbr title="On-board Computer">OBC</abbr> <abbr title="Function Protocol (a custom command and query protocol for ESPS I)">FP</abbr> command</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">obc_comm_gw</span><span class="w"> </span><span class="kn">import</span> <span class="o">*</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;sending local FP command...&quot;</span><span class="p">)</span>
+
+<span class="c1"># reserve space on the heap for the response</span>
+<span class="n">resp_buf</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="mi">200</span><span class="p">)</span>
+
+<span class="c1"># prepare the request bytes</span>
+<span class="n">req_buf</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;</span><span class="se">\x00\x01\x00\x00\x00\x00\x00\x00\x00</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="c1"># send the command with default parameters, hence it is assumed that the OBC executes the command directly</span>
+<span class="p">(</span><span class="n">op_status</span><span class="p">,</span> <span class="n">resp_size</span><span class="p">)</span> <span class="o">=</span> <span class="n">fp_send</span><span class="p">(</span><span class="n">req_buf</span><span class="p">,</span> <span class="n">resp_buf</span><span class="p">)</span>
+
+<span class="c1"># check operation status and print response</span>
+<span class="k">if</span> <span class="n">op_status</span> <span class="o">==</span> <span class="n">COMM_GW_RES_OK</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">resp_size</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot; bytes received&quot;</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s1">&#39;response = [</span><span class="si">{</span><span class="s2">&quot; &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="nb">hex</span><span class="p">(</span><span class="n">resp_buf</span><span class="p">[</span><span class="n">b</span><span class="p">])</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="nb">min</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="n">resp_size</span><span class="p">))])</span><span class="si">}</span><span class="s1"> ...]&#39;</span>
+    <span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;error: &quot;</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">op_status</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+</li>
+<li>
+<p>sending a remote node <abbr title="Function Protocol (a custom command and query protocol for ESPS I)">FP</abbr> command</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">obc_comm_gw</span><span class="w"> </span><span class="kn">import</span> <span class="o">*</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;sending a remote FP command...&quot;</span><span class="p">)</span>
+
+<span class="c1"># reserve space on the heap for the response</span>
+<span class="n">resp_buf</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="mi">200</span><span class="p">)</span>
+
+<span class="c1"># prepare the request bytes</span>
+<span class="n">req_buf</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;</span><span class="se">\x00\x01\x00\x00\x00\x00\x00\x00\x00</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="c1"># send the command with normal priority to node MAC address 0x34 connected to the ESPS system bus and wait for 4 sec max to receive a response</span>
+<span class="p">(</span><span class="n">op_status</span><span class="p">,</span> <span class="n">resp_size</span><span class="p">)</span> <span class="o">=</span> <span class="n">fp_send</span><span class="p">(</span><span class="n">req_buf</span><span class="p">,</span> <span class="n">resp_buf</span><span class="p">,</span> <span class="mh">0x34</span><span class="p">,</span> <span class="n">ESPS_SYS_BUS_ID</span><span class="p">,</span> <span class="n">FP_PRIO_NORMAL</span><span class="p">,</span> <span class="mi">4000</span><span class="p">)</span>
+
+<span class="c1"># check operation status and print response</span>
+<span class="k">if</span> <span class="n">op_status</span> <span class="o">==</span> <span class="n">COMM_GW_RES_OK</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">resp_size</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot; bytes received&quot;</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s1">&#39;response = [</span><span class="si">{</span><span class="s2">&quot; &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="nb">hex</span><span class="p">(</span><span class="n">resp_buf</span><span class="p">[</span><span class="n">b</span><span class="p">])</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="nb">min</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="n">resp_size</span><span class="p">))])</span><span class="si">}</span><span class="s1"> ...]&#39;</span>
+    <span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;error: &quot;</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">op_status</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Sending a remote <abbr title="Function Protocol (a custom command and query protocol for ESPS I)">FP</abbr> command requires that you specify the destination node address and <abbr title="EnduroSat Protocol Stack">ESPS</abbr> bus ID (currently only <code>ESPS_SYS_BUS_ID</code> is supported, but the situation may change in the future). The message priority and timeout value are optional.</p>
+</div>
+</li>
+<li>
+<p>sending a local <abbr title="Cubesat Space Protocol">CSP</abbr> command</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span>
+<span class="normal">28</span>
+<span class="normal">29</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">obc_comm_gw</span><span class="w"> </span><span class="kn">import</span> <span class="o">*</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;sending a remote CSP command...&quot;</span><span class="p">)</span>
+
+<span class="c1"># reserve space on the heap for the response</span>
+<span class="n">resp_buf</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="mi">200</span><span class="p">)</span>
+
+<span class="c1"># ping OBC through the CSP loopback interface 10 times with different data...</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;[</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1">] sending CSP ping command&#39;</span><span class="p">)</span>
+    <span class="n">req_buf</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">([</span><span class="n">i</span><span class="p">]</span> <span class="o">*</span> <span class="mi">180</span><span class="p">)</span>
+
+    <span class="c1"># port 1 is the Ping command port implemented in the OBC</span>
+    <span class="p">(</span><span class="n">op_status</span><span class="p">,</span> <span class="n">resp_size</span><span class="p">)</span> <span class="o">=</span> <span class="n">csp_send</span><span class="p">(</span>
+        <span class="n">req_buf</span><span class="p">,</span>
+        <span class="n">resp_buf</span><span class="p">,</span>
+        <span class="n">CSP_LOCAL_ADDR</span><span class="p">,</span>
+        <span class="mi">1</span><span class="p">,</span>
+        <span class="n">CSP_PRIO_NORMAL</span><span class="p">,</span>
+        <span class="n">CSP_O_NONE</span><span class="p">,</span>
+        <span class="mi">150</span>
+    <span class="p">)</span>
+
+    <span class="k">if</span> <span class="p">(</span><span class="n">op_status</span> <span class="o">==</span> <span class="n">COMM_GW_RES_OK</span><span class="p">)</span> <span class="ow">or</span> <span class="p">(</span><span class="n">op_status</span> <span class="o">==</span> <span class="n">COMM_GW_RES_OK_PARTIAL</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">resp_size</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot; bytes received&quot;</span><span class="p">)</span>
+
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;response = [</span><span class="si">{</span><span class="s2">&quot; &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="nb">hex</span><span class="p">(</span><span class="n">resp_buf</span><span class="p">[</span><span class="n">b</span><span class="p">])</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="nb">min</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="n">resp_size</span><span class="p">))])</span><span class="si">}</span><span class="s1"> ...]&#39;</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;error: &quot;</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">op_status</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Sending a remote <abbr title="Cubesat Space Protocol">CSP</abbr> command only requires that you specify the actual destination node address instead of using <code>CSP_LOCAL_ADDR</code>.</p>
+</div>
+</li>
+</ul>
+<h3 id="importing-external-python-modules-from-the-obc-sd-card">Importing external Python modules from the <abbr title="On-board Computer">OBC</abbr> <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card</h3>
+<p>Sometimes Python scripts tend to get complicated and that requires splitting the functionality in more than one file. This way, one main script can make use of other helper script modules by importing them directly. MicroPython is not an exception and this functionality is supported. You can upload Python scripts on the <abbr title="On-board Computer">OBC</abbr> <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card and then import them from other scripts but there are certain points you have to take into account:</p>
+<ul>
+<li>To conserve memory, the MicroPython port for the <abbr title="On-board Computer">OBC</abbr> does not have an embedded Python compiler (only an interpreter). This means that scripts must be cross-compiled on a PC before uploaded to the <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card of the <abbr title="On-board Computer">OBC</abbr> so that they can be imported from other scripts.</li>
+<li>Imported scripts are loaded completely in the MicroPython heap which is of limited size. This implies that the more imports you make in your scripts, the less space you have for your main script. It is a lot more efficient in terms of memory to modify the scripts before cross-compiling them to include only the relevant parts which your main script uses, otherwise you may run out of heap easily.</li>
+</ul>
+<h3 id="embedding-micropython-modules-in-the-obc-firmware">Embedding MicroPython modules in the <abbr title="On-board Computer">OBC</abbr> firmware</h3>
+<p>When a MicroPython module is not expected to change and/or you don't want to upload it to the <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card when you need it, there is the option of embedding it as part of the <abbr title="On-board Computer">OBC</abbr> firmware image. You can do that easily by adding your Python script file to <code>&lt;OBC SDK&gt;/espf/core/middlewares/external/micropython/ports/obc/manifest.py</code> in the following way:</p>
+<p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">module</span><span class="p">(</span><span class="s2">&quot;foo.py&quot;</span><span class="p">,</span> <span class="n">base_path</span><span class="o">=</span><span class="s2">&quot;&lt;relative path to foo.py&gt;&quot;</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+This file is processed by a CMake command during the <abbr title="On-board Computer">OBC</abbr> SDK build and including your Python script in the list will ensure that it is cross-compiled and embedded in the final <abbr title="On-board Computer">OBC</abbr> image for direct use in other scripts.</p>
+<h3 id="cross-compiling-your-python-scripts-on-pc">Cross-compiling your Python scripts on PC</h3>
+<p>There is a small automation provided in the <abbr title="On-board Computer">OBC</abbr> SDK to make Python script cross-compilation easier for end users. If you want to use it instead of calling <code>mpy-cross</code> manually, you can do the following:</p>
+<ul>
+<li>Place your Python scripts under <code>&lt;OBC SDK&gt;/espf/core/services/upython/src/core/pymodules</code>.</li>
+<li>
+<p>Run the <code>build_ext_mpy_files</code> build target in the <abbr title="On-board Computer">OBC</abbr> SDK Eclipse project.</p>
+<p><a class="glightbox" href="../assets/img/upy_cross_compile_build_target_eclipse.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="OBC SDK Eclipse project build target for MicroPython scripts cross compilation" src="../assets/img/upy_cross_compile_build_target_eclipse.png" /></a></p>
+</li>
+<li>
+<p>If the execution is successful, you will find your <code>mpy</code> pre-compiled scripts in the <code>&lt;OBC SDK&gt;/espf/core/services/upython/src/core/mpy_output</code> folder.</p>
+</li>
+<li>Now you can upload any of those <code>mpy</code> files to your <abbr title="On-board Computer">OBC</abbr> <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card and you can import them directly in your scripts.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Please have in mind that the MicroPython cross-compiler will complain on any language violations or invalid constructs, but it cannot detect missing modules which you are trying to import, or errors that will happen at runtime due to the dynamic nature of Python.<br>
+Another thing to consider is the fact that the MicroPython environment may not support all language features and standard Python modules, because this is a subject of firmware configuration in the <abbr title="On-board Computer">OBC</abbr> SDK. For that reason, testing your Python code with a PC-based Python runtime does not always guarantee it will work properly on the MicroPython runtime.</p>
+<p>The best way to ensure your scripts are running fine is to try to run them directly on the <abbr title="On-board Computer">OBC</abbr> board. Since there is no way to debug those scripts line by line, you must use <code>print()</code> statements to trace the script execution. The <abbr title="Virtual Machine">VM</abbr> will automatically take care of reporting exceptions or missing module imports when attempting to run the script so you don't need to trace that explicitly on your side.</p>
+</div>
+<h3 id="using-fidl-generated-micropython-c-bindings">Using <abbr title="Franca Interface Definition Language">FIDL</abbr>-generated MicroPython C bindings</h3>
+<p>To efficiently utilize certain functionalities in MicroPython scripts, it's best to implement those parts in C and integrate them into the <abbr title="On-board Computer">OBC</abbr> firmware image (i.e., the FLASH ROM). This approach significantly conserves RAM (which is less abundant than FLASH in the <abbr title="On-board Computer">OBC</abbr> <abbr title="MicroController Unit">MCU</abbr>), leaving more available space for your primary script, even when importing external modules. This benefit is particularly noticeable with modules containing numerous classes and functions. In Python, each of these components is represented by internal structures that consume memory, which must be accessible to the interpreter during script execution. To address this issue, EnduroSat offers a MicroPython code generator that supports <abbr title="Function Protocol (a custom command and query protocol for ESPS I)">FP</abbr> commands serialization/deserialization<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. This tool allows for the creation of C extensions for the MicroPython environment from <abbr title="Franca Interface Definition Language">FIDL</abbr> files, which manifest as MicroPython modules. These modules can be imported directly into your scripts without requiring additional heap memory for the process.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><abbr title="Franca Interface Definition Language">FIDL</abbr>-based communication is the primary method for interacting with EnduroSat modules. As discussed in earlier chapters, the <code>obc_comm_gw</code> Python module enables the sending of <abbr title="Function Protocol (a custom command and query protocol for ESPS I)">FP</abbr> commands to the <abbr title="On-board Computer">OBC</abbr> or other nodes on the <abbr title="EnduroSat Protocol Stack">ESPS</abbr> bus. However, <code>obc_comm_gw</code> does not manage data interpretation, which is where the <abbr title="Franca Interface Definition Language">FIDL</abbr>-based generator proves invaluable. By using this generator in conjunction with <code>obc_comm_gw</code>, you can develop efficient and maintainable scripts. These scripts won't need to decode raw bytes and can instead directly issue high-level commands to external modules.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Example usage</p>
+<p>We will look into an example generation using one of the standard <abbr title="Franca Interface Definition Language">FIDL</abbr> files in the <abbr title="On-board Computer">OBC</abbr> SDK, i.e. <code>time.fidl</code> located in <code>&lt;OBC SDK&gt;/espf/core/fidl/obc/fp/time.fidl</code>.</p>
+<p>To facilitate addition of <abbr title="Franca Interface Definition Language">FIDL</abbr> bindings for uPy in the project, there is a helper Python script which you can use: <code>&lt;OBC SDK&gt;/espf/core/services/upython/src/core/cmodules/gen-upy-binding.py</code>.</p>
+<ul>
+<li>you can call the script in the following way to include <code>time.fidl</code> as part of your CMake project:</li>
+</ul>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>py<span class="w"> </span>gen-upy-binding.py<span class="w"> </span>--fidl-root<span class="w"> </span><span class="s2">&quot;../../../../../fidl&quot;</span><span class="w"> </span>-f<span class="w"> </span>--usermod-cmake<span class="w"> </span><span class="s2">&quot;micropython.cmake&quot;</span><span class="w"> </span>--fidl<span class="w"> </span><span class="s2">&quot;time.fidl&quot;</span>
+</code></pre></div></td></tr></table></div>
+<p>This will generate all necessary CMake files to generate your uPy bindings during the project build and will include those CMake files in <code>micropython.cmake</code> which is what micropython build executes when user modules have to be built.</p>
+<ul>
+<li>now clean the <abbr title="On-board Computer">OBC</abbr> project, build it and flash it on your <abbr title="On-board Computer">OBC</abbr> board</li>
+</ul>
+<p>Finally we can create a simple script which imports our newly generated <code>upy_time</code> module and prints the current time in the console:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">obc_comm_gw</span><span class="w"> </span><span class="kn">import</span> <span class="o">*</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">upy_time</span>
+
+<span class="c1"># reserve space on the heap for the response</span>
+<span class="n">resp_buf</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span>
+
+<span class="c1"># send the command with default parameters, hence it is assumed that the OBC executes the command directly</span>
+<span class="p">(</span><span class="n">op_status</span><span class="p">,</span> <span class="n">resp_size</span><span class="p">)</span> <span class="o">=</span> <span class="n">fp_send</span><span class="p">(</span><span class="n">upy_time</span><span class="o">.</span><span class="n">req_get_time</span><span class="p">(),</span> <span class="n">resp_buf</span><span class="p">)</span>
+
+<span class="c1"># check operation status and print response</span>
+<span class="k">if</span> <span class="n">op_status</span> <span class="o">==</span> <span class="n">COMM_GW_RES_OK</span><span class="p">:</span>
+    <span class="n">get_time_resp</span> <span class="o">=</span> <span class="n">upy_time</span><span class="o">.</span><span class="n">resp_get_time</span><span class="p">(</span><span class="n">resp_buf</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s1">&#39;hh:mm:ss = </span><span class="si">{</span><span class="n">get_time_resp</span><span class="o">.</span><span class="n">get_time</span><span class="p">()</span><span class="o">.</span><span class="n">get_hour</span><span class="p">()</span><span class="si">:</span><span class="s1">02</span><span class="si">}</span><span class="s1">:</span><span class="si">{</span><span class="n">get_time_resp</span><span class="o">.</span><span class="n">get_time</span><span class="p">()</span><span class="o">.</span><span class="n">get_min</span><span class="p">()</span><span class="si">:</span><span class="s1">02</span><span class="si">}</span><span class="s1">:</span><span class="si">{</span><span class="n">get_time_resp</span><span class="o">.</span><span class="n">get_time</span><span class="p">()</span><span class="o">.</span><span class="n">get_sec</span><span class="p">()</span><span class="si">:</span><span class="s1">02</span><span class="si">}</span><span class="s1">&#39;</span>
+    <span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;error: &quot;</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">op_status</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+</div>
+<h4 id="running-micropython-scripts-from-obc">Running MicroPython scripts from <abbr title="On-board Computer">OBC</abbr></h4>
+<p>We have looked into several MicroPython script examples which can be used with the <abbr title="On-board Computer">OBC</abbr> firmware but let's now find out how those can actually be executed on the <abbr title="On-board Computer">OBC</abbr> board and how you can monitor their output. This paragraph explains how MicroPython scripts can be run manually by users.</p>
+<p>To recap what you should already know from the previous chapters, the basic steps required for running a MicroPython script on the <abbr title="On-board Computer">OBC</abbr> board are:</p>
+<ol>
+<li>Write your Python script on a PC.</li>
+<li>Cross-compile it for the <abbr title="On-board Computer">OBC</abbr> MicroPython environment. The produced file will have an <code>mpy</code> extension.</li>
+<li>Upload the <code>mpy</code> file to the <abbr title="On-board Computer">OBC</abbr> <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card <em>(make sure that any dependent modules which are not part of the <abbr title="On-board Computer">OBC</abbr> firmware are also pre-compiled and uploaded to the <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card upfront)</em></li>
+<li>Use the <code>RequestScriptExecution()</code> method from the <code>&lt;OBC SDK&gt;/espf/core/fidl/obc/fp/obc_micropython.fidl</code> interface implemented by <abbr title="On-board Computer">OBC</abbr> to trigger the script execution.</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>If your script file is called <code>my_script.mpy</code>, then you have to use <code>my_script</code> <em>(without the extension)</em> as the value for the <code>script_full_name</code> input parameter to the <code>RequestScriptExecution</code> method. If you provide the extension as well you will get a similar error in the console:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="m">00</span>:47:00:<span class="w"> </span>ImportError:<span class="w"> </span>no<span class="w"> </span>module<span class="w"> </span>named<span class="w"> </span><span class="s1">&#39;my_script.mpy&#39;</span>
+<span class="m">00</span>:47:00:<span class="w"> </span>GC:<span class="w"> </span>total:<span class="w"> </span><span class="m">120000</span>,<span class="w"> </span>used:<span class="w"> </span><span class="m">2224</span>,<span class="w"> </span>free:<span class="w"> </span><span class="m">117776</span>
+<span class="m">00</span>:47:00:<span class="w">  </span>No.<span class="w"> </span>of<span class="w"> </span><span class="m">1</span>-blocks:<span class="w"> </span><span class="m">36</span>,<span class="w"> </span><span class="m">2</span>-blocks:<span class="w"> </span><span class="m">5</span>,<span class="w"> </span>max<span class="w"> </span>blk<span class="w"> </span>sz:<span class="w"> </span><span class="m">36</span>,<span class="w"> </span>max<span class="w"> </span>free<span class="w"> </span>sz:<span class="w"> </span><span class="m">7353</span>
+</code></pre></div></td></tr></table></div>
+</div>
+<p>Performing the steps above will execute the script, but you will not be able to see the output of it unless you download the produced <code>upy_log</code> on the <abbr title="Secure Digital (a flash memory card format)">SD</abbr> card (see <a href="#current-limitations-on-script-usage-in-the-obc-environment">here</a> for more details).<br></p>
+<p>Getting the file from the execution of the time script in the <a href="#using-fidl-generated-micropython-c-bindings">previous section</a> would reveal an output like:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="m">00</span>:56:16:<span class="w"> </span>hh:mm:ss<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">00</span>:56:16
+<span class="m">00</span>:56:16:<span class="w"> </span>GC:<span class="w"> </span>total:<span class="w"> </span><span class="m">120000</span>,<span class="w"> </span>used:<span class="w"> </span><span class="m">2096</span>,<span class="w"> </span>free:<span class="w"> </span><span class="m">117904</span>
+<span class="m">00</span>:56:16:<span class="w">  </span>No.<span class="w"> </span>of<span class="w"> </span><span class="m">1</span>-blocks:<span class="w"> </span><span class="m">31</span>,<span class="w"> </span><span class="m">2</span>-blocks:<span class="w"> </span><span class="m">5</span>,<span class="w"> </span>max<span class="w"> </span>blk<span class="w"> </span>sz:<span class="w"> </span><span class="m">36</span>,<span class="w"> </span>max<span class="w"> </span>free<span class="w"> </span>sz:<span class="w"> </span><span class="m">7355</span>
+</code></pre></div></td></tr></table></div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Script execution in the console always finishes with memory diagnostic data related to the execution of the last script.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="m">00</span>:56:16:<span class="w"> </span>GC:<span class="w"> </span>total:<span class="w"> </span><span class="m">120000</span>,<span class="w"> </span>used:<span class="w"> </span><span class="m">2096</span>,<span class="w"> </span>free:<span class="w"> </span><span class="m">117904</span>
+<span class="m">00</span>:56:16:<span class="w">  </span>No.<span class="w"> </span>of<span class="w"> </span><span class="m">1</span>-blocks:<span class="w"> </span><span class="m">31</span>,<span class="w"> </span><span class="m">2</span>-blocks:<span class="w"> </span><span class="m">5</span>,<span class="w"> </span>max<span class="w"> </span>blk<span class="w"> </span>sz:<span class="w"> </span><span class="m">36</span>,<span class="w"> </span>max<span class="w"> </span>free<span class="w"> </span>sz:<span class="w"> </span><span class="m">7355</span>
+</code></pre></div></td></tr></table></div>
+<p>The information may be used to optimize script memory usage.</p>
+</div>
+<p>Another way to check what the script outputs <em>(in real time)</em> is the <abbr title="On-board Computer">OBC</abbr> serial trace. The MicroPython service traces all printed script output with level <code>DEBUG</code>. As the default level of tracing is <code>WARN</code>, you will have to explicitly enable <code>DEBUG</code> traces for the <code>uart_core.c</code> module. You can do so via the <code>&lt;OBC SDK&gt;/espf/core/fidl/obc/fp/trace_level_config.fidl</code> by executing the <code>set_module_trace_level</code> command with the following arguments:</p>
+<ul>
+<li>module: <code>uart_core.c</code></li>
+<li>level: <code>DEBUG</code></li>
+</ul>
+<p>If you are supplying your <abbr title="On-board Computer">OBC</abbr> board from the standard <abbr title="Universal Serial Bus">USB</abbr>-C port, then you already have the <abbr title="Future Technology Devices International (a company specializing in USB technology and related drivers)">FTDI</abbr> serial connection to the board which can be used directly for <abbr title="On-board Computer">OBC</abbr> tracing unless there is <abbr title="Global Navigation Satellite System">GNSS</abbr> enabled in the runtime configuration. In such case, the serial trace port is moved to either <code>PC104</code> <code>UART8</code> or <code>UART7</code> interface depending on the <abbr title="On-board Computer">OBC</abbr> build configuration (refer to your <abbr title="On-board Computer">OBC</abbr> <abbr title="Hardware">HW</abbr> manual on the exact pin-out for those ports). You can connect to those ports using jumper wires and a <abbr title="Universal Serial Bus">USB</abbr>-<abbr title="Future Technology Devices International (a company specializing in USB technology and related drivers)">FTDI</abbr> adapter cable. Once you have the serial trace attached, open a terminal and start the port monitoring in the following way:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>python<span class="w"> </span>&lt;OBC<span class="w"> </span>SDK&gt;/other/scripts/trace_decode.py<span class="w"> </span>-p<span class="w"> </span>&lt;COM<span class="w"> </span>port<span class="w"> </span>name&gt;<span class="w"> </span>-b<span class="w"> </span><span class="m">115200</span>
+</code></pre></div></td></tr></table></div>
+<p>If the <code>DEBUG</code> filter is enabled as previously instructed, you will be able to immediately see the output from any started MicroPython script. In the case with the time script before, you should observe a similar output:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code>uart_core.c,83,DEBUG,2000-01-01<span class="w"> </span><span class="m">00</span>:56:16,00:56:16:<span class="w"> </span>hh:mm:ss<span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">00</span>:56:16
+uart_core.c,83,DEBUG,2000-01-01<span class="w"> </span><span class="m">00</span>:56:16,00:56:16:<span class="w"> </span>GC:<span class="w"> </span>total:<span class="w"> </span><span class="m">120000</span>,<span class="w"> </span>used:<span class="w"> </span><span class="m">2096</span>,<span class="w"> </span>free:<span class="w"> </span><span class="m">117904</span>
+uart_core.c,83,DEBUG,2000-01-01<span class="w"> </span><span class="m">00</span>:56:16,00:56:16:<span class="w">  </span>No.<span class="w"> </span>of<span class="w"> </span><span class="m">1</span>-blocks:<span class="w"> </span><span class="m">31</span>,<span class="w"> </span><span class="m">2</span>-blocks:<span class="w"> </span><span class="m">5</span>,<span class="w"> </span>max<span class="w"> </span>blk<span class="w"> </span>sz:<span class="w"> </span><span class="m">36</span>,<span class="w"> </span>max<span class="w"> </span>free<span class="w"> </span>sz:<span class="w"> </span><span class="m">7355</span>
+</code></pre></div></td></tr></table></div>
+<p>Happy scripting in space! <img alt="👽" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f47d.svg" title=":alien:" /></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:1">
+<p>The generator is an extension to the <em><abbr title="EnduroSat code generation framework based on FIDL file interface descriptions">macchiato</abbr></em> code generation framework and is available in the <abbr title="On-board Computer">OBC</abbr> SDK under <code>&lt;OBC SDK&gt;/other/scripts/gen/macchiato/macchiato.jar</code>.&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+<footer class="md-footer">
+  
+    <nav class="md-footer__inner md-grid" aria-label="footer.title">
+      
+        
+        <a href="devguide_eth.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Ethernet" rel="prev">
+          <div class="md-footer__button md-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+          </div>
+          <div class="md-footer__title">
+            <div class="md-ellipsis">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              Ethernet
+            </div>
+          </div>
+        </a>
+      
+      
+        
+        <a href="../assets/src-docs/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Code Reference" rel="next">
+          <div class="md-footer__title">
+            <div class="md-ellipsis">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              Code Reference
+            </div>
+          </div>
+          <div class="md-footer__button md-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+          </div>
+        </a>
+      
+    </nav>
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            <i>Privileged and confidential</i>
+          </div>
+        
+      </div>
+      <div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/company/endurosat/" target="_blank" rel="noopener" title="EnduroSat on LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5m282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+<script id="__config" type="application/json">{"base": "..", "features": ["content.code.copy", "content.code.annotate", "search.suggest", "search.highlight", "search.share", "navigation.tabs", "navigation.top", "toc.integrate"], "search": "../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+
+
+    
+      <script src="../assets/javascripts/bundle.88dd0f4e.min.js"></script>
+      
+        <script src="../javascripts/katex.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/contrib/auto-render.min.js"></script>
+      
+    
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
+</html>

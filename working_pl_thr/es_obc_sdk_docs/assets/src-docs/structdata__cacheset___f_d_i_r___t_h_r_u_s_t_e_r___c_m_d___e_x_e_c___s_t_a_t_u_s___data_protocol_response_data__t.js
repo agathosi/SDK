@@ -1,0 +1,5 @@
+var structdata__cacheset___f_d_i_r___t_h_r_u_s_t_e_r___c_m_d___e_x_e_c___s_t_a_t_u_s___data_protocol_response_data__t =
+[
+    [ "hdr", "structdata__cacheset___f_d_i_r___t_h_r_u_s_t_e_r___c_m_d___e_x_e_c___s_t_a_t_u_s___data_protocol_response_data__t.html#af4c544887d8217dcf2a193f4d7f345f5", null ],
+    [ "data", "structdata__cacheset___f_d_i_r___t_h_r_u_s_t_e_r___c_m_d___e_x_e_c___s_t_a_t_u_s___data_protocol_response_data__t.html#a5c56f012079abf14aa3dbcce7d446339", null ]
+];

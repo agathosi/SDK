@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_open_loop_command_rwl_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_open_loop_command_rwl_response_data__t.html#a52aa508aaa5e407f3cb01ed7fe146419", null ]
+];

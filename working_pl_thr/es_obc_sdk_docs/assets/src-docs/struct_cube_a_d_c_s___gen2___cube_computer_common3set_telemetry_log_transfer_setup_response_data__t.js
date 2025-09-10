@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_common3set_telemetry_log_transfer_setup_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_common3set_telemetry_log_transfer_setup_response_data__t.html#a0a49e61a7a1919f2a9089c41ffac8be8", null ]
+];

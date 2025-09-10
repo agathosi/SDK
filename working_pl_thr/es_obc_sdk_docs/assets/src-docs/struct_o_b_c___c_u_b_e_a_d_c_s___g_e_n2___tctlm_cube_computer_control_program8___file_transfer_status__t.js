@@ -1,0 +1,25 @@
+var struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t =
+[
+    [ "eFtp_state", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#ab401c5023537b88c9f6a996c9a21e4ea", null ],
+    [ "eUpgradeState", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#adb3982e541946b45194403c70f1f586d", null ],
+    [ "u32DataRemain", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a334a1c9144304d4257fbc2302c96cd38", null ],
+    [ "u32ErrorCode", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#aad15c1a4f18b9adafff07f2933c55258", null ],
+    [ "bBusyError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a59ed32b3a0579db13dfb8c82dd6b8795", null ],
+    [ "bFileMetaError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a5b5fd33731303ed62f80670d798bc24c", null ],
+    [ "bVersionError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a3bda50f7a98369927d804b13287cec28", null ],
+    [ "bNodeExistError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a999683f158c125181657bdac4fdfb3cd", null ],
+    [ "bNodeExpectError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a039dc7c604ba869fc15e54bac5c70746", null ],
+    [ "bFileCrcError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#ad942568dd8f315ff3515425dc9d68094", null ],
+    [ "bFileSizeError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a1de57b9a19ef770c31dcdaa47254d2e1", null ],
+    [ "bFileError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a3b590037e94ed69cb5fd8aece63cae2e", null ],
+    [ "bFileInvalidError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a9e46f2e726f6c807af2003e93d121931", null ],
+    [ "bFileFullError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#ad7696ac1b003a25f206909472f19d38d", null ],
+    [ "bFileEmptyError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a38143f035fffb338ae049dca1023ae35", null ],
+    [ "bReadError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a29e79a6af5edd3fce451c3ace47edb4e", null ],
+    [ "bWriteError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a5950bb129a32514c5977059a3852cbd3", null ],
+    [ "bEraseError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a2441880e7a7d5cb31a3726fc55df078a", null ],
+    [ "bFrameSizeError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a47afe94c875702930098a3a25269e00f", null ],
+    [ "bTimeoutError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#ab873f7ddefcf0d67534d195736405150", null ],
+    [ "bNodeCommsError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a970e388245221cb9c76d4f7ceb5daeac", null ],
+    [ "bNodeUsedError", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2___tctlm_cube_computer_control_program8___file_transfer_status__t.html#a2a6b045f43d6d0377bd92c04b4dd8cf9", null ]
+];

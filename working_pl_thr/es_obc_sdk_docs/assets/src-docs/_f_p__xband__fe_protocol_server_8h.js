@@ -1,0 +1,27 @@
+var _f_p__xband__fe_protocol_server_8h =
+[
+    [ "xband_fe_ServerApi_t", "structxband__fe___server_api__t.html", "structxband__fe___server_api__t" ],
+    [ "xband_fe_PROTOCOL_VERSION_MAJOR", "_f_p__xband__fe_protocol_server_8h.html#a6682af3f8c239eea0beeb9c65d1d0562", null ],
+    [ "xband_fe_PROTOCOL_VERSION_MINOR", "_f_p__xband__fe_protocol_server_8h.html#ad9d088be07b6f000d39040532cb46fbd", null ],
+    [ "pfxband_fe_get_obc_xband_fe_nvm_cfgRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#ac89b01d682ad8a5facfda2b89ee65462", null ],
+    [ "pfxband_fe_set_obc_xband_fe_nvm_cfgRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#a4784c9129e0de1e0891847c2b786536f", null ],
+    [ "pfxband_fe_get_status_reportRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#a45c42b76bda1f6ecd3c76d42a576eb61", null ],
+    [ "pfxband_fe_set_sys_mngr_run_modeRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#aa038d815e908f0599f41a8053cc1e7a5", null ],
+    [ "pfxband_fe_set_sys_mngr_standby_modeRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#a011afaa624b35d1528b25adf18a68297", null ],
+    [ "pfxband_fe_set_mod_all_paramsRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#ade32eda822e67efca7a4a5ff4a617457", null ],
+    [ "pfxband_fe_get_mod_all_paramsRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#ac9df62eb7447bc08ed4c090c1d59d75b", null ],
+    [ "pfxband_fe_set_tx_powerRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#a402634aef68403f1d7d79c5a05d1ba14", null ],
+    [ "pfxband_fe_get_tx_powerRequestHandler_t", "_f_p__xband__fe_protocol_server_8h.html#a414db7cdd4334fb43b67cde8210f3ca5", null ],
+    [ "xband_fe_registerServerApi", "_f_p__xband__fe_protocol_server_8h.html#a5bf4478d1a6cec54410b9e90ac6b01df", null ],
+    [ "xband_fe_getServerProtocolDescriptor", "_f_p__xband__fe_protocol_server_8h.html#ab4bdd08916fa15db670986289182065c", null ],
+    [ "xband_fe_get_obc_xband_fe_nvm_cfgResp", "_f_p__xband__fe_protocol_server_8h.html#ae00026211507e5a20c2a2a096f25c5f3", null ],
+    [ "xband_fe_set_obc_xband_fe_nvm_cfgResp", "_f_p__xband__fe_protocol_server_8h.html#a65c5bfffde8cf3283c5031b71def69d1", null ],
+    [ "xband_fe_get_status_reportResp", "_f_p__xband__fe_protocol_server_8h.html#a2a1a6e023bd69d9c9e3578f8999ab40f", null ],
+    [ "xband_fe_set_sys_mngr_run_modeResp", "_f_p__xband__fe_protocol_server_8h.html#a19bd194969535cefbf54b49023069355", null ],
+    [ "xband_fe_set_sys_mngr_standby_modeResp", "_f_p__xband__fe_protocol_server_8h.html#a22f51cefee9abcf5e85ba4b3be5a4148", null ],
+    [ "xband_fe_set_mod_all_paramsResp", "_f_p__xband__fe_protocol_server_8h.html#abb4396f7880266c6c531646e4485013d", null ],
+    [ "xband_fe_get_mod_all_paramsResp", "_f_p__xband__fe_protocol_server_8h.html#ab8a70caa8d7b5c5a860082a01cd99dc6", null ],
+    [ "xband_fe_set_tx_powerResp", "_f_p__xband__fe_protocol_server_8h.html#a27b59572fcbe12e887bc7a97acd1d02a", null ],
+    [ "xband_fe_get_tx_powerResp", "_f_p__xband__fe_protocol_server_8h.html#a401d3c352a1047edd44ba083a6440352", null ],
+    [ "FP_xband_feProtocolServerInfo", "_f_p__xband__fe_protocol_server_8h.html#aae140fb394828227bf4757174e20f3d2", null ]
+];

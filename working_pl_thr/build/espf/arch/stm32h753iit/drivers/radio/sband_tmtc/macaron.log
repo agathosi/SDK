@@ -1,0 +1,42 @@
+2025-09-09 12:03:52,098 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:52,098 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/radio/sband_tmtc/fp/config/deployment.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/radio/sband_tmtc/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:52,098 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:52,098 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:52,172 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:52,172 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:52,172 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:52,172 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:52,172 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:52,217 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:53,355 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:53,575 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:55,030 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:55,030 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:55,031 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:55,031 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:55,032 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:55,032 | DEBUG    | run_cmd:348 | 	               SBAND_TMTC    1.12   0x00000020 client          no                       
+2025-09-09 12:03:55,033 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - I am done. Give me more like this one!
+2025-09-09 12:03:55,078 | DEBUG    | run_cmd:348 | 	45   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/radio/sband_tmtc/fp/./SBAND_TMTC/v1.12/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:55,078 | DEBUG    | run_cmd:348 | 	45   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/radio/sband_tmtc/fp/./SBAND_TMTC/v1.12/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:55,079 | DEBUG    | run_cmd:348 | 	45   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/radio/sband_tmtc/fp/./SBAND_TMTC/v1.12/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:55,079 | DEBUG    | run_cmd:348 | 	46   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/radio/sband_tmtc/fp/./SBAND_TMTC/v1.12/FP_common/FP_Helpers.h
+2025-09-09 12:03:55,079 | DEBUG    | run_cmd:348 | 	46   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/radio/sband_tmtc/fp/./SBAND_TMTC/v1.12/FP_common/FP_Helpers.c
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	| FP_SBAND_TMTCProtocolTypes.h         |      Yes |      None |
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	| FP_SBAND_TMTCProtocolClient.h        |      Yes |      None |
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	| FP_SBAND_TMTCProtocolClient.c        |      Yes |      None |
+2025-09-09 12:03:55,091 | DEBUG    | run_cmd:348 | 	| FP_SBAND_TMTCClientApp.h             |      Yes |      None |
+2025-09-09 12:03:55,092 | DEBUG    | run_cmd:348 | 	| FP_SBAND_TMTCProtocolTypes.h         |      Yes |      None |
+2025-09-09 12:03:55,092 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:55,092 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:55,093 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:55,093 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:55,094 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:55,094 | DEBUG    | run_cmd:348 | 	| FP_SBAND_TMTCClientApp.c             |      Yes |        10 |
+2025-09-09 12:03:55,117 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:55,119 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/arch/stm32h753iit/drivers/radio/sband_tmtc"...

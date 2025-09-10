@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_gnss_sensor_cmd_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_gnss_sensor_cmd_response_data__t.html#ae751dd4b3203211d28b98cb85167eb5d", null ]
+];

@@ -1,0 +1,26 @@
+var trace_8h =
+[
+    [ "EXTRACT_FILENAME", "group__libtrace.html#gaa92bf9d1424ead6314c114cdfbd2fe5f", null ],
+    [ "OPT_VA_ARGS", "group__libtrace.html#ga5dbbc5113ccfec2dbe9121b24de6c5dd", null ],
+    [ "INIT_CMP_LOGGER", "group__libtrace.html#gac350ea32fd6127f740d3023fdad18010", null ],
+    [ "ES_TRACE_ERROR", "group__libtrace.html#gacfa49095640cfedc106bd96af2907e36", null ],
+    [ "ES_TRACE_WARN", "group__libtrace.html#ga951ffbbdb81281207062fe1d8faa1246", null ],
+    [ "ES_TRACE_INFO", "group__libtrace.html#ga827beca38fd9842669a7446f2e52757c", null ],
+    [ "ES_TRACE_FATAL", "group__libtrace.html#ga891030004a67a22455a74e26f1acac2d", null ],
+    [ "ES_TRACE_DEBUG", "group__libtrace.html#ga6741120427657a7c76e8ca9d4826fcff", null ],
+    [ "trace_op_t", "group__libtrace.html#ga2af711ce7ef9cf5ccfd4c09bf9b9c765", null ],
+    [ "trace_init", "group__libtrace.html#ga5ef5d43e7c59f0ee9c490ea4e423c008", null ],
+    [ "trace", "group__libtrace.html#gaa1d027fe0d9149a81a965ef5a14f3aba", null ],
+    [ "trace_serve_chan", "group__libtrace.html#ga32b5536ed15e00e2a0b3fe6959f936f6", null ],
+    [ "trace_get_chan_active", "group__libtrace.html#ga5f36649e54de40e85b5fd7bc0b37052c", null ],
+    [ "trace_get_chan_name", "group__libtrace.html#ga706f102df11f980ceead4c1d73362423", null ],
+    [ "trace_set_channel_level", "group__libtrace.html#gaaac9cbdd713e8d39698a6af6c0867fbd", null ],
+    [ "trace_set_all_channels_level", "group__libtrace.html#gabbafe8eb9636364d466dcc9a7f585fdb", null ],
+    [ "trace_get_channel_info", "group__libtrace.html#ga2e11e66188acd033bb97b9c658d868c8", null ],
+    [ "trace_set_channel_active", "group__libtrace.html#ga924ee7d15f23edabb577db5bb54ba831", null ],
+    [ "trace_set_all_channels_active", "group__libtrace.html#ga9f73526cba36a9c33027f5eb0cbc590f", null ],
+    [ "trace_op_set_active_flag", "group__libtrace.html#gae09495176e84777ff715448feea417f0", null ],
+    [ "trace_op_set_level", "group__libtrace.html#ga11cecfb3f4ad7f6343f5169fbc3e4690", null ],
+    [ "trace_op_get_module_info", "group__libtrace.html#gabc4e892f27c1a4b071b4e2efe7d78075", null ],
+    [ "trace_perform_module_op", "group__libtrace.html#ga00264df5c6f43d06ff730c3cd8b7bd37", null ]
+];

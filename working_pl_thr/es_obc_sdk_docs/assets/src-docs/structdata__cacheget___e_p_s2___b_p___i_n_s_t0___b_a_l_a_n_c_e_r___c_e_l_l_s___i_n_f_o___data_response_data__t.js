@@ -1,0 +1,5 @@
+var structdata__cacheget___e_p_s2___b_p___i_n_s_t0___b_a_l_a_n_c_e_r___c_e_l_l_s___i_n_f_o___data_response_data__t =
+[
+    [ "sOutput_data", "structdata__cacheget___e_p_s2___b_p___i_n_s_t0___b_a_l_a_n_c_e_r___c_e_l_l_s___i_n_f_o___data_response_data__t.html#a372b26f3f2c98eb8392c9958f3b9ed08", null ],
+    [ "eStatus", "structdata__cacheget___e_p_s2___b_p___i_n_s_t0___b_a_l_a_n_c_e_r___c_e_l_l_s___i_n_f_o___data_response_data__t.html#a08c42118f20883e921ee5a0caf71a9ac", null ]
+];

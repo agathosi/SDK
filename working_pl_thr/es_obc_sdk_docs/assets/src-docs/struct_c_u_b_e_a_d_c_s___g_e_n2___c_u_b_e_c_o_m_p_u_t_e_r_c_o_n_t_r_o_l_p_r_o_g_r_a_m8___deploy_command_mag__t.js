@@ -1,0 +1,5 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___deploy_command_mag__t =
+[
+    [ "bDeployMag0", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___deploy_command_mag__t.html#ac59f3572f2a188052408b88b659c19e2", null ],
+    [ "bDeployMag1", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___deploy_command_mag__t.html#a2b389e69fb7cfcd9b634dbf1c1085488", null ]
+];

@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_fss_cube_sense_sun_raw_request_data__t =
+[
+    [ "eCmdTargetNode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_fss_cube_sense_sun_raw_request_data__t.html#a9892159a10a4cea5aac3bbe9aadbf909", null ]
+];

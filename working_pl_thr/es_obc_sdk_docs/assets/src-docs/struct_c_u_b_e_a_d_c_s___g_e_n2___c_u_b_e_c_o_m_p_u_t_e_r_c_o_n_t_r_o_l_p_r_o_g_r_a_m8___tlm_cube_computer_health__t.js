@@ -1,0 +1,25 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t =
+[
+    [ "dMcuTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a8375d6ee8b2ad17ed9649a4f50f2e15f", null ],
+    [ "dMcuCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a17f7a78a0a8aee0d7d104d5d086dde98", null ],
+    [ "u16McuVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a6a0527ca11b1ef38e42178c688b52cfc", null ],
+    [ "u16SupplyVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a714bbcfe5d6f99dd8e3a6c740da052ba", null ],
+    [ "u16V5Sense", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a86c43f89b81a062214764cf7fb026a8f", null ],
+    [ "u16BatteryVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a4776e98cdf6bdbfbba208682f8665afa", null ],
+    [ "u16VersionVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a7ab799773f0dce88654c2311a3eb9369", null ],
+    [ "dSram1Current", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a33ba194674754b5183048c476035d45f", null ],
+    [ "dSram2Current", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#ae02a2f739930a5bbec228f0dbceeed3d", null ],
+    [ "dFpgaCurrent1v5", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a2919e4947bb588f6e0f7539d728b6b37", null ],
+    [ "dFramCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a81a8203730de5a10642f5483b163cebb", null ],
+    [ "dAdcCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a95958d12533c41ab9f61c5f6953f2b1a", null ],
+    [ "dFlashCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a506e6fcae968deb0b86ae848de44b7f4", null ],
+    [ "dRs485Current", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a4bbfbfded5f54b4623cd4b72cad9361f", null ],
+    [ "dCanCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a42756bfb18d169074c499930476fe351", null ],
+    [ "dGyroCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a6aeb163e9308aa9facdff805e21bca93", null ],
+    [ "dRedGyroCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a172da9fef085b3f5db7700683fb4c19a", null ],
+    [ "bGyroOverVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a87762c6c89d5100f68ee92bb3216d46a", null ],
+    [ "bGyroUnderVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a670a100dd5b7352df701c8328733db73", null ],
+    [ "bRedGyroOverVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a2680f5e5674bf5d97d94ed79f2c8021f", null ],
+    [ "bRedGyroUnderVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#aa1ea9fd92f2254a29718725920e37fb4", null ],
+    [ "au8WatchdogCount", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_computer_health__t.html#a049eb4c3d94e07b705d0bb0cb6a577b3", null ]
+];

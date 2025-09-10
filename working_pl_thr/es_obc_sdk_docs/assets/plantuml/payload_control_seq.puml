@@ -1,0 +1,41 @@
+@startuml
+title Payload control start/stop sequence overview
+
+actor "Ground Operator" as GO
+participant onboard_scheduler as SCHED
+participant conops as CO
+participant scripting_service as SS
+participant payload_ctrl as PC
+participant aocs_cntrl as AOCS
+participant user_payload as UP
+
+GO ->> SCHED: load new schedule
+
+== schedule entry start time reached for payload #pid ==
+SCHED -> CO: set ConOps mode to MISSION
+SCHED -> SS: run #pid operations script
+
+opt operational conditions are fulfilled	
+SS -> AOCS: activate pointing mode for\n #pid payload
+
+SS -> SS: start monitoring\npointing parameters
+
+opt pointing mode established
+AOCS ->> SS: notify pointing mode ready
+SS -> PC: start payload
+PC -> CO: read MISSION mode
+opt MISSION mode
+PC -> UP: <b>if_payload_control.h::start(...)
+UP ->> PC: <b>p_payload_event({ #pid, PL_STATE_STARTED, 0 })
+end opt
+end opt
+end opt
+
+== schedule entry end time reached for payload #pid ==
+SCHED -> SS: run #pid deactivation script for 
+SS -> PC: stop payload
+PC -> UP: <b>if_payload_control.h::stop(...)
+UP ->> PC: <b>p_payload_event({ #pid, PL_STATE_STOPPED, 0 })
+
+SCHED -> CO: set ConOps mode to IDLE
+@enduml

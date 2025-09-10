@@ -1,0 +1,252 @@
+2025-09-09 12:03:52,101 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:52,101 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/config/MacServices.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:52,101 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:52,101 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:52,108 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:52,109 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/config/UHF.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:52,109 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:52,109 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:52,111 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:52,111 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/config/obc.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:52,111 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:52,112 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:52,112 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:52,112 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/config/task_stat.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:52,113 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:52,113 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:52,123 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:52,123 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/config/ModuleId.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:52,123 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:52,123 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:52,130 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:52,131 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/config/FileManager.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:52,131 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:52,131 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:52,162 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:52,162 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:52,162 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:52,162 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:52,162 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:52,183 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:52,183 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:52,183 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:52,183 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:52,183 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:52,185 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:52,185 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:52,185 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:52,185 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:52,185 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:52,186 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:52,186 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:52,186 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:52,186 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:52,186 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:52,197 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:52,197 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:52,197 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:52,198 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:52,198 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:52,205 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:52,205 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:52,205 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:52,206 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:52,206 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:52,211 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:52,229 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:52,229 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:52,252 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:52,253 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:52,254 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:53,306 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:53,312 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:53,319 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:53,389 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:53,413 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:53,469 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:53,499 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:53,513 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:53,564 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:53,612 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:53,643 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:53,687 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:54,629 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,633 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:54,634 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,635 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:54,635 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,636 | DEBUG    | run_cmd:348 | 	              MacServices     0.1   0x00000019 server          no                       
+2025-09-09 12:03:54,642 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - All done, just remember me when you are flying in space!
+2025-09-09 12:03:54,663 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,663 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:54,664 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,665 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:54,666 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,678 | DEBUG    | run_cmd:348 | 	                 ModuleId     0.1   0x00000100 server          no                       
+2025-09-09 12:03:54,681 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - Oh, that was tough... I bet you like torturing machines like this.
+2025-09-09 12:03:54,734 | DEBUG    | run_cmd:348 | 	93   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./MacServices/v0.1/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:54,735 | DEBUG    | run_cmd:348 | 	94   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./MacServices/v0.1/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:54,736 | DEBUG    | run_cmd:348 | 	95   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./MacServices/v0.1/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:54,737 | DEBUG    | run_cmd:348 | 	95   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./MacServices/v0.1/FP_common/FP_Helpers.h
+2025-09-09 12:03:54,737 | DEBUG    | run_cmd:348 | 	96   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./MacServices/v0.1/FP_common/FP_Helpers.c
+2025-09-09 12:03:54,740 | DEBUG    | run_cmd:348 | 	61   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./ModuleId/v0.1/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:54,741 | DEBUG    | run_cmd:348 | 	62   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./ModuleId/v0.1/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:54,742 | DEBUG    | run_cmd:348 | 	63   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./ModuleId/v0.1/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:54,743 | DEBUG    | run_cmd:348 | 	64   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./ModuleId/v0.1/FP_common/FP_Helpers.h
+2025-09-09 12:03:54,743 | DEBUG    | run_cmd:348 | 	64   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./ModuleId/v0.1/FP_common/FP_Helpers.c
+2025-09-09 12:03:54,764 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,765 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:54,765 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,765 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:54,765 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,766 | DEBUG    | run_cmd:348 | 	| FP_ModuleIdProtocolTypes.h           |      Yes |      None |
+2025-09-09 12:03:54,766 | DEBUG    | run_cmd:348 | 	| FP_ModuleIdProtocolServer.h          |      Yes |      None |
+2025-09-09 12:03:54,767 | DEBUG    | run_cmd:348 | 	| FP_ModuleIdProtocolServer.c          |      Yes |      None |
+2025-09-09 12:03:54,767 | DEBUG    | run_cmd:348 | 	| FP_ModuleIdServerApp.h               |      Yes |      None |
+2025-09-09 12:03:54,767 | DEBUG    | run_cmd:348 | 	| FP_ModuleIdProtocolTypes.h           |      Yes |      None |
+2025-09-09 12:03:54,767 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:54,769 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:54,769 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:54,770 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:54,770 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:54,776 | DEBUG    | run_cmd:348 | 	| FP_ModuleIdServerApp.c               |      Yes |         6 |
+2025-09-09 12:03:54,777 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,777 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:54,777 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,777 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:54,777 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,780 | DEBUG    | run_cmd:348 | 	| FP_MacServicesProtocolTypes.h        |      Yes |      None |
+2025-09-09 12:03:54,780 | DEBUG    | run_cmd:348 | 	| FP_MacServicesProtocolServer.h       |      Yes |      None |
+2025-09-09 12:03:54,781 | DEBUG    | run_cmd:348 | 	| FP_MacServicesProtocolServer.c       |      Yes |      None |
+2025-09-09 12:03:54,782 | DEBUG    | run_cmd:348 | 	| FP_MacServicesServerApp.h            |      Yes |      None |
+2025-09-09 12:03:54,782 | DEBUG    | run_cmd:348 | 	| FP_MacServicesProtocolTypes.h        |      Yes |      None |
+2025-09-09 12:03:54,782 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:54,784 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:54,789 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:54,790 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:54,790 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:54,790 | DEBUG    | run_cmd:348 | 	| FP_MacServicesServerApp.c            |      Yes |        10 |
+2025-09-09 12:03:54,807 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:54,809 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/espsi_srv"...
+2025-09-09 12:03:54,822 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:54,824 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/espsi_srv"...
+2025-09-09 12:03:54,859 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,860 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:54,860 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,860 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:54,860 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,860 | DEBUG    | run_cmd:348 | 	                      obc     4.1   0x0000000E server          no                       
+2025-09-09 12:03:54,863 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - All done, just remember me when you are flying in space!
+2025-09-09 12:03:54,872 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,873 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:54,874 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,875 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:54,876 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,876 | DEBUG    | run_cmd:348 | 	                task_stat     0.1   0x00000022 server          no                       
+2025-09-09 12:03:54,878 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - That took some time... are you running me on a Windows Vista?
+2025-09-09 12:03:54,933 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,933 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:54,933 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,933 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:54,933 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:54,933 | DEBUG    | run_cmd:348 | 	              FileManager     1.2   0x0000000F server          no                       
+2025-09-09 12:03:54,935 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - All done, just remember me when you are flying in space!
+2025-09-09 12:03:54,936 | DEBUG    | run_cmd:348 | 	75   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./obc/v4.1/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:54,937 | DEBUG    | run_cmd:348 | 	76   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./obc/v4.1/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:54,937 | DEBUG    | run_cmd:348 | 	76   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./obc/v4.1/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:54,938 | DEBUG    | run_cmd:348 | 	77   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./obc/v4.1/FP_common/FP_Helpers.h
+2025-09-09 12:03:54,938 | DEBUG    | run_cmd:348 | 	77   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./obc/v4.1/FP_common/FP_Helpers.c
+2025-09-09 12:03:54,945 | DEBUG    | run_cmd:348 | 	68   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./task_stat/v0.1/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:54,946 | DEBUG    | run_cmd:348 | 	69   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./task_stat/v0.1/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:54,946 | DEBUG    | run_cmd:348 | 	69   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./task_stat/v0.1/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:54,947 | DEBUG    | run_cmd:348 | 	70   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./task_stat/v0.1/FP_common/FP_Helpers.h
+2025-09-09 12:03:54,947 | DEBUG    | run_cmd:348 | 	70   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./task_stat/v0.1/FP_common/FP_Helpers.c
+2025-09-09 12:03:54,956 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,957 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:54,957 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,957 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:54,957 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,958 | DEBUG    | run_cmd:348 | 	| FP_obcProtocolTypes.h                |      Yes |      None |
+2025-09-09 12:03:54,958 | DEBUG    | run_cmd:348 | 	| FP_obcProtocolServer.h               |      Yes |      None |
+2025-09-09 12:03:54,958 | DEBUG    | run_cmd:348 | 	| FP_obcProtocolServer.c               |      Yes |      None |
+2025-09-09 12:03:54,958 | DEBUG    | run_cmd:348 | 	| FP_obcServerApp.h                    |      Yes |      None |
+2025-09-09 12:03:54,958 | DEBUG    | run_cmd:348 | 	| FP_obcProtocolTypes.h                |      Yes |      None |
+2025-09-09 12:03:54,959 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:54,959 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:54,959 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:54,959 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:54,959 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:54,959 | DEBUG    | run_cmd:348 | 	| FP_obcServerApp.c                    |      Yes |        24 |
+2025-09-09 12:03:54,966 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,967 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:54,967 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,967 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:54,967 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:54,967 | DEBUG    | run_cmd:348 | 	| FP_task_statProtocolTypes.h          |      Yes |      None |
+2025-09-09 12:03:54,967 | DEBUG    | run_cmd:348 | 	| FP_task_statProtocolServer.h         |      Yes |      None |
+2025-09-09 12:03:54,967 | DEBUG    | run_cmd:348 | 	| FP_task_statProtocolServer.c         |      Yes |      None |
+2025-09-09 12:03:54,968 | DEBUG    | run_cmd:348 | 	| FP_task_statServerApp.h              |      Yes |      None |
+2025-09-09 12:03:54,968 | DEBUG    | run_cmd:348 | 	| FP_task_statProtocolTypes.h          |      Yes |      None |
+2025-09-09 12:03:54,968 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:54,969 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:54,969 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:54,969 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:54,969 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:54,969 | DEBUG    | run_cmd:348 | 	| FP_task_statServerApp.c              |      Yes |        26 |
+2025-09-09 12:03:54,986 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:54,988 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/espsi_srv"...
+2025-09-09 12:03:54,994 | DEBUG    | run_cmd:348 | 	60   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./FileManager/v1.2/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:54,995 | DEBUG    | run_cmd:348 | 	60   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./FileManager/v1.2/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:54,995 | DEBUG    | run_cmd:348 | 	61   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./FileManager/v1.2/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:54,995 | DEBUG    | run_cmd:348 | 	61   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./FileManager/v1.2/FP_common/FP_Helpers.h
+2025-09-09 12:03:54,995 | DEBUG    | run_cmd:348 | 	61   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./FileManager/v1.2/FP_common/FP_Helpers.c
+2025-09-09 12:03:54,999 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:55,001 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/espsi_srv"...
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	| FP_FileManagerProtocolTypes.h        |      Yes |      None |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	| FP_FileManagerProtocolServer.h       |      Yes |      None |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	| FP_FileManagerProtocolServer.c       |      Yes |      None |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	| FP_FileManagerServerApp.h            |      Yes |      None |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	| FP_FileManagerProtocolTypes.h        |      Yes |      None |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:55,023 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:55,024 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:55,024 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:55,024 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:55,024 | DEBUG    | run_cmd:348 | 	| FP_FileManagerServerApp.c            |      Yes |        36 |
+2025-09-09 12:03:55,047 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:55,048 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/espsi_srv"...
+2025-09-09 12:03:55,076 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:55,076 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:55,076 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:55,077 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:55,077 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:55,077 | DEBUG    | run_cmd:348 | 	                      UHF     0.5   0x00000005 client          no                       
+2025-09-09 12:03:55,078 | DEBUG    | run_cmd:348 | 	0    [main] INFO                  Macchiato Generator  - That took some time... are you running me on a Windows Vista?
+2025-09-09 12:03:55,117 | DEBUG    | run_cmd:348 | 	40   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./UHF/v0.5/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:55,118 | DEBUG    | run_cmd:348 | 	41   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./UHF/v0.5/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:55,118 | DEBUG    | run_cmd:348 | 	41   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./UHF/v0.5/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:55,119 | DEBUG    | run_cmd:348 | 	42   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./UHF/v0.5/FP_common/FP_Helpers.h
+2025-09-09 12:03:55,119 | DEBUG    | run_cmd:348 | 	42   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/core/services/espsi/fp/./UHF/v0.5/FP_common/FP_Helpers.c
+2025-09-09 12:03:55,130 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,131 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:55,131 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,131 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:55,131 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:55,131 | DEBUG    | run_cmd:348 | 	| FP_UHFProtocolTypes.h                |      Yes |      None |
+2025-09-09 12:03:55,132 | DEBUG    | run_cmd:348 | 	| FP_UHFProtocolClient.h               |      Yes |      None |
+2025-09-09 12:03:55,132 | DEBUG    | run_cmd:348 | 	| FP_UHFProtocolClient.c               |      Yes |      None |
+2025-09-09 12:03:55,132 | DEBUG    | run_cmd:348 | 	| FP_UHFClientApp.h                    |      Yes |      None |
+2025-09-09 12:03:55,133 | DEBUG    | run_cmd:348 | 	| FP_UHFProtocolTypes.h                |      Yes |      None |
+2025-09-09 12:03:55,133 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:55,134 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:55,134 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:55,134 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:55,135 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:55,135 | DEBUG    | run_cmd:348 | 	| FP_UHFClientApp.c                    |      Yes |        10 |
+2025-09-09 12:03:55,183 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:55,184 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/espf_core/services/espsi_srv"...

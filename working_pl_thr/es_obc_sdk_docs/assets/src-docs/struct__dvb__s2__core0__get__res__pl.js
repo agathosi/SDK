@@ -1,0 +1,25 @@
+var struct__dvb__s2__core0__get__res__pl =
+[
+    [ "has_modcod", "struct__dvb__s2__core0__get__res__pl.html#a72e6deeb34349d86025ac3ff5f4b8aa4", null ],
+    [ "modcod", "struct__dvb__s2__core0__get__res__pl.html#a8160d0af495f25879d6c38fe23a84b2e", null ],
+    [ "has_pilot", "struct__dvb__s2__core0__get__res__pl.html#ac6a82b61eaa90683b5fd32070b186784", null ],
+    [ "pilot", "struct__dvb__s2__core0__get__res__pl.html#a0718d1717147e192a06f734626201bc6", null ],
+    [ "has_roll_off", "struct__dvb__s2__core0__get__res__pl.html#a66424ac6e879c1ca796ae402e1965ae0", null ],
+    [ "roll_off", "struct__dvb__s2__core0__get__res__pl.html#ad2bc9fa694a3703807aa04d8fc4c8309", null ],
+    [ "has_fec_frame", "struct__dvb__s2__core0__get__res__pl.html#a2dbb1f64f8713619ed24b56dd7a550c5", null ],
+    [ "fec_frame", "struct__dvb__s2__core0__get__res__pl.html#a90ed5f0f5239b9dedac4e0d3c3f88ac2", null ],
+    [ "has_vlsnr_mode", "struct__dvb__s2__core0__get__res__pl.html#a8aecb6f9eeb6938429f91b85634ac8e9", null ],
+    [ "vlsnr_mode", "struct__dvb__s2__core0__get__res__pl.html#aaceb332c9cf36a911e32819a7022e946", null ],
+    [ "has_igain", "struct__dvb__s2__core0__get__res__pl.html#a81604a5f99bad517565bccd5090eeec3", null ],
+    [ "igain", "struct__dvb__s2__core0__get__res__pl.html#a7695e9ae50b4074fef94405b7cdb5926", null ],
+    [ "has_isample", "struct__dvb__s2__core0__get__res__pl.html#a302d75ad5ee2842220bb62a7601aff74", null ],
+    [ "isample", "struct__dvb__s2__core0__get__res__pl.html#a2e3f848a69ca519943daeaa0bf87c453", null ],
+    [ "has_ifreq", "struct__dvb__s2__core0__get__res__pl.html#a6b9353fb4612c6b1c52f57d045ebe3a0", null ],
+    [ "ifreq", "struct__dvb__s2__core0__get__res__pl.html#ac9f3977db076d329f2b14f8ece5ceb88", null ],
+    [ "has_input_stream", "struct__dvb__s2__core0__get__res__pl.html#a4dcb1483b5e98695a64d197464d69e25", null ],
+    [ "input_stream", "struct__dvb__s2__core0__get__res__pl.html#a7e4facf299172fa258cd50ec081ad0a1", null ],
+    [ "has_frame_encap_enable", "struct__dvb__s2__core0__get__res__pl.html#a380a37b5ca1517da5b03e432b21dc1c3", null ],
+    [ "frame_encap_enable", "struct__dvb__s2__core0__get__res__pl.html#aacdcaf79e7bd7c3af2eaf35f15593855", null ],
+    [ "has_frame_aes256_gcm_enable", "struct__dvb__s2__core0__get__res__pl.html#a39916b690a43bd70beb8159da8c682b4", null ],
+    [ "frame_aes256_gcm_enable", "struct__dvb__s2__core0__get__res__pl.html#affa1a77ba9dff53a41fce7b0de3d504b", null ]
+];

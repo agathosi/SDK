@@ -1,0 +1,2 @@
+/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/fatfs/fatfs.c:42:7:get_fattime	32	static
+/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/fatfs/fatfs.c:66:13:fattime_to_unix	24	static

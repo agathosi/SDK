@@ -1,0 +1,110 @@
+2025-09-09 12:03:47,390 | INFO     | <module>:605 | Endurosat -macaron- build front-end [v0.3]
+2025-09-09 12:03:47,390 | DEBUG    | <module>:607 | macaron.py started with args: Namespace(build=None, release_ver=None, clean=False, clean_gen_content=PosixPath('.'), fp_gen=True, datacache_gen=False, fp_gen_all=False, depl_config='/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/config/deployment.fdepl', pass_through='', pass_through_cmake='', fp_merge_root=PosixPath('/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp'), verbose=False, error_out_only=False, reset_log=False, flash_bin=None, flash_bun=None, upload_bun_file=None, session_id=None, dongle_port=None, obc_mac_addr=51, create_app_bundle=None, create_schedule_bundle=None)
+2025-09-09 12:03:47,391 | WARNING  | get_build_root_path:95 | ESPF_ROOT_BUILD_PATH environment variable not set. Using default path setting resolving to "/home/agathos/work/working_trials/sdk710".
+2025-09-09 12:03:47,391 | WARNING  | get_java_exe:126 | ESPF_JAVA_EXE environment variable not set. Will use `java` from the system path if available!
+2025-09-09 12:03:47,483 | DEBUG    | run_cmd:348 | 	... EnduroSat ...
+2025-09-09 12:03:47,483 | DEBUG    | run_cmd:348 | 	                              __    _       __      
+2025-09-09 12:03:47,484 | DEBUG    | run_cmd:348 | 	   ____ ___  ____ ___________/ /_  (_)___ _/ /_____ 
+2025-09-09 12:03:47,484 | DEBUG    | run_cmd:348 | 	  / __ `__ \/ __ `/ ___/ ___/ __ \/ / __ `/ __/ __ \
+2025-09-09 12:03:47,484 | DEBUG    | run_cmd:348 | 	 / / / / / / /_/ / /__/ /__/ / / / / /_/ / /_/ /_/ /
+2025-09-09 12:03:54,157 | DEBUG    | run_cmd:348 | 	/_/ /_/ /_/\__,_/\___/\___/_/ /_/_/\__,_/\__/\____/ v1.2.12
+2025-09-09 12:03:48,112 | DEBUG    | run_cmd:348 | 	please wait...
+2025-09-09 12:03:48,228 | DEBUG    | run_cmd:348 | 	  --gen-c: ESPSI C source code generator (client/server bindings) [v2.15]
+2025-09-09 12:03:49,217 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	                            Generator Summary
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	              Interface |   ver |         ID | Deployed as |   Duplicated?              
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	==========================================================================================
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	      eps_iii_input_stage     2.0   0x000000A0 client          no                       
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	        eps_iii_batt_pack     2.0   0x000000B0 client          no                       
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	            eps_iii_pdm_a     2.0   0x000000A4 client          no                       
+2025-09-09 12:03:49,218 | DEBUG    | run_cmd:348 | 	            eps_iii_pdm_b     2.0   0x000000A8 client          no                       
+2025-09-09 12:03:49,219 | DEBUG    | run_cmd:348 | 	         eps_iii_expander     2.0   0x000000AC client          no                       
+2025-09-09 12:03:49,222 | DEBUG    | run_cmd:348 | 	1    [main] INFO                  Macchiato Generator  - Phew... All done! Now you can get a macchiato... and one for me, please ;)
+2025-09-09 12:03:49,269 | DEBUG    | run_cmd:348 | 	49   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_input_stage/v2.0/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:49,270 | DEBUG    | run_cmd:348 | 	50   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_input_stage/v2.0/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:49,271 | DEBUG    | run_cmd:348 | 	51   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_input_stage/v2.0/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:49,271 | DEBUG    | run_cmd:348 | 	51   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_input_stage/v2.0/FP_common/FP_Helpers.h
+2025-09-09 12:03:49,272 | DEBUG    | run_cmd:348 | 	52   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_input_stage/v2.0/FP_common/FP_Helpers.c
+2025-09-09 12:03:49,295 | DEBUG    | run_cmd:348 | 	75   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_batt_pack/v2.0/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:49,295 | DEBUG    | run_cmd:348 | 	75   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_batt_pack/v2.0/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:49,296 | DEBUG    | run_cmd:348 | 	76   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_batt_pack/v2.0/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:49,297 | DEBUG    | run_cmd:348 | 	76   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_batt_pack/v2.0/FP_common/FP_Helpers.h
+2025-09-09 12:03:49,297 | DEBUG    | run_cmd:348 | 	77   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_batt_pack/v2.0/FP_common/FP_Helpers.c
+2025-09-09 12:03:49,319 | DEBUG    | run_cmd:348 | 	99   [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_a/v2.0/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:49,320 | DEBUG    | run_cmd:348 | 	100  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_a/v2.0/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:49,321 | DEBUG    | run_cmd:348 | 	101  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_a/v2.0/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:49,321 | DEBUG    | run_cmd:348 | 	101  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_a/v2.0/FP_common/FP_Helpers.h
+2025-09-09 12:03:49,321 | DEBUG    | run_cmd:348 | 	101  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_a/v2.0/FP_common/FP_Helpers.c
+2025-09-09 12:03:49,340 | DEBUG    | run_cmd:348 | 	119  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_b/v2.0/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:49,340 | DEBUG    | run_cmd:348 | 	120  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_b/v2.0/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:49,341 | DEBUG    | run_cmd:348 | 	121  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_b/v2.0/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:49,341 | DEBUG    | run_cmd:348 | 	121  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_b/v2.0/FP_common/FP_Helpers.h
+2025-09-09 12:03:49,341 | DEBUG    | run_cmd:348 | 	121  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_pdm_b/v2.0/FP_common/FP_Helpers.c
+2025-09-09 12:03:49,358 | DEBUG    | run_cmd:348 | 	138  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_expander/v2.0/FP_common/FP_BaseProtocolTypes.h
+2025-09-09 12:03:49,359 | DEBUG    | run_cmd:348 | 	139  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_expander/v2.0/FP_common/FP_ProtocolServerCommon.c
+2025-09-09 12:03:49,360 | DEBUG    | run_cmd:348 | 	140  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_expander/v2.0/FP_common/FP_ProtocolServerCommon.h
+2025-09-09 12:03:49,360 | DEBUG    | run_cmd:348 | 	140  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_expander/v2.0/FP_common/FP_Helpers.h
+2025-09-09 12:03:49,361 | DEBUG    | run_cmd:348 | 	141  [main] WARN                     Macchiato Merger  - Sorry but I could not find the file: /home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/drivers/power/eps_iii/fp/./eps_iii_expander/v2.0/FP_common/FP_Helpers.c
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	|                        Merge Summary                        |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	|               File Name              | Replaced | User Tags |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	===============================================================
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_input_stageProtocolTypes.h |      Yes |      None |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_input_stageProtocolClient.h |      Yes |      None |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_input_stageProtocolClient.c |      Yes |      None |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_input_stageClientApp.h    |      Yes |      None |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_input_stageProtocolTypes.h |      Yes |      None |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:49,365 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_input_stageClientApp.c    |      Yes |         6 |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_batt_packProtocolTypes.h  |      Yes |      None |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_batt_packProtocolClient.h |      Yes |      None |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_batt_packProtocolClient.c |      Yes |      None |
+2025-09-09 12:03:49,366 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_batt_packClientApp.h      |      Yes |      None |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_batt_packProtocolTypes.h  |      Yes |      None |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_batt_packClientApp.c      |      Yes |         6 |
+2025-09-09 12:03:49,367 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_aProtocolTypes.h      |      Yes |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_aProtocolClient.h     |      Yes |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_aProtocolClient.c     |      Yes |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_aClientApp.h          |      Yes |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_aProtocolTypes.h      |      Yes |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:49,368 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_aClientApp.c          |      Yes |        10 |
+2025-09-09 12:03:49,369 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_bProtocolTypes.h      |      Yes |      None |
+2025-09-09 12:03:49,369 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_bProtocolClient.h     |      Yes |      None |
+2025-09-09 12:03:49,369 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_bProtocolClient.c     |      Yes |      None |
+2025-09-09 12:03:49,369 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_bClientApp.h          |      Yes |      None |
+2025-09-09 12:03:49,369 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_bProtocolTypes.h      |      Yes |      None |
+2025-09-09 12:03:49,369 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:49,369 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_pdm_bClientApp.c          |      Yes |         8 |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_expanderProtocolTypes.h   |      Yes |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_expanderProtocolClient.h  |      Yes |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_expanderProtocolClient.c  |      Yes |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_expanderClientApp.h       |      Yes |      None |
+2025-09-09 12:03:49,370 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_expanderProtocolTypes.h   |      Yes |      None |
+2025-09-09 12:03:49,371 | DEBUG    | run_cmd:348 | 	| FP_BaseProtocolTypes.h               | Not found |      None |
+2025-09-09 12:03:49,371 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.c            | Not found |      None |
+2025-09-09 12:03:49,371 | DEBUG    | run_cmd:348 | 	| FP_ProtocolServerCommon.h            | Not found |      None |
+2025-09-09 12:03:49,371 | DEBUG    | run_cmd:348 | 	| FP_Helpers.h                         | Not found |      None |
+2025-09-09 12:03:49,371 | DEBUG    | run_cmd:348 | 	| FP_Helpers.c                         | Not found |      None |
+2025-09-09 12:03:49,371 | DEBUG    | run_cmd:348 | 	| FP_eps_iii_expanderClientApp.c       |      Yes |        16 |
+2025-09-09 12:03:49,397 | INFO     | print_cmd_info:325 | >  command finished successfully!
+2025-09-09 12:03:49,401 | INFO     | clean_directories_by_name:167 | cleaning up all directories with name "src-gen-c" under "/home/agathos/work/working_trials/sdk710/build/espf/arch/stm32h753iit/drivers/power/eps_iii"...

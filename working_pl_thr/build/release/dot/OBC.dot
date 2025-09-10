@@ -1,0 +1,479 @@
+digraph "OBC" {
+node [
+  fontsize = "12"
+];
+subgraph clusterLegend {
+  label = "Legend";
+  color = black;
+  edge [ style = invis ];
+  legendNode0 [ label = "Executable", shape = egg ];
+  legendNode1 [ label = "Static Library", shape = octagon ];
+  legendNode2 [ label = "Shared Library", shape = doubleoctagon ];
+  legendNode3 [ label = "Module Library", shape = tripleoctagon ];
+  legendNode4 [ label = "Interface Library", shape = pentagon ];
+  legendNode5 [ label = "Object Library", shape = hexagon ];
+  legendNode6 [ label = "Unknown Library", shape = septagon ];
+  legendNode7 [ label = "Custom Target", shape = box ];
+  legendNode0 -> legendNode1 [ style = solid ];
+  legendNode0 -> legendNode2 [ style = solid ];
+  legendNode0 -> legendNode3;
+  legendNode1 -> legendNode4 [ label = "Interface", style = dashed ];
+  legendNode2 -> legendNode5 [ label = "Private", style = dotted ];
+  legendNode3 -> legendNode6 [ style = solid ];
+  legendNode0 -> legendNode7;
+}
+    "node0" [ label = "CBUFF", shape = octagon ];
+    "node1" [ label = "CFB", shape = octagon ];
+    "node2" [ label = "COBS", shape = octagon ];
+    "node3" [ label = "ESPSI", shape = pentagon ];
+    "node4" [ label = "/home/agathos/work/working_trials/sdk710/build/../lib/release/libESPSI.a", shape = septagon ];
+    "node3" -> "node4" [ style = dashed ] // ESPSI -> /home/agathos/work/working_trials/sdk710/build/../lib/release/libESPSI.a
+    "node5" [ label = "OBC_STDPF_STM32H", shape = egg ];
+    "node5" -> "node5"  // OBC_STDPF_STM32H -> OBC_STDPF_STM32H
+    "node6" [ label = "adis16265_gyro", shape = octagon ];
+    "node7" [ label = "assertions", shape = octagon ];
+    "node6" -> "node7"  // adis16265_gyro -> assertions
+    "node8" [ label = "nvm", shape = octagon ];
+    "node8" -> "node7"  // nvm -> assertions
+    "node9" [ label = "file_tools", shape = octagon ];
+    "node9" -> "node0"  // file_tools -> CBUFF
+    "node10" [ label = "fatfs", shape = octagon ];
+    "node9" -> "node10"  // file_tools -> fatfs
+    "node9" -> "node8"  // file_tools -> nvm
+    "node8" -> "node9"  // nvm -> file_tools
+    "node11" [ label = "nvm_cfg", shape = octagon ];
+    "node12" [ label = "SGP4", shape = octagon ];
+    "node11" -> "node12"  // nvm_cfg -> SGP4
+    "node13" [ label = "conops", shape = octagon ];
+    "node14" [ label = "fdir_srv", shape = octagon ];
+    "node14" -> "node7"  // fdir_srv -> assertions
+    "node15" [ label = "cobs_inplace", shape = octagon ];
+    "node14" -> "node15"  // fdir_srv -> cobs_inplace
+    "node16" [ label = "eps_gen", shape = pentagon ];
+    "node17" [ label = "eps_ii_if", shape = pentagon ];
+    "node16" -> "node17" [ style = dashed ] // eps_gen -> eps_ii_if
+    "node18" [ label = "eps_iii_if", shape = pentagon ];
+    "node16" -> "node18" [ style = dashed ] // eps_gen -> eps_iii_if
+    "node14" -> "node16"  // fdir_srv -> eps_gen
+    "node14" -> "node9"  // fdir_srv -> file_tools
+    "node14" -> "node8"  // fdir_srv -> nvm
+    "node8" -> "node11"  // nvm -> nvm_cfg
+    "node11" -> "node13"  // nvm_cfg -> conops
+    "node13" -> "node14"  // conops -> fdir_srv
+    "node13" -> "node9"  // conops -> file_tools
+    "node13" -> "node8"  // conops -> nvm
+    "node19" [ label = "stm32_hal", shape = octagon ];
+    "node13" -> "node19"  // conops -> stm32_hal
+    "node20" [ label = "cubeobc", shape = octagon ];
+    "node21" [ label = "drv_cubeobc", shape = hexagon ];
+    "node21" -> "node19"  // drv_cubeobc -> stm32_hal
+    "node20" -> "node21"  // cubeobc -> drv_cubeobc
+    "node11" -> "node20"  // nvm_cfg -> cubeobc
+    "node22" [ label = "drv_fram", shape = octagon ];
+    "node22" -> "node19"  // drv_fram -> stm32_hal
+    "node11" -> "node22"  // nvm_cfg -> drv_fram
+    "node11" -> "node16"  // nvm_cfg -> eps_gen
+    "node23" [ label = "gnss", shape = octagon ];
+    "node23" -> "node7"  // gnss -> assertions
+    "node23" -> "node14"  // gnss -> fdir_srv
+    "node24" [ label = "libtrace", shape = octagon ];
+    "node25" [ label = "cbuf", shape = octagon ];
+    "node25" -> "node7"  // cbuf -> assertions
+    "node24" -> "node25"  // libtrace -> cbuf
+    "node24" -> "node15" [ style = dotted ] // libtrace -> cobs_inplace
+    "node26" [ label = "crc", shape = octagon ];
+    "node24" -> "node26" [ style = dotted ] // libtrace -> crc
+    "node27" [ label = "datetime", shape = octagon ];
+    "node27" -> "node7"  // datetime -> assertions
+    "node24" -> "node27" [ style = dotted ] // libtrace -> datetime
+    "node24" -> "node9" [ style = dotted ] // libtrace -> file_tools
+    "node28" [ label = "irq", shape = octagon ];
+    "node28" -> "node19" [ style = dotted ] // irq -> stm32_hal
+    "node24" -> "node28" [ style = dotted ] // libtrace -> irq
+    "node29" [ label = "sys_printf", shape = octagon ];
+    "node24" -> "node29" [ style = dotted ] // libtrace -> sys_printf
+    "node23" -> "node24"  // gnss -> libtrace
+    "node23" -> "node8"  // gnss -> nvm
+    "node30" [ label = "pps", shape = octagon ];
+    "node30" -> "node19"  // pps -> stm32_hal
+    "node23" -> "node30"  // gnss -> pps
+    "node23" -> "node19"  // gnss -> stm32_hal
+    "node11" -> "node23"  // nvm_cfg -> gnss
+    "node31" [ label = "sensor_data_service", shape = octagon ];
+    "node31" -> "node7"  // sensor_data_service -> assertions
+    "node31" -> "node8"  // sensor_data_service -> nvm
+    "node32" [ label = "sds_events", shape = octagon ];
+    "node32" -> "node8" [ style = dotted ] // sds_events -> nvm
+    "node32" -> "node31" [ style = dotted ] // sds_events -> sensor_data_service
+    "node31" -> "node32"  // sensor_data_service -> sds_events
+    "node33" [ label = "timer", shape = octagon ];
+    "node33" -> "node7"  // timer -> assertions
+    "node31" -> "node33"  // sensor_data_service -> timer
+    "node11" -> "node31"  // nvm_cfg -> sensor_data_service
+    "node34" [ label = "sys_time", shape = octagon ];
+    "node34" -> "node7"  // sys_time -> assertions
+    "node34" -> "node27"  // sys_time -> datetime
+    "node34" -> "node8"  // sys_time -> nvm
+    "node34" -> "node19"  // sys_time -> stm32_hal
+    "node11" -> "node34"  // nvm_cfg -> sys_time
+    "node6" -> "node8"  // adis16265_gyro -> nvm
+    "node5" -> "node6" [ style = dotted ] // OBC_STDPF_STM32H -> adis16265_gyro
+    "node35" [ label = "arm_fault_handler", shape = octagon ];
+    "node35" -> "node26"  // arm_fault_handler -> crc
+    "node36" [ label = "nvm_rc", shape = octagon ];
+    "node36" -> "node8"  // nvm_rc -> nvm
+    "node35" -> "node36"  // arm_fault_handler -> nvm_rc
+    "node5" -> "node35" [ style = dotted ] // OBC_STDPF_STM32H -> arm_fault_handler
+    "node37" [ label = "can", shape = octagon ];
+    "node37" -> "node19"  // can -> stm32_hal
+    "node5" -> "node37" [ style = dotted ] // OBC_STDPF_STM32H -> can
+    "node5" -> "node13" [ style = dotted ] // OBC_STDPF_STM32H -> conops
+    "node38" [ label = "cubeadcs", shape = octagon ];
+    "node38" -> "node0"  // cubeadcs -> CBUFF
+    "node38" -> "node7"  // cubeadcs -> assertions
+    "node38" -> "node13"  // cubeadcs -> conops
+    "node39" [ label = "datacache", shape = octagon ];
+    "node39" -> "node33"  // datacache -> timer
+    "node38" -> "node39"  // cubeadcs -> datacache
+    "node38" -> "node27"  // cubeadcs -> datetime
+    "node38" -> "node10"  // cubeadcs -> fatfs
+    "node38" -> "node24"  // cubeadcs -> libtrace
+    "node38" -> "node8"  // cubeadcs -> nvm
+    "node5" -> "node38" [ style = dotted ] // OBC_STDPF_STM32H -> cubeadcs
+    "node40" [ label = "dat_inputs", shape = octagon ];
+    "node40" -> "node6" [ style = dotted ] // dat_inputs -> adis16265_gyro
+    "node41" [ label = "magn_lis3mdl", shape = octagon ];
+    "node42" [ label = "i2c", shape = octagon ];
+    "node42" -> "node19"  // i2c -> stm32_hal
+    "node41" -> "node42"  // magn_lis3mdl -> i2c
+    "node41" -> "node19"  // magn_lis3mdl -> stm32_hal
+    "node40" -> "node41" [ style = dotted ] // dat_inputs -> magn_lis3mdl
+    "node5" -> "node40" [ style = dotted ] // OBC_STDPF_STM32H -> dat_inputs
+    "node5" -> "node39" [ style = dotted ] // OBC_STDPF_STM32H -> datacache
+    "node5" -> "node21" [ style = dotted ] // OBC_STDPF_STM32H -> drv_cubeobc
+    "node5" -> "node22" [ style = dotted ] // OBC_STDPF_STM32H -> drv_fram
+    "node43" [ label = "drv_gpo", shape = octagon ];
+    "node43" -> "node8"  // drv_gpo -> nvm
+    "node5" -> "node43" [ style = dotted ] // OBC_STDPF_STM32H -> drv_gpo
+    "node44" [ label = "drv_iwdg", shape = octagon ];
+    "node44" -> "node19"  // drv_iwdg -> stm32_hal
+    "node5" -> "node44" [ style = dotted ] // OBC_STDPF_STM32H -> drv_iwdg
+    "node45" [ label = "drv_led", shape = octagon ];
+    "node45" -> "node19"  // drv_led -> stm32_hal
+    "node5" -> "node45" [ style = dotted ] // OBC_STDPF_STM32H -> drv_led
+    "node46" [ label = "drv_mcu_temperature", shape = octagon ];
+    "node46" -> "node19"  // drv_mcu_temperature -> stm32_hal
+    "node5" -> "node46" [ style = dotted ] // OBC_STDPF_STM32H -> drv_mcu_temperature
+    "node47" [ label = "eps_ctrl_cfg", shape = octagon ];
+    "node48" [ label = "eps_ctrl_if", shape = pentagon ];
+    "node49" [ label = "eps_ctrl_cfg_if", shape = pentagon ];
+    "node48" -> "node49" [ style = dashed ] // eps_ctrl_if -> eps_ctrl_cfg_if
+    "node50" [ label = "eps_i_if", shape = pentagon ];
+    "node48" -> "node50" [ style = dashed ] // eps_ctrl_if -> eps_i_if
+    "node48" -> "node17" [ style = dashed ] // eps_ctrl_if -> eps_ii_if
+    "node51" [ label = "eps_m_if", shape = pentagon ];
+    "node48" -> "node51" [ style = dashed ] // eps_ctrl_if -> eps_m_if
+    "node47" -> "node48"  // eps_ctrl_cfg -> eps_ctrl_if
+    "node47" -> "node8"  // eps_ctrl_cfg -> nvm
+    "node52" [ label = "power_common", shape = octagon ];
+    "node52" -> "node7"  // power_common -> assertions
+    "node52" -> "node39"  // power_common -> datacache
+    "node52" -> "node11"  // power_common -> nvm_cfg
+    "node47" -> "node52"  // eps_ctrl_cfg -> power_common
+    "node5" -> "node47" [ style = dotted ] // OBC_STDPF_STM32H -> eps_ctrl_cfg
+    "node5" -> "node16" [ style = dotted ] // OBC_STDPF_STM32H -> eps_gen
+    "node53" [ label = "eps_i", shape = octagon ];
+    "node53" -> "node7"  // eps_i -> assertions
+    "node54" [ label = "config_if", shape = pentagon ];
+    "node53" -> "node54"  // eps_i -> config_if
+    "node53" -> "node48"  // eps_i -> eps_ctrl_if
+    "node55" [ label = "espsi_common", shape = octagon ];
+    "node55" -> "node3" [ style = dotted ] // espsi_common -> ESPSI
+    "node55" -> "node24" [ style = dotted ] // espsi_common -> libtrace
+    "node53" -> "node55"  // eps_i -> espsi_common
+    "node53" -> "node11"  // eps_i -> nvm_cfg
+    "node53" -> "node52"  // eps_i -> power_common
+    "node5" -> "node53" [ style = dotted ] // OBC_STDPF_STM32H -> eps_i
+    "node56" [ label = "eps_ii", shape = octagon ];
+    "node56" -> "node7"  // eps_ii -> assertions
+    "node56" -> "node54"  // eps_ii -> config_if
+    "node56" -> "node39"  // eps_ii -> datacache
+    "node56" -> "node48"  // eps_ii -> eps_ctrl_if
+    "node56" -> "node16"  // eps_ii -> eps_gen
+    "node56" -> "node14"  // eps_ii -> fdir_srv
+    "node56" -> "node52"  // eps_ii -> power_common
+    "node5" -> "node56" [ style = dotted ] // OBC_STDPF_STM32H -> eps_ii
+    "node57" [ label = "eps_iii", shape = octagon ];
+    "node57" -> "node7"  // eps_iii -> assertions
+    "node57" -> "node39"  // eps_iii -> datacache
+    "node58" [ label = "eps_ctrl", shape = octagon ];
+    "node58" -> "node49"  // eps_ctrl -> eps_ctrl_cfg_if
+    "node58" -> "node53"  // eps_ctrl -> eps_i
+    "node58" -> "node56"  // eps_ctrl -> eps_ii
+    "node58" -> "node57"  // eps_ctrl -> eps_iii
+    "node57" -> "node58"  // eps_iii -> eps_ctrl
+    "node59" [ label = "eps_m", shape = octagon ];
+    "node59" -> "node39"  // eps_m -> datacache
+    "node59" -> "node48"  // eps_m -> eps_ctrl_if
+    "node59" -> "node8"  // eps_m -> nvm
+    "node59" -> "node52"  // eps_m -> power_common
+    "node58" -> "node59"  // eps_ctrl -> eps_m
+    "node60" [ label = "hsm", shape = octagon ];
+    "node61" [ label = "libhsm_trace", shape = octagon ];
+    "node61" -> "node7"  // libhsm_trace -> assertions
+    "node61" -> "node24"  // libhsm_trace -> libtrace
+    "node60" -> "node61"  // hsm -> libhsm_trace
+    "node58" -> "node60"  // eps_ctrl -> hsm
+    "node58" -> "node11"  // eps_ctrl -> nvm_cfg
+    "node58" -> "node52"  // eps_ctrl -> power_common
+    "node58" -> "node33"  // eps_ctrl -> timer
+    "node57" -> "node16"  // eps_iii -> eps_gen
+    "node57" -> "node14"  // eps_iii -> fdir_srv
+    "node57" -> "node11"  // eps_iii -> nvm_cfg
+    "node57" -> "node52"  // eps_iii -> power_common
+    "node5" -> "node57" [ style = dotted ] // OBC_STDPF_STM32H -> eps_iii
+    "node5" -> "node59" [ style = dotted ] // OBC_STDPF_STM32H -> eps_m
+    "node62" [ label = "es_panels", shape = octagon ];
+    "node62" -> "node19"  // es_panels -> stm32_hal
+    "node5" -> "node62" [ style = dotted ] // OBC_STDPF_STM32H -> es_panels
+    "node63" [ label = "es_sxband", shape = octagon ];
+    "node64" [ label = "crypto", shape = octagon ];
+    "node64" -> "node7"  // crypto -> assertions
+    "node64" -> "node10"  // crypto -> fatfs
+    "node65" [ label = "libcsq_algo", shape = octagon ];
+    "node65" -> "node7"  // libcsq_algo -> assertions
+    "node64" -> "node65"  // crypto -> libcsq_algo
+    "node64" -> "node8"  // crypto -> nvm
+    "node66" [ label = "rng", shape = octagon ];
+    "node66" -> "node7"  // rng -> assertions
+    "node64" -> "node66"  // crypto -> rng
+    "node67" [ label = "stm32_crypto", shape = octagon ];
+    "node68" [ label = "/home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/ST/STM32_Cryptographic/lib/libSTM32Cryptographic_CM7.a", shape = septagon ];
+    "node67" -> "node68"  // stm32_crypto -> /home/agathos/work/working_trials/sdk710/espf/core/middlewares/external/ST/STM32_Cryptographic/lib/libSTM32Cryptographic_CM7.a
+    "node64" -> "node67"  // crypto -> stm32_crypto
+    "node64" -> "node33"  // crypto -> timer
+    "node63" -> "node64" [ style = dotted ] // es_sxband -> crypto
+    "node69" [ label = "datasink", shape = octagon ];
+    "node63" -> "node69" [ style = dotted ] // es_sxband -> datasink
+    "node63" -> "node58" [ style = dotted ] // es_sxband -> eps_ctrl
+    "node5" -> "node63" [ style = dotted ] // OBC_STDPF_STM32H -> es_sxband
+    "node70" [ label = "espf_core", shape = pentagon ];
+    "node70" -> "node0" [ style = dashed ] // espf_core -> CBUFF
+    "node70" -> "node1" [ style = dashed ] // espf_core -> CFB
+    "node70" -> "node2" [ style = dashed ] // espf_core -> COBS
+    "node70" -> "node3" [ style = dashed ] // espf_core -> ESPSI
+    "node70" -> "node12" [ style = dashed ] // espf_core -> SGP4
+    "node71" [ label = "acs", shape = octagon ];
+    "node71" -> "node7"  // acs -> assertions
+    "node71" -> "node8"  // acs -> nvm
+    "node70" -> "node71" [ style = dashed ] // espf_core -> acs
+    "node72" [ label = "aocs_cntrl_service", shape = octagon ];
+    "node72" -> "node7"  // aocs_cntrl_service -> assertions
+    "node72" -> "node38"  // aocs_cntrl_service -> cubeadcs
+    "node72" -> "node10"  // aocs_cntrl_service -> fatfs
+    "node70" -> "node72" [ style = dashed ] // espf_core -> aocs_cntrl_service
+    "node73" [ label = "aocs_tlm", shape = octagon ];
+    "node73" -> "node38" [ style = dotted ] // aocs_tlm -> cubeadcs
+    "node70" -> "node73" [ style = dashed ] // espf_core -> aocs_tlm
+    "node70" -> "node7" [ style = dashed ] // espf_core -> assertions
+    "node74" [ label = "beacons", shape = octagon ];
+    "node74" -> "node7"  // beacons -> assertions
+    "node74" -> "node39"  // beacons -> datacache
+    "node75" [ label = "espsi_srv", shape = octagon ];
+    "node75" -> "node1"  // espsi_srv -> CFB
+    "node75" -> "node74"  // espsi_srv -> beacons
+    "node74" -> "node75"  // beacons -> espsi_srv
+    "node76" [ label = "comm_gw", shape = octagon ];
+    "node75" -> "node76"  // espsi_srv -> comm_gw
+    "node77" [ label = "comm_loss_wd", shape = octagon ];
+    "node77" -> "node7" [ style = dotted ] // comm_loss_wd -> assertions
+    "node77" -> "node58" [ style = dotted ] // comm_loss_wd -> eps_ctrl
+    "node77" -> "node24" [ style = dotted ] // comm_loss_wd -> libtrace
+    "node77" -> "node8" [ style = dotted ] // comm_loss_wd -> nvm
+    "node75" -> "node77"  // espsi_srv -> comm_loss_wd
+    "node75" -> "node38"  // espsi_srv -> cubeadcs
+    "node75" -> "node53"  // espsi_srv -> eps_i
+    "node78" [ label = "fault_persistor", shape = octagon ];
+    "node78" -> "node35"  // fault_persistor -> arm_fault_handler
+    "node78" -> "node7"  // fault_persistor -> assertions
+    "node78" -> "node8"  // fault_persistor -> nvm
+    "node75" -> "node78"  // espsi_srv -> fault_persistor
+    "node75" -> "node9"  // espsi_srv -> file_tools
+    "node75" -> "node36"  // espsi_srv -> nvm_rc
+    "node79" [ label = "sxband_pl_ctrl", shape = octagon ];
+    "node79" -> "node58"  // sxband_pl_ctrl -> eps_ctrl
+    "node80" [ label = "sxband_sched", shape = octagon ];
+    "node80" -> "node7"  // sxband_sched -> assertions
+    "node80" -> "node26"  // sxband_sched -> crc
+    "node80" -> "node27"  // sxband_sched -> datetime
+    "node80" -> "node9"  // sxband_sched -> file_tools
+    "node80" -> "node60"  // sxband_sched -> hsm
+    "node80" -> "node33"  // sxband_sched -> timer
+    "node79" -> "node80"  // sxband_pl_ctrl -> sxband_sched
+    "node75" -> "node79"  // espsi_srv -> sxband_pl_ctrl
+    "node75" -> "node80"  // espsi_srv -> sxband_sched
+    "node74" -> "node60"  // beacons -> hsm
+    "node74" -> "node8"  // beacons -> nvm
+    "node74" -> "node33"  // beacons -> timer
+    "node70" -> "node74" [ style = dashed ] // espf_core -> beacons
+    "node70" -> "node25" [ style = dashed ] // espf_core -> cbuf
+    "node81" [ label = "cdef", shape = pentagon ];
+    "node70" -> "node81" [ style = dashed ] // espf_core -> cdef
+    "node70" -> "node15" [ style = dashed ] // espf_core -> cobs_inplace
+    "node70" -> "node76" [ style = dashed ] // espf_core -> comm_gw
+    "node70" -> "node77" [ style = dashed ] // espf_core -> comm_loss_wd
+    "node82" [ label = "coordsys", shape = octagon ];
+    "node82" -> "node7"  // coordsys -> assertions
+    "node82" -> "node8"  // coordsys -> nvm
+    "node70" -> "node82" [ style = dashed ] // espf_core -> coordsys
+    "node70" -> "node26" [ style = dashed ] // espf_core -> crc
+    "node70" -> "node64" [ style = dashed ] // espf_core -> crypto
+    "node83" [ label = "csp", shape = octagon ];
+    "node70" -> "node83" [ style = dashed ] // espf_core -> csp
+    "node84" [ label = "csp_service", shape = octagon ];
+    "node84" -> "node7" [ style = dotted ] // csp_service -> assertions
+    "node84" -> "node83" [ style = dotted ] // csp_service -> csp
+    "node84" -> "node24" [ style = dotted ] // csp_service -> libtrace
+    "node70" -> "node84" [ style = dashed ] // espf_core -> csp_service
+    "node85" [ label = "cubeadcs_gen2_service", shape = octagon ];
+    "node85" -> "node7"  // cubeadcs_gen2_service -> assertions
+    "node85" -> "node20"  // cubeadcs_gen2_service -> cubeobc
+    "node85" -> "node48"  // cubeadcs_gen2_service -> eps_ctrl_if
+    "node85" -> "node10"  // cubeadcs_gen2_service -> fatfs
+    "node85" -> "node8"  // cubeadcs_gen2_service -> nvm
+    "node70" -> "node85" [ style = dashed ] // espf_core -> cubeadcs_gen2_service
+    "node70" -> "node20" [ style = dashed ] // espf_core -> cubeobc
+    "node70" -> "node69" [ style = dashed ] // espf_core -> datasink
+    "node70" -> "node27" [ style = dashed ] // espf_core -> datetime
+    "node70" -> "node58" [ style = dashed ] // espf_core -> eps_ctrl
+    "node70" -> "node55" [ style = dashed ] // espf_core -> espsi_common
+    "node70" -> "node75" [ style = dashed ] // espf_core -> espsi_srv
+    "node86" [ label = "exeh", shape = octagon ];
+    "node70" -> "node86" [ style = dashed ] // espf_core -> exeh
+    "node70" -> "node10" [ style = dashed ] // espf_core -> fatfs
+    "node70" -> "node78" [ style = dashed ] // espf_core -> fault_persistor
+    "node70" -> "node14" [ style = dashed ] // espf_core -> fdir_srv
+    "node70" -> "node9" [ style = dashed ] // espf_core -> file_tools
+    "node87" [ label = "fp_csp_binder", shape = octagon ];
+    "node87" -> "node76"  // fp_csp_binder -> comm_gw
+    "node87" -> "node83"  // fp_csp_binder -> csp
+    "node87" -> "node84"  // fp_csp_binder -> csp_service
+    "node70" -> "node87" [ style = dashed ] // espf_core -> fp_csp_binder
+    "node88" [ label = "freertos", shape = octagon ];
+    "node70" -> "node88" [ style = dashed ] // espf_core -> freertos
+    "node70" -> "node60" [ style = dashed ] // espf_core -> hsm
+    "node89" [ label = "igrf", shape = octagon ];
+    "node70" -> "node89" [ style = dashed ] // espf_core -> igrf
+    "node70" -> "node28" [ style = dashed ] // espf_core -> irq
+    "node70" -> "node65" [ style = dashed ] // espf_core -> libcsq_algo
+    "node70" -> "node24" [ style = dashed ] // espf_core -> libtrace
+    "node90" [ label = "lz77", shape = octagon ];
+    "node70" -> "node90" [ style = dashed ] // espf_core -> lz77
+    "node70" -> "node8" [ style = dashed ] // espf_core -> nvm
+    "node70" -> "node36" [ style = dashed ] // espf_core -> nvm_rc
+    "node91" [ label = "onboard_sched", shape = octagon ];
+    "node91" -> "node2"  // onboard_sched -> COBS
+    "node91" -> "node7"  // onboard_sched -> assertions
+    "node91" -> "node76"  // onboard_sched -> comm_gw
+    "node91" -> "node26"  // onboard_sched -> crc
+    "node91" -> "node9"  // onboard_sched -> file_tools
+    "node92" [ label = "micropython", shape = octagon ];
+    "node92" -> "node7" [ style = dotted ] // micropython -> assertions
+    "node92" -> "node76" [ style = dotted ] // micropython -> comm_gw
+    "node92" -> "node55" [ style = dotted ] // micropython -> espsi_common
+    "node92" -> "node9" [ style = dotted ] // micropython -> file_tools
+    "node92" -> "node24" [ style = dotted ] // micropython -> libtrace
+    "node92" -> "node34" [ style = dotted ] // micropython -> sys_time
+    "node93" [ label = "usermod", shape = pentagon ];
+    "node94" [ label = "usermod_conops", shape = pentagon ];
+    "node93" -> "node94" [ style = dashed ] // usermod -> usermod_conops
+    "node95" [ label = "usermod_cubeadcs_gen2_cubecomputercommon3", shape = pentagon ];
+    "node93" -> "node95" [ style = dashed ] // usermod -> usermod_cubeadcs_gen2_cubecomputercommon3
+    "node96" [ label = "usermod_cubeadcs_gen2_cubecomputercontrolprogram8", shape = pentagon ];
+    "node93" -> "node96" [ style = dashed ] // usermod -> usermod_cubeadcs_gen2_cubecomputercontrolprogram8
+    "node97" [ label = "usermod_fdir_srv", shape = pentagon ];
+    "node93" -> "node97" [ style = dashed ] // usermod -> usermod_fdir_srv
+    "node98" [ label = "usermod_fmng", shape = pentagon ];
+    "node93" -> "node98" [ style = dashed ] // usermod -> usermod_fmng
+    "node99" [ label = "usermod_obc_comm_gw", shape = pentagon ];
+    "node93" -> "node99" [ style = dashed ] // usermod -> usermod_obc_comm_gw
+    "node100" [ label = "usermod_obc_cubeadcs_gen2", shape = pentagon ];
+    "node93" -> "node100" [ style = dashed ] // usermod -> usermod_obc_cubeadcs_gen2
+    "node101" [ label = "usermod_payload_ctrl", shape = pentagon ];
+    "node93" -> "node101" [ style = dashed ] // usermod -> usermod_payload_ctrl
+    "node102" [ label = "usermod_sdr", shape = pentagon ];
+    "node93" -> "node102" [ style = dashed ] // usermod -> usermod_sdr
+    "node103" [ label = "usermod_telemetry", shape = pentagon ];
+    "node93" -> "node103" [ style = dashed ] // usermod -> usermod_telemetry
+    "node92" -> "node93" [ style = dotted ] // micropython -> usermod
+    "node91" -> "node92"  // onboard_sched -> micropython
+    "node104" [ label = "upython", shape = octagon ];
+    "node104" -> "node76"  // upython -> comm_gw
+    "node104" -> "node10"  // upython -> fatfs
+    "node104" -> "node92"  // upython -> micropython
+    "node104" -> "node34"  // upython -> sys_time
+    "node104" -> "node33"  // upython -> timer
+    "node91" -> "node104"  // onboard_sched -> upython
+    "node70" -> "node91" [ style = dashed ] // espf_core -> onboard_sched
+    "node105" [ label = "payload_ctrl", shape = octagon ];
+    "node105" -> "node72"  // payload_ctrl -> aocs_cntrl_service
+    "node105" -> "node7"  // payload_ctrl -> assertions
+    "node105" -> "node60"  // payload_ctrl -> hsm
+    "node105" -> "node33"  // payload_ctrl -> timer
+    "node70" -> "node105" [ style = dashed ] // espf_core -> payload_ctrl
+    "node70" -> "node66" [ style = dashed ] // espf_core -> rng
+    "node70" -> "node31" [ style = dashed ] // espf_core -> sensor_data_service
+    "node106" [ label = "ssp", shape = octagon ];
+    "node106" -> "node7" [ style = dotted ] // ssp -> assertions
+    "node106" -> "node8" [ style = dotted ] // ssp -> nvm
+    "node70" -> "node106" [ style = dashed ] // espf_core -> ssp
+    "node70" -> "node67" [ style = dashed ] // espf_core -> stm32_crypto
+    "node70" -> "node79" [ style = dashed ] // espf_core -> sxband_pl_ctrl
+    "node70" -> "node80" [ style = dashed ] // espf_core -> sxband_sched
+    "node107" [ label = "sys_instancer", shape = octagon ];
+    "node70" -> "node107" [ style = dashed ] // espf_core -> sys_instancer
+    "node70" -> "node29" [ style = dashed ] // espf_core -> sys_printf
+    "node70" -> "node34" [ style = dashed ] // espf_core -> sys_time
+    "node108" [ label = "taskmon", shape = octagon ];
+    "node108" -> "node35"  // taskmon -> arm_fault_handler
+    "node108" -> "node39"  // taskmon -> datacache
+    "node70" -> "node108" [ style = dashed ] // espf_core -> taskmon
+    "node109" [ label = "telemetry", shape = octagon ];
+    "node109" -> "node2"  // telemetry -> COBS
+    "node109" -> "node7"  // telemetry -> assertions
+    "node109" -> "node13"  // telemetry -> conops
+    "node109" -> "node26"  // telemetry -> crc
+    "node109" -> "node39"  // telemetry -> datacache
+    "node109" -> "node27"  // telemetry -> datetime
+    "node109" -> "node10"  // telemetry -> fatfs
+    "node109" -> "node60"  // telemetry -> hsm
+    "node109" -> "node8"  // telemetry -> nvm
+    "node109" -> "node33"  // telemetry -> timer
+    "node110" [ label = "tlm_fp_types", shape = pentagon ];
+    "node109" -> "node110"  // telemetry -> tlm_fp_types
+    "node70" -> "node109" [ style = dashed ] // espf_core -> telemetry
+    "node70" -> "node33" [ style = dashed ] // espf_core -> timer
+    "node111" [ label = "trace_level_config", shape = octagon ];
+    "node111" -> "node24"  // trace_level_config -> libtrace
+    "node70" -> "node111" [ style = dashed ] // espf_core -> trace_level_config
+    "node70" -> "node104" [ style = dashed ] // espf_core -> upython
+    "node5" -> "node70" [ style = dotted ] // OBC_STDPF_STM32H -> espf_core
+    "node112" [ label = "espsi_drv", shape = octagon ];
+    "node112" -> "node26"  // espsi_drv -> crc
+    "node5" -> "node112" [ style = dotted ] // OBC_STDPF_STM32H -> espsi_drv
+    "node5" -> "node23" [ style = dotted ] // OBC_STDPF_STM32H -> gnss
+    "node5" -> "node42" [ style = dotted ] // OBC_STDPF_STM32H -> i2c
+    "node5" -> "node61" [ style = dotted ] // OBC_STDPF_STM32H -> libhsm_trace
+    "node5" -> "node41" [ style = dotted ] // OBC_STDPF_STM32H -> magn_lis3mdl
+    "node5" -> "node11" [ style = dotted ] // OBC_STDPF_STM32H -> nvm_cfg
+    "node5" -> "node30" [ style = dotted ] // OBC_STDPF_STM32H -> pps
+    "node113" [ label = "sband_tmtc", shape = octagon ];
+    "node113" -> "node7"  // sband_tmtc -> assertions
+    "node113" -> "node77"  // sband_tmtc -> comm_loss_wd
+    "node113" -> "node14"  // sband_tmtc -> fdir_srv
+    "node5" -> "node113" [ style = dotted ] // OBC_STDPF_STM32H -> sband_tmtc
+    "node5" -> "node32" [ style = dotted ] // OBC_STDPF_STM32H -> sds_events
+    "node5" -> "node19" [ style = dotted ] // OBC_STDPF_STM32H -> stm32_hal
+    "node114" [ label = "debug", shape = octagon ];
+    "node114" -> "node19" [ style = dotted ] // debug -> stm32_hal
+}

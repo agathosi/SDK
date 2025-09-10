@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_file_transfer_status_request_data__t =
+[
+    [ "eCmdTargetNode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_file_transfer_status_request_data__t.html#a64db2bc2131b2f0550e6c906984b94a2", null ]
+];

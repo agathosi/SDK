@@ -1,0 +1,25 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t =
+[
+    [ "u32TimeSeconds", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a156361768c4c92f65c9662eb0d725daf", null ],
+    [ "u32TimeNs", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a0c76c0dacdb6ac591167bcac68e64f82", null ],
+    [ "dFss0Alpha", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#aaf5cc80fdbe0e14265d2d7d63adeb3c4", null ],
+    [ "dFss0Beta", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#aa08a7ed047eac9204e670cab9c7e8497", null ],
+    [ "eFss0CaptureResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a6a687d5b362b7a36b01aa201326d6a88", null ],
+    [ "eFss0DetectionResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#adb82a4cb0c212df899235264c1ebc7c3", null ],
+    [ "dFss1Alpha", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a223c5ce1eaa4cfa497f3d082d47c4c3e", null ],
+    [ "dFss1Beta", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a7bc029e2726a04ae4ef015b51da3380f", null ],
+    [ "eFss1CaptureResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#aa3062160134aa0edf39a07871f6f3a56", null ],
+    [ "eFss1DetectionResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#aaf36b098bc74b4caa1cddddffb66886c", null ],
+    [ "dFss2Alpha", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#af24e4afa7e9ef760d2191e8fbd4f6f6b", null ],
+    [ "dFss2Beta", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#ae0e3babf1bd7f300232cb147a1ed7fe8", null ],
+    [ "eFss2CaptureResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a76eeb3089ae8d4353c7ffb8c8dcc1ec1", null ],
+    [ "eFss2DetectionResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#aa5e7b82593d16fae6394168510965b74", null ],
+    [ "dFss3Alpha", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a5a770c06640ab7c8731a8cb53da43f6b", null ],
+    [ "dFss3Beta", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a5b12cf3f1541b397787d8898dcfd5b91", null ],
+    [ "eFss3CaptureResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#afddd80747f5658feca72805170f2d876", null ],
+    [ "eFss3DetectionResult", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a80cbe2cadddcfa1ffa58f1558f9fe8cc", null ],
+    [ "bFss0IsValid", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a9b7938aa6d6f64b00a6cd3d4d957ebf3", null ],
+    [ "bFss1IsValid", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a6bc4ff90b3d1488480f42e5db35d3fb9", null ],
+    [ "bFss2IsValid", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#a69e049540d051821f3c5856d9343bb85", null ],
+    [ "bFss3IsValid", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_fss_cube_sense_sun_raw__t.html#ae335a51165ea2bd5f4a173dc29e638f9", null ]
+];

@@ -1,0 +1,27 @@
+var arducam__comm_8c =
+[
+    [ "TIMEOUT_SPI_MS", "arducam__comm_8c.html#a03ca6bf405fec51265f8d04a1a5e4b3a", null ],
+    [ "TIMEOUT_SPI_BURST_MS", "arducam__comm_8c.html#acee2bed2c0befa75671b983f1af898b7", null ],
+    [ "SPI_TRANSMIT_DONE", "arducam__comm_8c.html#a7abaa51fead994cfe22400847b50541a", null ],
+    [ "pgm_read_word", "arducam__comm_8c.html#a8f367bfb8587e7bd825dfa3d3af6b9a6", null ],
+    [ "arducam_pin_enable_init", "arducam__comm_8c.html#a3e377af46bfbd3496813bc4a56fdfc6e", null ],
+    [ "arducam_pin_enable_deinit", "arducam__comm_8c.html#ad4b883db0a4f3922f0138fd411abf28c", null ],
+    [ "arducam_spi5_init", "arducam__comm_8c.html#a383296e40c651f76619944ec75df5153", null ],
+    [ "arducam_spi5_deinit", "arducam__comm_8c.html#a26165a1f162af3394009e48dd923dfea", null ],
+    [ "HAL_SPI_TxCpltCallback", "arducam__comm_8c.html#a0a99ab4f6aa6ee7dc2abca5483910dde", null ],
+    [ "HAL_SPI_RxCpltCallback", "arducam__comm_8c.html#a3df7021fe24cf874f8b1eec5bd5f4cb3", null ],
+    [ "HAL_SPI_TxRxCpltCallback", "arducam__comm_8c.html#a04e63f382f172164c8e7cae4ff5d883c", null ],
+    [ "SPI5_IRQHandler", "arducam__comm_8c.html#aed54c44d27370a9a2dc70bd1db8e740b", null ],
+    [ "DMA1_Stream4_IRQHandler", "arducam__comm_8c.html#a30841f7aec070752b7b989ea8a271039", null ],
+    [ "DMA1_Stream6_IRQHandler", "arducam__comm_8c.html#aa28fd448462a6347589129f63bb0a388", null ],
+    [ "arducam_comm_read_ov5642", "arducam__comm_8c.html#a59fb9b9419ad2b57c2e4461c9e640ea2", null ],
+    [ "arducam_comm_write_ov5642", "arducam__comm_8c.html#aaf86ab352bf7ea92378b8afa815758b1", null ],
+    [ "arducam_comm_write_regs_ov5642", "arducam__comm_8c.html#adb8a5da05c1f4da1e1c22366948624b0", null ],
+    [ "arducam_comm_read_addr_spi", "arducam__comm_8c.html#a3d44dba3f68708a6a3fbcc2bd76278a9", null ],
+    [ "arducam_comm_read_burst_spi", "arducam__comm_8c.html#a9214dbb18be39bdb0f1c2a5e92b1c6fc", null ],
+    [ "arducam_write_addr_spi", "arducam__comm_8c.html#a994566079077ce70cea23cb11c102215", null ],
+    [ "arducam_spi", "arducam__comm_8c.html#aefa346f2de3502440199f1f9a398cbcd", null ],
+    [ "hdma_spi5_rx", "arducam__comm_8c.html#a31a824e0b3bb398ad9ff255175ad4620", null ],
+    [ "hdma_spi5_tx", "arducam__comm_8c.html#a308228355946ade7ef964f6618ec90e0", null ],
+    [ "arducam_img_event_Id", "arducam__comm_8c.html#a51d53c2fbfff1718c8c557edf0749501", null ]
+];

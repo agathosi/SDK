@@ -1,0 +1,25 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t =
+[
+    [ "dMag0McuTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a2f8899a14291478ba4f0c6cbbda4898d", null ],
+    [ "dMag0McuCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a879188da02d79a9b19ce440f5aa77b4e", null ],
+    [ "u16Mag0McuVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a11635b5183eed75a862366bd71e6214a", null ],
+    [ "dMag0PrimaryTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a4b6a68895675cd0c265e97c3531981ad", null ],
+    [ "dMag0RedTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a937e63ef2aa1826378eb3c2a4417f0a2", null ],
+    [ "u32Mag0BurnCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#ad488b9d3a2a5f48d0d75c4598422bf2a", null ],
+    [ "bMag0DeployPinState", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a19fbd89e566a2d5be806e79202dc0434", null ],
+    [ "bMag0BurnPinState", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a799420a90ea2e5df7e0bf85b966b0b0f", null ],
+    [ "bMag0BurnUnderCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#acbf0a9ea4787b83173b77f1052aba10b", null ],
+    [ "bMag0BurnOverCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#ac85404951331a29cccd1ff28162c9102", null ],
+    [ "bMag0DeployTimeout", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a1ed2b620aae088470526e9dbe8175eb4", null ],
+    [ "dMag1McuTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a5f5e1563f58f10525240c3f858eb6d3d", null ],
+    [ "dMag1McuCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a1242514a8f7034ebee6471d282316deb", null ],
+    [ "u16Mag1McuVoltage", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a89251fed990f6731edd6526a16060e25", null ],
+    [ "dMag1PrimaryTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a66a6afb27e74abfd54964655ed9d7410", null ],
+    [ "dMag1RedTemp", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a76b333edccfd5a0ab9991aa884af3140", null ],
+    [ "u32Mag1BurnCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#af6d0dfe0427f4439d67b42ea01291261", null ],
+    [ "bMag1DeployPinState", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a20cd07b8f16ba77b47e97b760c3d45fd", null ],
+    [ "bMag1BurnPinState", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#abe06566cb97bbbd71a693a370cb0aa22", null ],
+    [ "bMag1BurnUnderCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a257c72cdbee9c129a7ed79c133dbe5d6", null ],
+    [ "bMag1BurnOverCurrent", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#ace1d979ee40663d81a88b05aaf1870e4", null ],
+    [ "bMag1DeployTimeout", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___tlm_cube_mag_health__t.html#a76dbd8b0f829ff2d80729631e43c91a3", null ]
+];

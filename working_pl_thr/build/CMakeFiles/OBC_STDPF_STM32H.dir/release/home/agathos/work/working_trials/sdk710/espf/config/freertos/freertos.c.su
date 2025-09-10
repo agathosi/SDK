@@ -1,0 +1,4 @@
+/home/agathos/work/working_trials/sdk710/espf/config/freertos/freertos.c:66:13:PreSleepProcessing	0	static
+/home/agathos/work/working_trials/sdk710/espf/config/freertos/freertos.c:71:13:PostSleepProcessing	0	static
+/home/agathos/work/working_trials/sdk710/espf/config/freertos/freertos.c:104:6:freertos_user_init	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/freertos/freertos.c:110:10:freertos_user_get_heap_size	0	static

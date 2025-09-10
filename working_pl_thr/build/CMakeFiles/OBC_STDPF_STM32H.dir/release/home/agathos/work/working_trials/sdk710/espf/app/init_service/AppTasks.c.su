@@ -1,0 +1,5 @@
+/home/agathos/work/working_trials/sdk710/espf/app/init_service/AppTasks.c:85:6:AppTask_Init	8	static
+/home/agathos/work/working_trials/sdk710/espf/app/init_service/AppTasks.c:94:10:get_uptime_seconds	0	static
+/home/agathos/work/working_trials/sdk710/espf/app/init_service/AppTasks.c:168:13:apptask_update_obc_data	24	static
+/home/agathos/work/working_trials/sdk710/espf/app/init_service/AppTasks.c:102:13:app_task	32	static
+/home/agathos/work/working_trials/sdk710/espf/app/init_service/AppTasks.c:194:6:vApplicationTickHook	0	static

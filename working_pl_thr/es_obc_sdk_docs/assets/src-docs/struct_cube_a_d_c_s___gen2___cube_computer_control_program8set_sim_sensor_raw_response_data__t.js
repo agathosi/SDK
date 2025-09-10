@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_sim_sensor_raw_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_sim_sensor_raw_response_data__t.html#aacc839474d7d4de001892df3d48ec902", null ]
+];

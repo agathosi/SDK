@@ -1,0 +1,5 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_open_loop_command_hxyz_r_w_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_open_loop_command_hxyz_r_w_response_data__t.html#a4236d040078f271601bd94e25a91910f", null ],
+    [ "sReturnVal", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_open_loop_command_hxyz_r_w_response_data__t.html#a807e508f53c230e657d7025d82052c52", null ]
+];

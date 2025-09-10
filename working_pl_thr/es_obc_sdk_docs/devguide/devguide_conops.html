@@ -1,0 +1,1629 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://endurosat.com/devguide/devguide_conops.html">
+      
+      
+        <link rel="prev" href="devguide_eps.html">
+      
+      
+        <link rel="next" href="devguide_user_payloads.html">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.49">
+    
+    
+      
+        <title>Concept of Operations - EnduroSat On-Board Computer SDK Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.6f8fc17f.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+        <script src="https://unpkg.com/iframe-worker/shim"></script>
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+   <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../assets/javascripts/glightbox.min.js"></script></head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#operational-modes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="EnduroSat On-Board Computer SDK Documentation" class="md-header__button md-logo" aria-label="EnduroSat On-Board Computer SDK Documentation" data-md-component="logo">
+      
+  <img src="../EnduroSat_horLogo_symbol@2x-min.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            EnduroSat On-Board Computer SDK Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Concept of Operations
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../index.html" class="md-tabs__link">
+        
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../quickstart.html" class="md-tabs__link">
+        
+  
+    
+  
+  Quick-start Guide
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="devguide_dirstructure.html" class="md-tabs__link">
+          
+  
+  Developer's Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../assets/src-docs/index.html" class="md-tabs__link">
+        
+  
+    
+  
+  Code Reference
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../reference_docs.html" class="md-tabs__link">
+        
+  
+    
+  
+  Reference documents
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../change_history.html" class="md-tabs__link">
+        
+  
+    
+  
+  Change history
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../contacts.html" class="md-tabs__link">
+        
+  
+    
+  
+  Contacts
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="EnduroSat On-Board Computer SDK Documentation" class="md-nav__button md-logo" aria-label="EnduroSat On-Board Computer SDK Documentation" data-md-component="logo">
+      
+  <img src="../EnduroSat_horLogo_symbol@2x-min.png" alt="logo">
+
+    </a>
+    EnduroSat On-Board Computer SDK Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quickstart.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Quick-start Guide
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Developer's Guide
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Developer's Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_dirstructure.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Directory structure
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_hldesign.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    High-Level Design
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_cmake.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Build structure
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    OBC configuration
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            OBC configuration
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_buildcfg.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Build-time configuration
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_sysconfig.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Run-time configuration
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Development recipes
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            Development recipes
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_newcomp.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Extending the SDK with new components
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_esps_cmd_extend.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Extending the set of OBC supported commands
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_fwupd.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Bootloader and firmware updates handling
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_debugtrace.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Debug and trace
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_assertions.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Assertions
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_datacache.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Data Cache
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_telemetry.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Telemetry
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_eps.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    EPS configuration
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5_9" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_5_9" id="__nav_3_5_9_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Operations
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_5_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_5_9">
+            <span class="md-nav__icon md-icon"></span>
+            Operations
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Concept of Operations
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="devguide_conops.html" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Concept of Operations
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#operational-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Operational Modes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mode-transitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mode Transitions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#using-the-conops-interface" class="md-nav__link">
+    <span class="md-ellipsis">
+      Using the ConOps interface
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_user_payloads.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    User Payloads
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_aocs.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Attitude and Orbit Control
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_onboard_scheduler.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Onboard Scheduler
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_cubeadcs_gen2_service.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    CubeADCS Gen2 Service
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_operations_guide.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Operations Guide
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_pm.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Performance monitor
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Connectivity
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            Connectivity
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_eth.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Ethernet
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devguide_scripting.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    On-board scripting
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/src-docs/index.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Reference
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference_docs.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Reference documents
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../change_history.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Change history
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contacts.html" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contacts
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  <h1>Concept of Operations</h1>
+
+<p>The <strong>Concept of Operations</strong> (<abbr title="Concept of Operations">ConOps</abbr>) application provides the backbone for automated spacecraft control and operations. It consists of three main component:</p>
+<ul>
+<li>Logic controlling the transitions between the different <strong><abbr title="Concept of Operations">ConOps</abbr></strong> modes</li>
+<li>Automated recovery to a default control mode (e.g Sun Tracking, Nadir Pointing)</li>
+<li>Configuration</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The implementation details of the presented <strong><abbr title="Concept of Operations">ConOps</abbr></strong> are documented in the <strong>Code Reference</strong> section, under <a href="../assets/src-docs/group__app__conops.html">Modules -&gt; Applications -&gt; conops</a>.</p>
+</div>
+<h2 id="operational-modes">Operational Modes</h2>
+<p>There are three different main modes in the <strong><abbr title="Concept of Operations">ConOps</abbr></strong>.</p>
+<h3 id="safe">SAFE</h3>
+<p>This is the default mode after power-up of the <abbr title="On-board Computer">OBC</abbr>. When this mode is activated all payloads are powered-off and all internally used logical flags are cleared.</p>
+<p>This mode is used in several ways:</p>
+<ul>
+<li>To commission the platform and more specifically the used <abbr title="Attitude Determination and Control System">ADCS</abbr> subsystem.</li>
+<li>To automatically control the satellite to a default control mode (usually sun or nadir pointing).</li>
+<li>As the SAFE place to return to when an error in the platform is detected.</li>
+</ul>
+<p>SAFE mode has two sub-modes, either of which is entered automatically on entry in <strong>SAFE</strong>. Entry decision is based on <abbr title="Attitude Determination and Control System">ADCS</abbr> status.</p>
+<h4 id="safe_control">SAFE_CONTROL</h4>
+<p>This sub-mode is entered if the <abbr title="Attitude Determination and Control System">ADCS</abbr> is detected as operational. The <abbr title="Attitude Determination and Control System">ADCS</abbr> module is capable of:</p>
+<ul>
+<li>Receiving telecommands from <abbr title="On-board Computer">OBC</abbr>.</li>
+<li>Sending telemetry to <abbr title="On-board Computer">OBC</abbr>.</li>
+</ul>
+<p>Default control mode is applied on entry in this sub-mode.
+In addition, detumbling is applied in this sub-mode under <a href="#default-detumbling">specific conditions</a>.</p>
+<h4 id="safe_no_control">SAFE_NO_CONTROL</h4>
+<p>In this sub-mode the <abbr title="Attitude Determination and Control System">ADCS</abbr> is detected as faulty to the extent that it cannot be trusted to perform attitude control.
+Current active control mode is disabled on entry in this sub-mode.</p>
+<h3 id="idle">IDLE</h3>
+<p><strong>IDLE</strong> mode is the standard mode of operation once the platform has been successfully commissioned. It is accessible only via a command initiated from ground and it is the only mode from which
+<strong>MISSION</strong> mode can be requested.</p>
+<h3 id="mission">MISSION</h3>
+<p><strong>MISSION</strong> mode can be activated once the platform is in <strong>IDLE</strong> mode. This mode is associated with payload activities such as downlink, file transfer, inertial pointing, specific payload operations, etc.
+Usually a payload should not be allowed to execute unless the <abbr title="Concept of Operations">ConOps</abbr> is in <strong>MISSION</strong> mode.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><abbr title="Concept of Operations">ConOps</abbr> itself doesn't prevent payloads to run outside of <strong>MISSION</strong> mode. It simply provides the mode as a system state that can be checked by the payload handlers - drivers or services. The handlers
+themselves need to prevent payload operations if necessary.</p>
+</div>
+<h2 id="mode-transitions">Mode Transitions</h2>
+<p>Transitions are based on events and parameters which are fed to the <abbr title="Concept of Operations">ConOps</abbr>.</p>
+<p>The events, parameters and transitions (high-level and detailed) are depicted further down.</p>
+<h3 id="events">Events</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Event</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><em>ENTER_IDLE</em></td>
+<td>Used to command transition to IDLE mode. See restrictions below.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><em>ENTER_MISSION</em></td>
+<td>Used to command transition to MISSION mode. Can be sent with a timeout parameter. See restrictions below.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><em>ENTER_SAFE</em></td>
+<td>Used to command transition to SAFE mode. See restrictions below.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="physical-parameters">Physical Parameters</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Physical Parameter</th>
+<th>Description</th>
+<th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><em>Ω[j]</em></td>
+<td>Component of the angular velocity vector around axis j.</td>
+<td>[mrad/s]</td>
+</tr>
+<tr>
+<td style="text-align: center;"><em>Ω_yth_low</em></td>
+<td>Angular velocity threshold corresponding to the lower bound of a stable Y-Thomson spin.</td>
+<td>[mrad/s]</td>
+</tr>
+<tr>
+<td style="text-align: center;"><em>Ω_yth_high</em></td>
+<td>Angular velocity threshold corresponding to the upper bound of a stable Y-Thomson spin.</td>
+<td>[mrad/s]</td>
+</tr>
+<tr>
+<td style="text-align: center;"><em>Ω_norm</em></td>
+<td>Measured norm of the angular velocity vector as measured in the satellite body-frame.</td>
+<td>[mrad/s]</td>
+</tr>
+<tr>
+<td style="text-align: center;"><em>Ω_norm_max</em></td>
+<td>Threshold for the angular velocity vector, above which the platform will automatically perform detumbling, if enabled as default control mode.</td>
+<td>[mrad/s]</td>
+</tr>
+<tr>
+<td style="text-align: center;"><em>Ω_norm_min</em></td>
+<td>Threshold for the angular velocity vector, below which the platform will automatically stop performing detumbling, if the latter is enabled as default control mode.</td>
+<td>[mrad/s]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="logical-parameters">Logical Parameters</h3>
+<table>
+<thead>
+<tr>
+<th>Logical Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>CMS_STATUS</em></td>
+<td>Commissioning status of the <abbr title="Attitude Determination and Control System">ADCS</abbr> module. Can be <strong>CMS_COMPLETE</strong> or <strong>CMS_NOT_DONE</strong>.</td>
+</tr>
+<tr>
+<td><em>FDIR_LEVEL</em></td>
+<td>System-wide status reported by the <a href="../assets/src-docs/group__fdir__srv.html">Fault Detection, Isolation and Recovery service</a>.</td>
+</tr>
+<tr>
+<td><em>AOCS_STATE</em></td>
+<td>Active state of the <abbr title="Attitude and Orbit Control System">AOCS</abbr>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="general-transitions">General Transitions</h3>
+<p>The following table presents the transitions between the different <abbr title="Concept of Operations">ConOps</abbr> modes.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">FROM MODE / TO MODE</th>
+<th style="text-align: center;">SAFE</th>
+<th style="text-align: center;">IDLE</th>
+<th style="text-align: center;">MISSION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>SAFE</strong></td>
+<td style="text-align: center;"><img alt="❌" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/274c.svg" title=":x:" /></td>
+<td style="text-align: center;">(<strong>ENTER_IDLE</strong>) AND (<strong>FDIR_LEVEL</strong> &lt; <strong>MAJOR</strong>)</td>
+<td style="text-align: center;"><img alt="❌" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/274c.svg" title=":x:" /></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>IDLE</strong></td>
+<td style="text-align: center;">(<strong>ENTER_SAFE</strong>) OR (<strong>FDIR_LEVEL</strong> &gt; <strong>MINOR</strong>)</td>
+<td style="text-align: center;"><img alt="❌" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/274c.svg" title=":x:" /></td>
+<td style="text-align: center;">(<strong>ENTER_MISSION</strong>)</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>MISSION</strong></td>
+<td style="text-align: center;">(<strong>ENTER_SAFE</strong>) OR (<strong>FDIR_LEVEL</strong> &gt; <strong>MINOR</strong>)</td>
+<td style="text-align: center;">(<strong>ENTER_IDLE</strong>) OR (<strong>MISSION mode timeout</strong>)</td>
+<td style="text-align: center;"><img alt="❌" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/274c.svg" title=":x:" /></td>
+</tr>
+</tbody>
+</table>
+<p>The following table presents the sub-mode transitions within the <strong>SAFE</strong> mode.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">FROM MODE / TO MODE</th>
+<th style="text-align: center;">SAFE_CONTROL</th>
+<th style="text-align: center;">SAFE_NO_CONTROL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>SAFE_CONTROL</strong></td>
+<td style="text-align: center;"><img alt="❌" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/274c.svg" title=":x:" /></td>
+<td style="text-align: center;">(<strong>FDIR_LEVEL</strong> &gt; <strong>MAJOR</strong>)</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SAFE_NO_CONTROL</strong></td>
+<td style="text-align: center;">(<strong>CMS_STATUS == CMS_COMPLETE</strong>) &amp;&amp; (<strong>FDIR_LEVEL</strong> &lt; <strong>CRITICAL</strong>)</td>
+<td style="text-align: center;"><img alt="❌" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/274c.svg" title=":x:" /></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>In the implementation of the <abbr title="Concept of Operations">ConOps</abbr> state machine there is an intermediate <strong>SAFE_ENTRY</strong> state where the decision to jump to <strong>SAFE_CONTROL</strong> or <strong>SAFE_NO_CONTROL</strong> is made. This state is omitted in the table above for clarity purposes, but it can be seen reported by the <code>conops.fidl::get_op_mode</code> interface.</p>
+</div>
+<h3 id="default-detumbling">Default detumbling</h3>
+<p>The <abbr title="Concept of Operations">ConOps</abbr> application can perform automatic detumbling only if default control mode in <strong>SAFE_CONTROL</strong> mode provides detumbling capabilities.</p>
+<h4 id="activation">Activation</h4>
+<p>Detumbling is activated when:</p>
+<ul>
+<li>The angular velocity norm exceeds a user configurable threshold (see <a href="#physical-parameters">Ω_norm, Ω_norm_max and Ω_norm_min</a>).</li>
+</ul>
+<p>OR</p>
+<ul>
+<li>The angular velocity per axis is not within user configurable thresholds corresponding to stable Y-Thomson spin(see <a href="#physical-parameters">Ω[j], Ω_yth_low and Ω_yth_high</a>).</li>
+</ul>
+<p>In terms of physical and logical parameters, activation conditions can be expressed as:</p>
+<p>(Ω_norm &gt; Ω_norm_max)<br />
+<strong>AND</strong><br />
+(AOCS_STATE <strong>NOT</strong> in Y-Thomson control mode)  </p>
+<p><strong>OR</strong>  </p>
+<p>(AOCS_STATE in Y-Thomson control mode)<br />
+<strong>AND</strong><br />
+(<br />
+(Ω_yth_low &gt; Ω[y]) <strong>OR</strong> (Ω[y] &gt; Ω_yth_high))<br />
+<strong>OR</strong><br />
+(-17mrad/s &gt; Ω[x]) <strong>OR</strong> (Ω[x] &gt; 17mrad/s)<br />
+<strong>OR</strong><br />
+(-17mrad/s &gt; Ω[z]) <strong>OR</strong> (Ω[z] &gt; 17mrad/s)<br />
+)  </p>
+<h4 id="deactivation">Deactivation</h4>
+<p>Detumbling logic will be executed until either the angular velocity norm is brought below the user configured threshold or the angular velocity per axis is contained within the user configured thresholds.
+In terms of physical and logical parameters, deactivation conditions can be expressed as:</p>
+<p>(Ω_norm &lt; Ω_norm_min)<br />
+<strong>AND</strong><br />
+(AOCS_STATE <strong>NOT</strong> in Y-Thomson control mode)  </p>
+<p><strong>OR</strong>  </p>
+<p>(AOCS_STATE in Y-Thomson control mode)<br />
+<strong>AND</strong><br />
+(<br />
+(Ω_yth_low &lt; Ω[y]) <strong>AND</strong> (Ω[y] &lt; Ω_yth_high))<br />
+<strong>AND</strong><br />
+(-17mrad/s &lt; Ω[x]) <strong>AND</strong> (Ω[x] &lt; 17mrad/s)<br />
+<strong>AND</strong><br />
+(-17mrad/s &lt; Ω[z]) <strong>AND</strong> (Ω[z] &lt; 17mrad/s)<br />
+)</p>
+<h2 id="using-the-conops-interface">Using the <abbr title="Concept of Operations">ConOps</abbr> interface</h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>This section assumes that the reader is already familiar with the <abbr title="Concept of Operations">ConOps</abbr> description presented up to this point.</p>
+</div>
+<p>The following section gives an overview of some typical use cases of the <strong>Concept of Operations</strong>.</p>
+<h3 id="changing-the-mode">Changing the mode</h3>
+<p>The user can request to change the <strong><abbr title="Concept of Operations">ConOps</abbr></strong> state machine mode at any moment by issuing the <code>conops.fidl::send_new_event</code> command from the <code>&lt;OBC SDK&gt;/espf/core/fidl/obc/fp/conops.fidl</code> interface (from now on referred to as the <strong><abbr title="Concept of Operations">ConOps</abbr> interface</strong>).
+The user will have to specify the requested mode, represented by the <a href="#events">event</a> that triggers transition to it.
+The change to the new mode may or may not happen - transition will depend on the state machine allowed transitions and on the guard conditions evaluation.
+The user can check if a commanded transition has been successful, by checking the <code>op_result</code> of <code>conops.fidl::send_new_event</code>. Alternatively, the user can request the currently active mode from the <code>conops.fidl::get_op_mode</code> command and compare it to the expected target state.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Details regarding the state machine as well as supporting logic can be found in the <a href="../assets/src-docs/group__app__conops.html"><strong>Code Reference</strong></a> section.</p>
+</div>
+<h3 id="configurations">Configurations</h3>
+<p>The <strong><abbr title="Concept of Operations">ConOps</abbr></strong> behaviour can be tuned based on mission requirements through modification of several thresholds. These are persistent configurations and as such are stored in non-volatile memory. The user can modify these at any point and the effect is immediate.</p>
+<h4 id="thresholds-of-the-physical-parameters">Thresholds of the physical parameters</h4>
+<p>These are the thresholds described in the <a href="#physical-parameters">used physical parameters section</a>. The user can opt to change these one by one, by issuing the <code>conops.fidl::set_thresh_val</code> command or to change all of them at once by issuing the <code>conops.fidl::set_all_thresh_val</code> command.
+Respectively, one can check a single threshold value or all threshold values by issuing <code>conops.fidl::get_thresh_val</code> and <code>conops.fidl::get_all_thresh_val</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The SDK is provided with preset threshold values. However, these may not be suitable for all mission scenarios. Besides, the values typically change during a mission's lifetime. The user must analyse mission requirements and change these thresholds accordingly.</p>
+</div>
+<h4 id="default-aocs-control-modes">Default <abbr title="Attitude and Orbit Control System">AOCS</abbr> control modes</h4>
+<p>These are <a href="devguide_aocs.html#aocs-state"><abbr title="Attitude and Orbit Control System">AOCS</abbr> states</a> with associated parameters, which are automatically requested from <abbr title="Attitude and Orbit Control System">AOCS</abbr> upon every entry in <strong>SAFE_CONTROL</strong> or <strong>IDLE</strong> mode.
+Default control modes can be changed via the <code>conops.fidl::set_default_control_mode</code> and read via the <code>conops.fidl::get_default_control_mode</code> interfaces. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The SDK is provided with detumbling as default control mode for <strong>SAFE</strong> and nadir pointing as the one for <strong>IDLE</strong>.</p>
+</div>
+<h3 id="using-the-conops-from-other-software-modules">Using the <abbr title="Concept of Operations">ConOps</abbr> from other software modules</h3>
+<p>Most of the methods described in the <code>conops.fidl</code> interface use the <abbr title="Concept of Operations">ConOps</abbr> public interface <code>&lt;OBC SDK&gt;/espf/app/conops/inc/conops.h</code>. For example, <code>conops.fidl::send_new_event</code> calls internally <code>conops_trigger_hsm</code>, which in turn is also used by different software modules from within the SDK.</p>
+<p>Likewise, the user can use the public interface to achieve the same functionality as the one described in the dedicated interface.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+<footer class="md-footer">
+  
+    <nav class="md-footer__inner md-grid" aria-label="footer.title">
+      
+        
+        <a href="devguide_eps.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: EPS configuration" rel="prev">
+          <div class="md-footer__button md-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+          </div>
+          <div class="md-footer__title">
+            <div class="md-ellipsis">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              EPS configuration
+            </div>
+          </div>
+        </a>
+      
+      
+        
+        <a href="devguide_user_payloads.html" class="md-footer__link md-footer__link--next" aria-label="Next: User Payloads" rel="next">
+          <div class="md-footer__title">
+            <div class="md-ellipsis">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              User Payloads
+            </div>
+          </div>
+          <div class="md-footer__button md-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+          </div>
+        </a>
+      
+    </nav>
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            <i>Privileged and confidential</i>
+          </div>
+        
+      </div>
+      <div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/company/endurosat/" target="_blank" rel="noopener" title="EnduroSat on LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5m282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+<script id="__config" type="application/json">{"base": "..", "features": ["content.code.copy", "content.code.annotate", "search.suggest", "search.highlight", "search.share", "navigation.tabs", "navigation.top", "toc.integrate"], "search": "../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+
+
+    
+      <script src="../assets/javascripts/bundle.88dd0f4e.min.js"></script>
+      
+        <script src="../javascripts/katex.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/contrib/auto-render.min.js"></script>
+      
+    
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
+</html>

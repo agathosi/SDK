@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_common3set_image_file_info_reset_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_common3set_image_file_info_reset_response_data__t.html#aeb0fcfee528ba9a59c04b6453bcf2a7f", null ]
+];

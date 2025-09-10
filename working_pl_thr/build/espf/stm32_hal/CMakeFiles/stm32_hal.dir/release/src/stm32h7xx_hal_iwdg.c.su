@@ -1,0 +1,2 @@
+/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/hal/src/stm32h7xx_hal_iwdg.c:170:19:HAL_IWDG_Init	16	static
+/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/hal/src/stm32h7xx_hal_iwdg.c:257:19:HAL_IWDG_Refresh	0	static

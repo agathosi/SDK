@@ -1,0 +1,5 @@
+/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/hal/src/stm32h7xx_ll_usart.c:129:13:LL_USART_DeInit	0	static
+/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/hal/src/stm32h7xx_ll_usart.c:242:13:LL_USART_Init	16	static
+/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/hal/src/stm32h7xx_ll_usart.c:378:6:LL_USART_StructInit	0	static
+/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/hal/src/stm32h7xx_ll_usart.c:405:13:LL_USART_ClockInit	4	static
+/home/agathos/work/working_trials/sdk710/espf/arch/stm32h753iit/hal/src/stm32h7xx_ll_usart.c:452:6:LL_USART_ClockStructInit	0	static

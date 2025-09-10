@@ -1,0 +1,25 @@
+var struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct =
+[
+    [ "SystemState", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a5bca91001a15d0419c09964710a3cf47", null ],
+    [ "StatusFlag", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a68c37e0b16e9ba241f89342f01ccace8", null ],
+    [ "PA_Temp", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a0088a45a688489e1f288968668bdd314", null ],
+    [ "TxPower_m", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#afaa7ea79c769fdfa35c0a87e49d3bd53", null ],
+    [ "PredistortionStat", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a9ad875309a36c02c7b1ea8cca8176269", null ],
+    [ "PredistortionErr", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a7f1cfd28b6a819118a778db12d5bd58e", null ],
+    [ "PredistortionWarning", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#ae829abfbe46093927bebd62f076c5269", null ],
+    [ "PredistortionFreqRange", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a7cf2893983ec30ccce693a693d362b7c", null ],
+    [ "PredistortionAdaptMode", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a8d73e3b36109e00b5f1eac27dcc9e91c", null ],
+    [ "PredistortionAdaptState", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a2abc9c8dfd2cfb67bd7ffb8ca4fb3f96", null ],
+    [ "PredistortionOutputStat", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#afc13575f067d2b7426f3fa3d5fb76e03", null ],
+    [ "PredistortionNomrFact", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a6f789060fba7b2583d2b5016a3be3d02", null ],
+    [ "PredistortionRFIN_AGC", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#ae3bfee4264b66e768e189995e1b9fc01", null ],
+    [ "PredistortionRFRB_AGC", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a1ff9b777088ba60f220af26fa44a72ea", null ],
+    [ "PredistortionUnnormCoeff", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#ad30446581428b19998519ad5c4ecf100", null ],
+    [ "PredistortionInternTemp", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a9530519ca8f3cd55244794d93b74b067", null ],
+    [ "PredisMinFreqScan", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#abcf647d0e3b2508da5c412894990c9b5", null ],
+    [ "PredisMaxFreqScan", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a2247334ef679a1ae3b698e75d0c479e4", null ],
+    [ "PredisSignalBandwidth", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a385c9bf33b46cccd532137677139ccb6", null ],
+    [ "PredisCentralFreq", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a512aaee3209eab921e65fd6ff1686993", null ],
+    [ "CPU_Temperature", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a8e094b0cfa83227ad54de9eac0195a23", null ],
+    [ "FW_Version", "struct_x___b_a_n_d___t_r_n_s_m___g_e_t___full_report__struct.html#a539ead828f85020d2e202a010829eda4", null ]
+];

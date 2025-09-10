@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_mag_sensing_element_request_data__t =
+[
+    [ "eCmdTargetNode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_mag_sensing_element_request_data__t.html#a4b5eb1c33d45252ac03670179539d6d5", null ]
+];

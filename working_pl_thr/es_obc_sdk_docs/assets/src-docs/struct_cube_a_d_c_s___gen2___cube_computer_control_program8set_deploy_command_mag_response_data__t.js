@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_deploy_command_mag_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_deploy_command_mag_response_data__t.html#a0b86d66688f3898a63305e9f871d2b23", null ]
+];

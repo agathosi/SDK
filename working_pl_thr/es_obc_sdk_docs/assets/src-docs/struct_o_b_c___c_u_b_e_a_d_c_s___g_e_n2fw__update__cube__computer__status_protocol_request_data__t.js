@@ -1,0 +1,4 @@
+var struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2fw__update__cube__computer__status_protocol_request_data__t =
+[
+    [ "hdr", "struct_o_b_c___c_u_b_e_a_d_c_s___g_e_n2fw__update__cube__computer__status_protocol_request_data__t.html#afc76059918c04e02f74abaae13b981e1", null ]
+];

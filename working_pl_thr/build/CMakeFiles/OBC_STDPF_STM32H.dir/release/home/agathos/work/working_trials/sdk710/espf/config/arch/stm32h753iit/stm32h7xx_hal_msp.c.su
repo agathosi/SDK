@@ -1,0 +1,15 @@
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:74:6:HAL_MspInit	16	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:111:6:HAL_ADC_MspInit	56	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:163:6:HAL_ADC_MspDeInit	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:201:6:HAL_I2C_MspInit	240	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:327:6:HAL_I2C_MspDeInit	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:401:6:HAL_RNG_MspInit	200	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:436:6:HAL_RNG_MspDeInit	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:461:6:HAL_SPI_MspInit	232	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:510:6:HAL_SPI_MspDeInit	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:541:6:HAL_TIM_Base_MspInit	32	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:604:6:HAL_TIM_MspPostInit	32	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:638:6:HAL_TIM_Base_MspDeInit	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:707:6:HAL_UART_MspInit	280	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:929:6:HAL_UART_MspDeInit	8	static
+/home/agathos/work/working_trials/sdk710/espf/config/arch/stm32h753iit/stm32h7xx_hal_msp.c:1067:6:HAL_WWDG_MspInit	16	static

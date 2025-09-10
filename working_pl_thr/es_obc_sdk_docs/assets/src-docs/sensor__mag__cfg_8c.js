@@ -1,0 +1,25 @@
+var sensor__mag__cfg_8c =
+[
+    [ "LIS3MDL_4GAUSS_LSB", "sensor__mag__cfg_8c.html#a1bbb4e71ba66e28924e0e9229847c454", null ],
+    [ "GAUSS_TO_TESLA", "sensor__mag__cfg_8c.html#a252cebb596a6a7967666c23d418a9d25", null ],
+    [ "LIS3MDL_4GAUSS_RANGE_LSB_TO_T", "sensor__mag__cfg_8c.html#a1da524b409d78a392bcc26e8ae3c37b1", null ],
+    [ "SDS_MTM_ERR_CODE_NO_ERR", "sensor__mag__cfg_8c.html#ac8370a0de6a181b3922c33677adfaee5", null ],
+    [ "SDS_MTM_ERR_CODE_ERR", "sensor__mag__cfg_8c.html#a12c8ba838470d11a77f809da4199e342", null ],
+    [ "sensor_mag_prim_get_data_in_T", "sensor__mag__cfg_8c.html#a4c2e75b943f27d2474b7880f27813390", null ],
+    [ "sensor_mag_sec_get_data_in_T", "sensor__mag__cfg_8c.html#aa246145cc3b156d2c2158997970fe236", null ],
+    [ "sensor_mag_conv_raw_data_to_T", "sensor__mag__cfg_8c.html#a27dbb62a5a7de935bd35d39c2cb881f5", null ],
+    [ "sensor_mag_prim_init", "sensor__mag__cfg_8c.html#a1e941210a5a1b95f8624332e1f9ba86e", null ],
+    [ "sensor_mag_prim_deinit", "sensor__mag__cfg_8c.html#a87c6c1c92c8a66b588f0b17015c01c94", null ],
+    [ "sensor_mag_prim_get_state", "sensor__mag__cfg_8c.html#a50de69692c52e5cd8b99e4210cdeb6ee", null ],
+    [ "sensor_mag_prim_get_last_error", "sensor__mag__cfg_8c.html#a34562a99c5632539dd52b49dd22a821f", null ],
+    [ "sensor_mag_sec_init", "sensor__mag__cfg_8c.html#abbf9107987d4bb7a514a08d39827e57a", null ],
+    [ "sensor_mag_sec_deinit", "sensor__mag__cfg_8c.html#a0fc6919839063ca29fe4e5e1eee9a052", null ],
+    [ "sensor_mag_sec_get_state", "sensor__mag__cfg_8c.html#ad393168c7e9de6634e3567c87d024367", null ],
+    [ "sensor_mag_sec_get_last_error", "sensor__mag__cfg_8c.html#acdaa36291f5278d67f0fe254e8e09d49", null ],
+    [ "sensor_mag_get_register", "sensor__mag__cfg_8c.html#ae9f2f3223770eee6e90e46986958111a", null ],
+    [ "sensor_mag_set_register", "sensor__mag__cfg_8c.html#ab405535349356ebde8a916ac0ec836d7", null ],
+    [ "mag_data_prim_if", "sensor__mag__cfg_8c.html#a7df00248ea1e85b7c34fa643677389be", null ],
+    [ "mag_data_sec_if", "sensor__mag__cfg_8c.html#aa11a37ebb1a99b2b4c6b50e65abe9889", null ],
+    [ "prim_mag_base_if", "sensor__mag__cfg_8c.html#ac587b85b3560f6eace2d89c703fbe445", null ],
+    [ "sec_mag_base_if", "sensor__mag__cfg_8c.html#ad6a86d8a9d5e2fe6584944d59d014943", null ]
+];

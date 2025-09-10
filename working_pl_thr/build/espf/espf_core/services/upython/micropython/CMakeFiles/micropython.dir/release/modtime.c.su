@@ -1,0 +1,2 @@
+/home/agathos/work/working_trials/sdk710/espf/core/services/upython/src/core/modtime.c:40:10:mp_time_localtime_get	56	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/upython/src/core/modtime.c:64:10:mp_time_time_get	32	static

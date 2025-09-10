@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_common3set_event_log_filter_transfer_setup_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_common3set_event_log_filter_transfer_setup_response_data__t.html#ae4013ac1151d3af19655e14ba329de31", null ]
+];

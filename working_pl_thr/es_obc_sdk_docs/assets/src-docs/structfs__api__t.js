@@ -1,0 +1,26 @@
+var structfs__api__t =
+[
+    [ "open", "structfs__api__t.html#a0d613e94f311a1a4ae3a99872e4d52c5", null ],
+    [ "close", "structfs__api__t.html#a7c87c48b764f5a45eb52b7e28f064259", null ],
+    [ "xgets", "structfs__api__t.html#a12c83d7368adb590f661c982acdc638d", null ],
+    [ "read", "structfs__api__t.html#a219b9943fdfb146c689d58ba00bffe6a", null ],
+    [ "write", "structfs__api__t.html#a14b48c530ef93819570f420ff47fe1a8", null ],
+    [ "xprintf", "structfs__api__t.html#a8c5b9f605760715c9da2d389bb199ad1", null ],
+    [ "vprintf", "structfs__api__t.html#a247b562cf48188aebe63d76441aa8da9", null ],
+    [ "truncate", "structfs__api__t.html#abd6d5fc14a999f9a24ed64f31407df18", null ],
+    [ "size", "structfs__api__t.html#a4317b9bbb672f57323a4439864d908ea", null ],
+    [ "tell", "structfs__api__t.html#ad110807a0f3c112a53ad85061fa8782d", null ],
+    [ "seek", "structfs__api__t.html#ad3c6ae3e01ea8e6e152b24a0ad91e823", null ],
+    [ "sync", "structfs__api__t.html#a6f82123593b10e0caf173c38a2b7cd59", null ],
+    [ "stat", "structfs__api__t.html#a31be3bfef098751137d7c8f6edda57c4", null ],
+    [ "rename", "structfs__api__t.html#a9c67697769c8c843601314bb40afd3b2", null ],
+    [ "delete", "structfs__api__t.html#aea9cd631ab2b9466504215c1dfc4fcb7", null ],
+    [ "mkdir", "structfs__api__t.html#ac2dd10bc71454b3052d40206021aaccf", null ],
+    [ "foreach_flat", "structfs__api__t.html#ae1f22dbf09ce0c9f124de2e3d54a7f0e", null ],
+    [ "dir_open", "structfs__api__t.html#aaea2a65d5fb416dad8b2b068b557d940", null ],
+    [ "dir_next", "structfs__api__t.html#a5697a3cee833b36ac8e99be044538a09", null ],
+    [ "dir_close", "structfs__api__t.html#a5e7162141714caad3f2b458c491f80c4", null ],
+    [ "mount", "structfs__api__t.html#a55aca4da229fb10ec356331ea39fa05b", null ],
+    [ "format", "structfs__api__t.html#a57fe74e8f620ebcf50f205d612e02e16", null ],
+    [ "get_free", "structfs__api__t.html#adf82ddfc0c504033f8a9e2fd703e5036", null ]
+];

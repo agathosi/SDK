@@ -1,0 +1,5 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_fss_cube_sense_sun_health_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_fss_cube_sense_sun_health_response_data__t.html#ae588705923fb7e7ad26d47e73f79ee87", null ],
+    [ "sReturnVal", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_tlm_fss_cube_sense_sun_health_response_data__t.html#a3da2c29fd254a24b1488cab5cd7c584a", null ]
+];

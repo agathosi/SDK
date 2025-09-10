@@ -1,0 +1,25 @@
+var _f_p__time_protocol_server_8h =
+[
+    [ "time_ServerApi_t", "structtime___server_api__t.html", "structtime___server_api__t" ],
+    [ "time_PROTOCOL_VERSION_MAJOR", "_f_p__time_protocol_server_8h.html#a80e9dfe5f8f93df0988e053d97dcbfa0", null ],
+    [ "time_PROTOCOL_VERSION_MINOR", "_f_p__time_protocol_server_8h.html#aa7b10d1a92cba044b3e8bf82ae6b59f1", null ],
+    [ "pftime_set_dateRequestHandler_t", "_f_p__time_protocol_server_8h.html#a46902112d15b5b09971be3cb44f13d04", null ],
+    [ "pftime_get_dateRequestHandler_t", "_f_p__time_protocol_server_8h.html#afb5a1b459517cefe09d09d57a86d6d87", null ],
+    [ "pftime_set_timeRequestHandler_t", "_f_p__time_protocol_server_8h.html#ab04fc1cbcc11211bbc638d57e0fa3765", null ],
+    [ "pftime_get_timeRequestHandler_t", "_f_p__time_protocol_server_8h.html#ae37b58c25344734286998282e84d3b7b", null ],
+    [ "pftime_enable_calibration_outputRequestHandler_t", "_f_p__time_protocol_server_8h.html#a531c1f61b2ab150d617c6ee1c6155120", null ],
+    [ "pftime_configure_rtc_calibration_parametersRequestHandler_t", "_f_p__time_protocol_server_8h.html#a3f700ce80dcd97abc1cf167ada3896e0", null ],
+    [ "pftime_retrieve_rtc_calibration_parametersRequestHandler_t", "_f_p__time_protocol_server_8h.html#a58e4094aac9c9adb6b38c21cce9fb928", null ],
+    [ "pftime_get_rtc_clock_sourceRequestHandler_t", "_f_p__time_protocol_server_8h.html#a77440683a9e77ab9a9217b7e49218b09", null ],
+    [ "time_registerServerApi", "_f_p__time_protocol_server_8h.html#a9533c0c1379cc58ec2688d7485452c9f", null ],
+    [ "time_getServerProtocolDescriptor", "_f_p__time_protocol_server_8h.html#a4bb58444bcf83d031d4a41d9deca6c6b", null ],
+    [ "time_set_dateResp", "_f_p__time_protocol_server_8h.html#a8fba5156b4eb7911e40f76bff7012320", null ],
+    [ "time_get_dateResp", "_f_p__time_protocol_server_8h.html#a3e3982e2b5bccd22e5af4d2e23dfcd27", null ],
+    [ "time_set_timeResp", "_f_p__time_protocol_server_8h.html#a70338c69dc2627538b370d36a3d0d8a1", null ],
+    [ "time_get_timeResp", "_f_p__time_protocol_server_8h.html#a4440995413550509c6979fa7314f931e", null ],
+    [ "time_enable_calibration_outputResp", "_f_p__time_protocol_server_8h.html#abae541a82a674fb1f1976cf36cc35f0e", null ],
+    [ "time_configure_rtc_calibration_parametersResp", "_f_p__time_protocol_server_8h.html#aa0659fc404a583b2c05f6c1d7537739d", null ],
+    [ "time_retrieve_rtc_calibration_parametersResp", "_f_p__time_protocol_server_8h.html#a96a88b0972319eebd0451d0df47a421f", null ],
+    [ "time_get_rtc_clock_sourceResp", "_f_p__time_protocol_server_8h.html#a6c98bd6e001643d18e356f99ea5f2df0", null ],
+    [ "FP_timeProtocolServerInfo", "_f_p__time_protocol_server_8h.html#a92fecb61cd732e7f0e59131f7fdffb5e", null ]
+];

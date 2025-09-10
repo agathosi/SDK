@@ -1,0 +1,10 @@
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:287:1:fs_eNvmReadBlock	32	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:348:1:fs_bNvmWriteBlock	32	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:370:1:NvmStoreBlock	32	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:38:1:cmp_logger_def_init	0	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:62:1:Nvm_Init	32	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:190:1:Nvm_Store	24	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:110:1:Nvm_Load	64	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:220:1:Nvm_RestoreBlockDefaults	16	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:243:1:Nvm_GetBlockById	16	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/nvm/src/nvm.c:255:1:Nvm_SetBlockById	32	static

@@ -1,0 +1,25 @@
+var struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t =
+[
+    [ "eState", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#ac0b425a280a2a6d1701e19c8006db34f", null ],
+    [ "eUpgradeState", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a798ab125cbebe04b56fa5c454259c058", null ],
+    [ "u32DataRemain", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#aabfed197ab67ae5358372f19a0411c93", null ],
+    [ "u32ErrorCode", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#adac1f10f427e5302a2da4b6a67635e67", null ],
+    [ "bBusyError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a657f0ce7ea895e224d8dbf7a9e2b2120", null ],
+    [ "bFileMetaError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a81d5efcf2ba0e45f83b0314410eb8d4f", null ],
+    [ "bVersionError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#ad644a515bb464e07ddd3de0f47cbd946", null ],
+    [ "bNodeExistError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a6c039ddba73e91ee0ecb0b60a7b89891", null ],
+    [ "bNodeExpectError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#af9844aa7edb485ab8738820040519073", null ],
+    [ "bFileCrcError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a58ea2af2675fbb1f746112921832d55f", null ],
+    [ "bFileSizeError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a06d8feb70f69d40f9c45b1f437d0f9e5", null ],
+    [ "bFileError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#ae96f1906c19da8234cf01c83146c004e", null ],
+    [ "bFileInvalidError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a287231fa50910e2b0a596a6f4c1bf608", null ],
+    [ "bFileFullError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a32199a971c34c9b9e4eeabf834a2d09f", null ],
+    [ "bFileEmptyError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#ac076fa87fd115e3a1a5b6ddd9186c729", null ],
+    [ "bReadError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a6f73c77c79899365d991a1ff9d83eefb", null ],
+    [ "bWriteError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#ac50f5a082660e93feb054465f5d2a37c", null ],
+    [ "bEraseError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a50949c7449de0061cf38ba7010ce81b4", null ],
+    [ "bFrameSizeError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a18f942a499688aae6babd5175a547584", null ],
+    [ "bTimeoutError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a1dc1540b232e368464f854d5f5723011", null ],
+    [ "bNodeCommsError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a1549bc9792f7d322b3b45b6087aaf37a", null ],
+    [ "bNodeUsedError", "struct_c_u_b_e_a_d_c_s___g_e_n2___c_u_b_e_c_o_m_p_u_t_e_r_c_o_n_t_r_o_l_p_r_o_g_r_a_m8___file_transfer_status__t.html#a955b04b71af06892b1ac68b03faa3c20", null ]
+];

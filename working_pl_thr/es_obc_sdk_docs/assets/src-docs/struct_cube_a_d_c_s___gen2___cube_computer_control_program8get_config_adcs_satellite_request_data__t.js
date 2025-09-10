@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_adcs_satellite_request_data__t =
+[
+    [ "eCmdTargetNode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8get_config_adcs_satellite_request_data__t.html#af49e734e8c3f3df6f61cbfcb47714cf5", null ]
+];

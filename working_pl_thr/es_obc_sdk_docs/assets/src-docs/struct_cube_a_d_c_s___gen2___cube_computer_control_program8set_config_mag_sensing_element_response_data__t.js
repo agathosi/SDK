@@ -1,0 +1,4 @@
+var struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_config_mag_sensing_element_response_data__t =
+[
+    [ "tAdcsErrorCode", "struct_cube_a_d_c_s___gen2___cube_computer_control_program8set_config_mag_sensing_element_response_data__t.html#a1d2ce831fb87a0cae73ace42bd08933e", null ]
+];

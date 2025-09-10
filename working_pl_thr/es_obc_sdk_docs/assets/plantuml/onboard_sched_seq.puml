@@ -1,0 +1,31 @@
+@startuml
+title Onboard scheduler usage
+
+actor "Ground Operator" as GO
+participant onboard_scheduler as SCHED
+participant SD_card as SD
+participant comm_gw as CG
+participant scripting_service as SS
+
+GO ->> SD: Upload new schedule file
+GO -> SCHED: onboard_sched::set_scheduler_state(STOPPED)
+GO -> SCHED: onboard_sched::set_active_schedule(sched_file_name)
+GO -> SCHED: onboard_sched::set_scheduler_state(RUNNING)
+
+loop
+SCHED -> SD: Read entry from file
+opt time to release the entry
+alt FP OR CP OR CSP command
+SCHED -> CG: send command to gateway
+CG ->> CG: command execution
+CG ->> SCHED: result
+else MicroPython script
+SCHED -> SS: run script
+SS ->> SS: script execution
+SS ->> SCHED: result
+end alt
+SCHED -> SD: log result
+end opt
+end loop
+
+@enduml

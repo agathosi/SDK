@@ -1,0 +1,6 @@
+/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/src/sp_service.c:185:20:sp_run	0	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/src/sp_service.c:191:20:sp_stop	0	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/src/sp_service.c:197:20:sp_deinit	8	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/src/sp_service.c:126:20:sp_init	48	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/src/sp_service.c:253:13:sp_service_task	16	static
+/home/agathos/work/working_trials/sdk710/espf/core/services/solar_panels/src/sp_service.c:218:6:sp_response_received	8	static

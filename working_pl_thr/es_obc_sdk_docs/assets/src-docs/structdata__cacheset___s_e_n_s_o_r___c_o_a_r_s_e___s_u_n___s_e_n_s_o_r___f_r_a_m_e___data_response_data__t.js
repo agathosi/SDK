@@ -1,0 +1,4 @@
+var structdata__cacheset___s_e_n_s_o_r___c_o_a_r_s_e___s_u_n___s_e_n_s_o_r___f_r_a_m_e___data_response_data__t =
+[
+    [ "eStatus", "structdata__cacheset___s_e_n_s_o_r___c_o_a_r_s_e___s_u_n___s_e_n_s_o_r___f_r_a_m_e___data_response_data__t.html#ad5b0f143352fbf21bc060f78e9902f43", null ]
+];
